@@ -3017,74 +3017,88 @@ GRAMMAR_LESSONS = [
         ]
     },
 
-    # ═══════════════════════════════════════════
-    # УРОК 10 — ГЕРУНДИЙ vs ИНФИНИТИВ
+        # ═══════════════════════════════════════════
+    # УРОК — ГЕРУНДИЙ VS ИНФИНИТИВ (B1)
     # ═══════════════════════════════════════════
     {
         "id": "gerund_infinitive",
-        "module": "B1",
         "title": "Герундий vs Инфинитив",
         "emoji": "🎭",
         "level": "B1",
-        "intro": "I like reading (герундий) или I want to read (инфинитив)? Всё зависит от глагола перед ним.",
-        "why": "В русском языке мы говорим «я люблю читать» и «я хочу читать» одинаково. В английском — по-разному: I like READING (герундий) и I want TO READ (инфинитив). Правило не интуитивное — его надо запомнить. Но это важный шаг к B1: без герундия и инфинитива нельзя построить половину английских предложений. Плюс это покажет тебя как «продвинутого» юзера.",
+        "module": "B1",
+        "intro": "В русском языке мы говорим «я люблю читать» и «я хочу читать» — и в обоих случаях используем инфинитив. В английском так нельзя. После глагола 'like' нужно говорить 'reading' (герундий), а после 'want' — 'to read' (инфинитив). Это правило не интуитивное, его нужно запомнить.",
+        
+        "why": "Представь, что ты говоришь иностранцу: 'I want reading a book' или 'I enjoy to cook'. Тебя поймут, но это будет звучать так же коряво, как если бы иностранец сказал по-русски «Я хотеть читать» или «Я наслаждаться готовить». В английском языке есть строгое правило: после одних глаголов ставится окончание -ing (герундий), а после других — частица to (инфинитив). Это одна из самых частых ошибок на уровне B1, которая сразу выдает иностранца. Без знания этой темы ты не сможешь говорить о своих хобби, планах, желаниях и предпочтениях. В этом уроке мы разберем логику и дадим тебе списки глаголов, чтобы ты перестал путаться.",
 
         "rules": [
-            {"h": "Герундий (-ing)", "text": "После глаголов: like, love, enjoy, hate, finish, stop (в значении 'прекратить'), mind, suggest, avoid, keep, practise. I enjoy reading. She finished working. Do you mind opening the window?"},
-            {"h": "Инфинитив (to + глагол)", "text": "После глаголов: want, need, plan, hope, decide, promise, agree, would like, expect, try. I want to read. She decided to leave. He promised to help."},
-            {"h": "После предлогов — ВСЕГДА -ing", "text": "I'm good at cooking. Thank you for helping. I'm interested in learning. Перед предлогом — герундий. Никогда инфинитив."},
-            {"h": "После like / love / hate — оба варианта", "text": "like + -ing = нравится процесс. like + to = нравится результат. I like swimming (процесс). I like to swim in the morning (результат, привычка)."},
-            {"h": "Stop / remember / forget — меняется смысл", "text": "stop + -ing = прекратить делать. stop + to = остановиться, чтобы сделать. remember + -ing = помню, как делал. remember + to = не забыл сделать. forget + -ing = забыл, как делал. forget + to = забыл сделать."},
-            {"h": "Глаголы с двумя формами без разницы", "text": "begin, start, continue, prefer, love, hate, like — можно и -ing, и to. Смысл почти не меняется. Но в 90% случаев используется -ing."},
-            {"h": "Make / let + глагол БЕЗ to", "text": "My mum made me clean my room. (Мама заставила меня убрать.) My dad let me go out. (Папа разрешил мне выйти.) После make/let — глагол БЕЗ to."},
-            {"h": "After / before / when + -ing", "text": "After eating I went to work. Before going to bed, I read. When reading, I drink tea. После этих союзов — тоже герундий (если подлежащее то же)."}
+            {"h": "Что такое Герундий и Инфинитив?", "text": "Герундий — это глагол с окончанием -ing, который работает как существительное. Например: 'Swimming is good' (Плавание — это хорошо). 'I like reading' (Я люблю чтение/читать). Инфинитив — это глагол с частицей to. Например: 'I want to read' (Я хочу читать). В английском языке выбор между ними зависит от глагола, который стоит перед ними. Это не про смысл, а про грамматическую привычку."},
+            
+            {"h": "Глаголы, после которых ТОЛЬКО -ing (Герундий)", "text": "Есть группа глаголов, после которых мы всегда используем -ing. Самые важные: enjoy (наслаждаться), mind (возражать), suggest (предлагать), avoid (избегать), finish (заканчивать), stop (прекращать). Например: 'I enjoy cooking' (Я наслаждаюсь готовкой). 'Do you mind opening the window?' (Ты не против открыть окно?). 'He finished working' (Он закончил работать). Также после глаголов like, love, hate можно использовать и -ing, и to, но -ing звучит более естественно для процесса."},
+            
+            {"h": "Глаголы, после которых ТОЛЬКО to (Инфинитив)", "text": "Другая группа глаголов требует после себя частицу to. Самые важные: want (хотеть), need (нуждаться), plan (планировать), hope (надеяться), decide (решать), promise (обещать), agree (соглашаться), would like (хотел бы). Например: 'I want to sleep' (Я хочу спать). 'We plan to travel' (Мы планируем путешествовать). 'She decided to stay' (Она решила остаться). 'I would like to order' (Я хотел бы сделать заказ)."},
+            
+            {"h": "После предлогов — ВСЕГДА -ing", "text": "Это железное правило. Если перед глаголом стоит предлог (in, on, at, for, about, of, without, after, before), мы ОБЯЗАТЕЛЬНО используем -ing. Никогда не ставим to. Например: 'I am good at cooking' (Я хорошо готовлю — после предлога at). 'Thank you for helping' (Спасибо за помощь — после предлога for). 'He left without saying goodbye' (Он ушел не попрощавшись — после предлога without). 'I am interested in learning English' (Я заинтересован в изучении английского)."},
+            
+            {"h": "Глаголы Stop, Remember, Forget (Меняется смысл)", "text": "Есть глаголы, после которых можно ставить и -ing, и to, но смысл будет разным. 1) STOP: 'stop doing' — прекратить действие ('I stopped smoking' — я бросил курить). 'stop to do' — остановиться, чтобы сделать что-то ('I stopped to smoke' — я остановился, чтобы покурить). 2) REMEMBER: 'remember doing' — помнить, как делал что-то в прошлом ('I remember locking the door' — я помню, как закрывал дверь). 'remember to do' — не забыть сделать что-то в будущем ('Remember to lock the door' — не забудь закрыть дверь). 3) FORGET: аналогично remember."},
+            
+            {"h": "Make и Let (Без to)", "text": "Есть два каузативных глагола, после которых мы НЕ используем to. Глагол MAKE (заставлять) и LET (позволять). Например: 'My mum made me clean my room' (Мама заставила меня убрать комнату). 'My dad let me go out' (Папа разрешил мне выйти). После make и let мы ставим просто глагол в базовой форме, без to и без -ing."},
+            
+            {"h": "Глаголы, которые могут быть с -ing и с to без разницы", "text": "Есть глаголы, где разницы в смысле почти нет. Это begin (начинать), start (начинать), continue (продолжать), prefer (предпочитать). Например: 'It started raining' и 'It started to rain' (Начался дождь). Оба варианта правильные. Но в 90% случаев в разговорной речи используется -ing."},
+            
+            {"h": "Как это работает в реальной жизни", "text": "В жизни ты будешь постоянно использовать эти конструкции. 'I want to go to the cinema' (Я хочу пойти в кино — want + to). 'I enjoy watching films' (Я наслаждаюсь просмотром фильмов — enjoy + -ing). 'I am thinking about buying a car' (Я думаю о покупке машины — about + -ing). 'I hope to see you soon' (Я надеюсь увидеть тебя скоро — hope + to). Если ты запомнишь эти связки, твоя речь станет гораздо более естественной."}
         ],
 
         "tables": [
             {
-                "title": "Глаголы + герундий (-ing)",
-                "headers": ["Глагол", "Пример"],
+                "title": "Глаголы + -ing (Герундий)",
+                "headers": ["Глагол", "Пример", "Перевод"],
                 "rows": [
-                    ["like / love", "I like reading"],
-                    ["enjoy", "I enjoy cooking"],
-                    ["hate", "She hates waiting"],
-                    ["finish", "He finished working"],
-                    ["stop (прекратить)", "Stop talking!"],
-                    ["mind", "Do you mind helping?"],
-                    ["suggest", "I suggest going home"],
-                    ["avoid", "Avoid eating sugar"]
+                    ["enjoy", "I enjoy cooking.", "Я наслаждаюсь готовкой."],
+                    ["mind", "Do you mind waiting?", "Ты не против подождать?"],
+                    ["finish", "He finished working.", "Он закончил работать."],
+                    ["avoid", "Avoid eating sugar.", "Избегай есть сахар."],
+                    ["suggest", "I suggest going home.", "Я предлагаю пойти домой."]
                 ]
             },
             {
-                "title": "Глаголы + инфинитив (to + V)",
-                "headers": ["Глагол", "Пример"],
+                "title": "Глаголы + to (Инфинитив)",
+                "headers": ["Глагол", "Пример", "Перевод"],
                 "rows": [
-                    ["want", "I want to sleep"],
-                    ["need", "I need to go"],
-                    ["plan", "We plan to travel"],
-                    ["hope", "I hope to see you"],
-                    ["decide", "She decided to stay"],
-                    ["promise", "He promised to help"],
-                    ["agree", "I agree to come"],
-                    ["would like", "I would like to order"]
+                    ["want", "I want to sleep.", "Я хочу спать."],
+                    ["need", "I need to go.", "Мне нужно идти."],
+                    ["plan", "We plan to travel.", "Мы планируем путешествовать."],
+                    ["decide", "She decided to stay.", "Она решила остаться."],
+                    ["promise", "He promised to help.", "Он обещал помочь."]
+                ]
+            },
+            {
+                "title": "Глаголы с изменением смысла",
+                "headers": ["Глагол", "-ing (процесс/прошлое)", "to (результат/будущее)"],
+                "rows": [
+                    ["stop", "I stopped smoking. (бросил курить)", "I stopped to smoke. (остановился покурить)"],
+                    ["remember", "I remember locking the door. (помню, как закрывал)", "Remember to lock the door. (не забудь закрыть)"],
+                    ["forget", "I forgot buying milk. (забыл, что покупал)", "I forgot to buy milk. (забыл купить)"]
                 ]
             }
         ],
 
         "mistakes": [
-            {"wrong": "I want reading a book.", "right": "I want to read a book.", "why": "Want + инфинитив"},
-            {"wrong": "I enjoy to cook.", "right": "I enjoy cooking.", "why": "Enjoy + герундий"},
-            {"wrong": "I'm good at cook.", "right": "I'm good at cooking.", "why": "После предлога — герундий"},
-            {"wrong": "She decided going home.", "right": "She decided to go home.", "why": "Decide + инфинитив"},
-            {"wrong": "Thank you for help.", "right": "Thank you for helping.", "why": "После предлога for — герундий"},
-            {"wrong": "I finished to work.", "right": "I finished working.", "why": "Finish + герундий"}
+            {"wrong": "I want reading a book.", "right": "I want to read a book.", "why": "После want — инфинитив (to + глагол)."},
+            {"wrong": "I enjoy to cook.", "right": "I enjoy cooking.", "why": "После enjoy — герундий (-ing)."},
+            {"wrong": "I'm good at cook.", "right": "I'm good at cooking.", "why": "После предлога (at) всегда -ing."},
+            {"wrong": "She decided going home.", "right": "She decided to go home.", "why": "После decide — инфинитив (to go)."},
+            {"wrong": "Thank you for help.", "right": "Thank you for helping.", "why": "После предлога (for) всегда -ing."},
+            {"wrong": "I finished to work.", "right": "I finished working.", "why": "После finish — герундий (-ing)."},
+            {"wrong": "He made me to clean.", "right": "He made me clean.", "why": "После make — глагол без to."},
+            {"wrong": "Let me to go.", "right": "Let me go.", "why": "После let — глагол без to."}
         ],
 
         "lifehacks": [
-            "Запомни ТОП-5 на -ing: like, love, enjoy, finish, mind. Остальное — обычно to + V.",
-            "После предлога ВСЕГДА -ing. Никогда to + V. Это железное правило.",
-            "Хочешь/планируешь/решишь — to + V. Нравится/наслаждаешься — -ing.",
-            "С 'I like' можно и так, и так — не ошибешься."
+            "Запомни ТОП-5 на -ing: enjoy, mind, finish, avoid, suggest. Остальное обычно to + глагол.",
+            "После предлога ВСЕГДА -ing. Это железное правило. Никогда to.",
+            "Хочешь/планируешь/решаешь — to + глагол. Нравится/наслаждаешься — -ing.",
+            "С 'I like' можно и так, и так, но -ing звучит естественнее.",
+            "Make и Let — особенные. После них нет частицы to."
         ],
 
         "text": {
@@ -3113,48 +3127,53 @@ GRAMMAR_LESSONS = [
             {"type": "choice", "q": "We decided ___ home.", "options": ["go", "going", "to go", "went"], "correct": "to go"},
             {"type": "choice", "q": "I finished ___ my homework.", "options": ["do", "doing", "to do", "did"], "correct": "doing"},
             {"type": "choice", "q": "Do you mind ___ the window?", "options": ["open", "opening", "to open", "opened"], "correct": "opening"},
-            {"type": "fill", "q": "I like ___ (read) books. (введи форму -ing)", "answer": "reading"},
-            {"type": "fill", "q": "She promised ___ (help) me. (введи с to)", "answer": "to help"},
+            {"type": "fill", "q": "I like ___ (read) books.", "answer": "reading"},
+            {"type": "fill", "q": "She promised ___ (help) me.", "answer": "to help"},
             {"type": "fill", "q": "Thank you for ___ (come).", "answer": "coming"},
             {"type": "fill", "q": "I plan ___ (visit) London.", "answer": "to visit"},
-            {"type": "error", "q": "Найди ошибку:", "options": ["I want reading", "I want to read", "I want read", "I want reads"], "correct": "I want to read"},
-            {"type": "error", "q": "Найди ошибку:", "options": ["I enjoy to cook", "I enjoy cooking", "I enjoy cook", "I enjoy cooked"], "correct": "I enjoy cooking"},
-            {"type": "error", "q": "Найди правильное:", "options": ["I'm good at cook", "I'm good at cooking", "I'm good at to cook", "I'm good at cooked"], "correct": "I'm good at cooking"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["I want reading", "I want to read", "I want read", "I want reads"], "correct": "I want to read"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["I enjoy to cook", "I enjoy cooking", "I enjoy cook", "I enjoy cooked"], "correct": "I enjoy cooking"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["I'm good at cook", "I'm good at cooking", "I'm good at to cook", "I'm good at cooked"], "correct": "I'm good at cooking"},
             {"type": "translate", "q": "Переведи: Я люблю читать книги.", "answer": "I like reading books"},
             {"type": "translate", "q": "Переведи: Я хочу поехать домой.", "answer": "I want to go home"},
             {"type": "translate", "q": "Переведи: Она наслаждается танцами.", "answer": "She enjoys dancing"},
-            {"type": "translate", "q": "Переведи: Спасибо за помощь.", "answer": "Thank you for helping"}
+            {"type": "translate", "q": "Переведи: Спасибо за помощь.", "answer": "Thank you for helping"},
+            {"type": "translate", "q": "Переведи: Он решил остаться.", "answer": "He decided to stay"},
+            {"type": "write", "q": "Напиши 5 предложений о своих хобби и планах (используй -ing и to).", "sample": "I enjoy playing football. I want to learn Spanish. I am good at cooking. I plan to visit my grandmother. I like reading books."}
         ]
     },
 
-        # ═══════════════════════════════════════════
-    # УРОК — PRESENT PERFECT (расширенный формат)
+    # ═══════════════════════════════════════════
+    # УРОК — PRESENT PERFECT (B1)
     # ═══════════════════════════════════════════
     {
         "id": "present_perfect",
-        "module": "B1",
         "title": "Present Perfect",
         "emoji": "✨",
         "level": "B1",
+        "module": "B1",
         "intro": "Настоящее совершённое время. Связывает прошлое с настоящим: действие уже произошло, но результат важен сейчас. Это одно из самых сложных времён для русскоговорящих, потому что в русском такого времени нет.",
-        "why": "Present Perfect — это «мост» между прошлым и настоящим. Ты говоришь не о том, КОГДА что-то случилось, а о том, что это УЖЕ случилось и результат виден сейчас. Без Present Perfect ты не сможешь сказать «Я уже поел», «Я никогда не был в Лондоне», «Она только что позвонила». Это время используется в 15-20% всех английских предложений. Особенно часто — в разговорах о жизненном опыте, новостях, достижениях и недавних событиях. Если ты его не освоишь — будешь звучать как иностранец, который говорит «I ate already» вместо «I have already eaten».",
+        
+        "why": "Представь, что ты потерял ключи. Ты говоришь другу: «Я потерял ключи» (I lost my keys). В английском, если ты используешь Past Simple, это звучит так, будто ты потерял их вчера и это просто факт из прошлого. Но если ты стоишь перед закрытой дверью и не можешь войти прямо сейчас, ты должен сказать: «I have lost my keys» (Я потерял ключи, и вот результат — я не могу войти). Present Perfect — это мост между прошлым и настоящим. Без него ты не сможешь сказать «Я уже поел», «Я никогда не был в Лондоне» или «Она только что позвонила». Это время используется в 15-20% всех английских предложений.",
 
         "rules": [
-            {"h": "Когда использовать", "text": "1) Опыт в жизни (когда — неважно): I have visited Paris. 2) Результат важен сейчас: I have lost my keys (и сейчас не могу войти). 3) Недавние действия: She has just called. 4) Действие началось в прошлом и продолжается: I have lived here for 5 years. 5) С новостями: The president has signed a new law."},
-            {"h": "Как образуется", "text": "have / has + Past Participle (третья форма глагола). Для I / you / we / they — have. Для he / she / it — has. Например: I have worked, she has worked, they have gone, he has eaten. Past Participle у правильных глаголов = глагол + -ed (worked, played). У неправильных — третья форма из таблицы (go → gone, eat → eaten, see → seen)."},
-            {"h": "Правильные глаголы", "text": "Формула: глагол + -ed. work → worked, play → played, watch → watched, finish → finished. Правило добавления -ed такое же, как в Past Simple: если глагол кончается на -e → +d (live → lived). Если согласная + y → y меняется на i + ed (study → studied). Если короткий слог с ударением → удваиваем согласную (stop → stopped)."},
-            {"h": "Неправильные глаголы", "text": "Третья форма из таблицы неправильных глаголов. Топ-10: go → gone, eat → eaten, see → seen, do → done, have → had, be → been, take → taken, give → given, write → written, speak → spoken. ВАЖНО: у неправильных глаголов вторая и третья формы могут совпадать (buy → bought → bought) или различаться (write → wrote → written)."},
-            {"h": "Отрицание", "text": "have not / has not + Past Participle. Сокращения: haven't / hasn't. I haven't finished. She hasn't called. They haven't arrived. ВАЖНО: отрицание всегда с have/has, не с do/does!"},
-            {"h": "Вопрос", "text": "Have / Has + подлежащее + Past Participle? Have you finished? Has she called? Where have you been? What has he done? Ответы: Yes, I have. No, I haven't. Yes, she has. No, she hasn't."},
-            {"h": "Маркеры времени", "text": "already (уже), yet (ещё / уже в вопросах), just (только что), ever (когда-либо), never (никогда), recently (недавно), lately (в последнее время), so far (пока что), today (сегодня), this week (на этой неделе), this year (в этом году). Если видишь эти маркеры — почти всегда Present Perfect."},
-            {"h": "Present Perfect vs Past Simple", "text": "ГЛАВНОЕ отличие: Present Perfect — время НЕВАЖНО или НЕ УКАЗАНО (I have visited Paris — когда-то). Past Simple — время УКАЗАНО или ПОДРАЗУМЕВАЕТСЯ (I visited Paris in 2020). Сравни: I have lost my keys (и сейчас не могу войти) vs I lost my keys yesterday (просто факт). Если есть конкретное время (yesterday, last week, in 2020, 2 hours ago) → Past Simple. Если время неважно или не указано → Present Perfect."},
-            {"h": "For и Since", "text": "FOR + период времени: for 5 years, for 2 hours, for a long time. SINCE + точка отсчёта: since 2020, since Monday, since I was a child. Пример: I have lived here for 5 years (период). I have lived here since 2020 (точка). ВАЖНО: если действие закончилось — используем Past Simple. Если продолжается — Present Perfect."},
-            {"h": "Just, Already, Yet", "text": "JUST — только что (недавно, буквально минуту назад): I have just finished. ALREADY — уже (раньше, чем ожидалось): I have already eaten. YET — ещё (в отрицаниях) / уже (в вопросах): I haven't finished yet. Have you finished yet? Эти три слова — самые частые маркеры Present Perfect."},
-            {"h": "Ever и Never", "text": "EVER — когда-либо (в вопросах о жизненном опыте): Have you ever been to London? NEVER — никогда (в утверждениях): I have never been to London. Эти слова используются, когда ты говоришь о жизненном опыте, без конкретного времени."},
-            {"h": "Been vs Gone", "text": "HAVE BEEN TO — был и вернулся: I have been to Paris (я там был, сейчас вернулся). HAVE GONE TO — уехал и ещё не вернулся: He has gone to Paris (он в Париже сейчас). Разница важная — неправильное использование меняет смысл."},
-            {"h": "Present Perfect с сегодняшним временем", "text": "С today, this week, this month, this year можно использовать и Present Perfect, и Past Simple. Present Perfect — если период ещё не закончился: I have read 3 books this month (месяц продолжается). Past Simple — если период закончился: I read 3 books last month (месяц закончился)."},
-            {"h": "Частая ошибка с русским", "text": "В русском «Я уже поел» — прошедшее время. В английском — Present Perfect: I have already eaten. Русское «Я был в Лондоне» = I have been to London (не I was in London, если не указано время). Это главная ловушка для русскоговорящих."},
-            {"h": "Past Participle неправильных", "text": "Запомни ключевые: be → been, do → done, go → gone, see → seen, eat → eaten, have → had, make → made, take → taken, give → given, write → written, speak → spoken, break → broken, choose → chosen, drive → driven, forget → forgotten, get → gotten/got, know → known, ride → ridden, sing → sung, swim → swum."}
+            {"h": "Зачем нужен Present Perfect?", "text": "Главная суть Present Perfect — показать связь между прошлым действием и настоящим моментом. Нас не интересует, КОГДА именно это произошло. Нас интересует РЕЗУЛЬТАТ или ОПЫТ. Например: 'I have visited London' (Я бывал в Лондоне — у меня есть такой опыт в жизни, неважно когда). Или: 'She has just called' (Она только что позвонила — результат: я сейчас с ней говорю). Если ты можешь ответить на вопрос «Когда?» (вчера, в 2020 году), то это Past Simple. Если время неважно — это Present Perfect."},
+            
+            {"h": "Как образуется (Формула)", "text": "Формула: подлежащее + have/has + третья форма глагола (Past Participle). Для I, you, we, they используем 'have'. Для he, she, it используем 'has'. Например: 'I have worked' (Я поработал). 'She has played' (Она поиграла). 'They have gone' (Они ушли). Третья форма у правильных глаголов — это просто -ed (как в Past Simple). У неправильных глаголов — это своя форма (go -> gone, eat -> eaten)."},
+            
+            {"h": "Неправильные глаголы (V3)", "text": "В Present Perfect нам нужна ТРЕТЬЯ форма глагола. У правильных она совпадает со второй (work - worked - worked). У неправильных она часто отличается: go - went - GONE. see - saw - SEEN. do - did - DONE. eat - ate - EATEN. write - wrote - WRITTEN. Это самая частая ошибка новичков: они используют вторую форму (I have went). Так нельзя, только третья (I have gone)."},
+            
+            {"h": "Отрицание (haven't / hasn't)", "text": "Отрицание строится добавлением 'not' к have/has. Сокращения: haven't / hasn't. 'I haven't finished' (Я не закончил). 'She hasn't called' (Она не позвонила). Нельзя использовать did/didn't. В Present Perfect отрицание только через have/has."},
+            
+            {"h": "Вопрос (Have/Has...?)", "text": "Вопрос строится перестановкой have/has на первое место. 'Have you finished?' (Ты закончил?). 'Has she called?' (Она позвонила?). Ответы: Yes, I have. / No, I haven't. Yes, she has. / No, she hasn't. Опять же, никаких do/does."},
+            
+            {"h": "Present Perfect vs Past Simple (ГЛАВНОЕ ОТЛИЧИЕ)", "text": "Это самое важное правило. Past Simple — действие в прошлом с конкретным временем. Present Perfect — действие в прошлом, но время не указано или результат важен сейчас. Сравни: 'I lost my keys yesterday' (Past Simple — есть время 'yesterday'). 'I have lost my keys' (Present Perfect — время неважно, важен результат, что я без ключей). Если в предложении есть слова: yesterday, last week, in 2020, 2 hours ago — всегда Past Simple."},
+            
+            {"h": "Маркеры времени Present Perfect", "text": "Ищи в предложении такие слова: already (уже), just (только что), yet (еще/уже в вопросах), ever (когда-либо), never (никогда), recently (недавно), lately (в последнее время), so far (пока что), since (с какого-то момента), for (в течение). Если видишь эти слова — 99% что это Present Perfect."},
+            
+            {"h": "Since и For", "text": "Эти два слова используются, когда действие началось в прошлом и продолжается до сих пор. FOR используется с периодом времени (for 5 years, for 2 hours). SINCE используется с точкой отсчета (since 2020, since Monday). Например: 'I have lived here for 5 years' (Я живу здесь 5 лет). 'I have lived here since 2020' (Я живу здесь с 2020 года)."},
+            
+            {"h": "Been vs Gone", "text": "Это тонкость, которую часто путают. 'He has been to London' (Он был в Лондоне и вернулся). 'He has gone to London' (Он уехал в Лондон и сейчас он там). Используй 'been', если человек уже вернулся. Используй 'gone', если он все еще там."}
         ],
 
         "tables": [
@@ -3164,91 +3183,54 @@ GRAMMAR_LESSONS = [
                 "rows": [
                     ["I", "have worked", "haven't worked", "Have I worked?"],
                     ["You", "have worked", "haven't worked", "Have you worked?"],
-                    ["He", "has worked", "hasn't worked", "Has he worked?"],
-                    ["She", "has worked", "hasn't worked", "Has she worked?"],
-                    ["It", "has worked", "hasn't worked", "Has it worked?"],
+                    ["He / She / It", "has worked", "hasn't worked", "Has he worked?"],
                     ["We", "have worked", "haven't worked", "Have we worked?"],
                     ["They", "have worked", "haven't worked", "Have they worked?"]
-                ]
-            },
-            {
-                "title": "Спряжение глагола go (неправильный)",
-                "headers": ["Местоимение", "Утверждение", "Отрицание", "Вопрос"],
-                "rows": [
-                    ["I", "have gone", "haven't gone", "Have I gone?"],
-                    ["You", "have gone", "haven't gone", "Have you gone?"],
-                    ["He", "has gone", "hasn't gone", "Has he gone?"],
-                    ["She", "has gone", "hasn't gone", "Has she gone?"],
-                    ["It", "has gone", "hasn't gone", "Has it gone?"],
-                    ["We", "have gone", "haven't gone", "Have we gone?"],
-                    ["They", "have gone", "haven't gone", "Have they gone?"]
                 ]
             },
             {
                 "title": "Present Perfect vs Past Simple",
                 "headers": ["Ситуация", "Present Perfect", "Past Simple"],
                 "rows": [
-                    ["Опыт без времени", "I have visited Paris.", "❌ Нельзя"],
-                    ["Опыт с временем", "❌ Нельзя", "I visited Paris in 2020."],
-                    ["Результат важен", "I have lost my keys.", "❌ Нельзя"],
-                    ["Просто факт", "❌ Нельзя", "I lost my keys yesterday."],
-                    ["Недавнее действие", "She has just called.", "❌ Нельзя"],
-                    ["Давнее действие", "❌ Нельзя", "She called 2 hours ago."],
-                    ["For / Since", "I have lived here for 5 years.", "❌ Нельзя"],
-                    ["Законченное действие", "❌ Нельзя", "I lived there for 5 years."]
-                ]
-            },
-            {
-                "title": "Маркеры и их значения",
-                "headers": ["Маркер", "Перевод", "Где используется"],
-                "rows": [
-                    ["already", "уже", "Утверждение"],
-                    ["yet", "ещё / уже", "Отрицание / вопрос"],
-                    ["just", "только что", "Утверждение"],
-                    ["ever", "когда-либо", "Вопрос"],
-                    ["never", "никогда", "Утверждение"],
-                    ["recently", "недавно", "Утверждение"],
-                    ["lately", "в последнее время", "Утверждение"],
-                    ["so far", "пока что", "Утверждение"],
-                    ["for + период", "в течение", "Утверждение"],
-                    ["since + точка", "с", "Утверждение"]
+                    ["Опыт без времени", "I have visited Paris.", "Нельзя"],
+                    ["Опыт с временем", "Нельзя", "I visited Paris in 2020."],
+                    ["Результат важен", "I have lost my keys.", "Нельзя"],
+                    ["Просто факт", "Нельзя", "I lost my keys yesterday."],
+                    ["For / Since", "I have lived here for 5 years.", "Нельзя"],
+                    ["Законченное действие", "Нельзя", "I lived there for 5 years."]
                 ]
             }
         ],
 
         "mistakes": [
-            {"wrong": "I have saw this film.", "right": "I have seen this film.", "why": "После have/has — третья форма (seen), не вторая (saw)"},
-            {"wrong": "She has went home.", "right": "She has gone home.", "why": "Go → went → gone. После has — gone"},
-            {"wrong": "I have finished yesterday.", "right": "I finished yesterday.", "why": "С конкретным временем (yesterday) — Past Simple"},
-            {"wrong": "Did you have ever been to London?", "right": "Have you ever been to London?", "why": "Present Perfect в вопросах — без did"},
-            {"wrong": "I have ate already.", "right": "I have already eaten.", "why": "Eat → ate → eaten. И already перед глаголом"},
-            {"wrong": "He has wrote a letter.", "right": "He has written a letter.", "why": "Write → wrote → written. После has — written"},
-            {"wrong": "I am living here for 5 years.", "right": "I have lived here for 5 years.", "why": "For + период → Present Perfect, не Present Continuous"},
-            {"wrong": "I have seen him yesterday.", "right": "I saw him yesterday.", "why": "Yesterday — маркер Past Simple, не Present Perfect"},
-            {"wrong": "She has just went out.", "right": "She has just gone out.", "why": "Go → gone, не went"},
-            {"wrong": "I don't have finished.", "right": "I haven't finished.", "why": "Отрицание в Present Perfect — haven't, не don't"},
-            {"wrong": "Have you ever went to Paris?", "right": "Have you ever been to Paris?", "why": "Go → been, когда речь о посещении"},
-            {"wrong": "I have already eat.", "right": "I have already eaten.", "why": "Eat → eaten — третья форма"}
+            {"wrong": "I have saw this film.", "right": "I have seen this film.", "why": "После have/has нужна третья форма (seen), а не вторая (saw)."},
+            {"wrong": "She has went home.", "right": "She has gone home.", "why": "Go - went - gone. После has - gone."},
+            {"wrong": "I have finished yesterday.", "right": "I finished yesterday.", "why": "С конкретным временем (yesterday) - Past Simple."},
+            {"wrong": "Did you have ever been to London?", "right": "Have you ever been to London?", "why": "Present Perfect в вопросах без did."},
+            {"wrong": "I have ate already.", "right": "I have already eaten.", "why": "Eat - ate - eaten. И already перед глаголом."},
+            {"wrong": "He has wrote a letter.", "right": "He has written a letter.", "why": "Write - wrote - written. После has - written."},
+            {"wrong": "I am living here for 5 years.", "right": "I have lived here for 5 years.", "why": "For + период -> Present Perfect."},
+            {"wrong": "I have seen him yesterday.", "right": "I saw him yesterday.", "why": "Yesterday - маркер Past Simple."},
+            {"wrong": "She has just went out.", "right": "She has just gone out.", "why": "Go -> gone, не went."},
+            {"wrong": "I don't have finished.", "right": "I haven't finished.", "why": "Отрицание в Present Perfect - haven't."}
         ],
 
         "lifehacks": [
             "Если можешь ответить на вопрос «КОГДА?» конкретным временем — это Past Simple. Если «когда» неважно — Present Perfect.",
             "Слова-маркеры Present Perfect: already, yet, just, ever, never, recently, lately. Увидел — почти наверняка Present Perfect.",
             "For — период (5 years), since — точка (2020). Если путаешься — спроси: «это длительность или момент?»",
-            "Been to — был и вернулся. Gone to — уехал и не вернулся. Разница меняет смысл предложения.",
+            "Been to — был и вернулся. Gone to — уехал и не вернулся. Разница меняет смысл.",
             "Для русскоговорящих: думай «Я уже сделал» = I have already done. Не переводи буквально как «I already did».",
-            "С today, this week, this month — Present Perfect, потому что период ещё не закончился.",
-            "Учи 3 формы глаголов сразу: base → past → past participle. Не отдельно, а тройками."
+            "Учи 3 формы глаголов сразу: base -> past -> past participle. Не отдельно, а тройками."
         ],
 
         "text": {
             "title": "A Letter from Emma",
             "paragraphs": [
-                "Hi Tom! How are you? I'm sorry I haven't written for so long, but so many things have happened since we last met. I have just returned from a two-week trip to Italy. It was amazing! I have visited Rome, Florence and Venice. I have never seen such beautiful architecture before. I have taken hundreds of photos — you have to see them!",
+                "Hi Tom! How are you? I'm sorry I haven't written for so long, but so many things have happened since we last met. I have just returned from a two-week trip to Italy. It was amazing! I have visited Rome, Florence and Venice. I have never seen such beautiful architecture before. I have taken hundreds of photos - you have to see them!",
                 "I have also started a new job at a design studio. I have worked there for three months now, and I absolutely love it. The team is very friendly and the projects are exciting. My boss has already given me two big projects to lead. I have never felt so motivated in my life. Of course, I have made some mistakes, but I have learned a lot.",
-                "On the personal side, I have some news too. My sister has just got engaged! We have known her boyfriend for five years, and he is a wonderful person. They haven't set a date yet, but they are thinking about next summer. I have already started looking for a dress. Have you ever been to a wedding in Italy? I haven't — but I can't wait!",
-                "I have also decided to start learning Spanish. I have wanted to learn it for years, but I have never had enough time. Now I have found a good online course, and I have already finished the first module. It's difficult, but I have enjoyed every lesson. So far, I have learned about 200 words.",
-                "Anyway, I have to go — my Italian class starts in 10 minutes. I have already packed my bag. Have you heard from Sarah recently? I haven't seen her since last summer. Write back when you have time. I have missed our long conversations! Love, Emma"
+                "On the personal side, I have some news too. My sister has just got engaged! We have known her boyfriend for five years, and he is a wonderful person. They haven't set a date yet, but they are thinking about next summer. I have already started looking for a dress. Have you ever been to a wedding in Italy? I haven't - but I can't wait!",
+                "I have also decided to start learning Spanish. I have wanted to learn it for years, but I have never had enough time. Now I have found a good online course, and I have already finished the first module. It's difficult, but I have enjoyed every lesson. So far, I have learned about 200 words. Anyway, I have to go - my Italian class starts in 10 minutes. I have already packed my bag. Have you heard from Sarah recently? I haven't seen her since last summer. Write back when you have time. I have missed our long conversations! Love, Emma"
             ]
         },
 
@@ -3287,43 +3269,46 @@ GRAMMAR_LESSONS = [
             {"type": "error", "q": "Найди правильное предложение:", "options": ["I have finished yesterday.", "I finished yesterday.", "I have finish yesterday.", "I did have finished yesterday."], "correct": "I finished yesterday."},
             {"type": "error", "q": "Найди правильное предложение:", "options": ["Did you have ever been to Paris?", "Have you ever been to Paris?", "Have you ever went to Paris?", "Did you ever been to Paris?"], "correct": "Have you ever been to Paris?"},
             {"type": "error", "q": "Найди правильное предложение:", "options": ["I haven't finished yet.", "I don't have finished yet.", "I haven't finish yet.", "I not finished yet."], "correct": "I haven't finished yet."},
-            {"type": "translate", "q": "Переведи на английский: Я уже поел.", "answer": "I have already eaten"},
-            {"type": "translate", "q": "Переведи на английский: Она никогда не была в Лондоне.", "answer": "She has never been to London"},
-            {"type": "translate", "q": "Переведи на английский: Ты когда-нибудь пробовал суши?", "answer": "Have you ever tried sushi"},
-            {"type": "translate", "q": "Переведи на английский: Мы живём здесь 5 лет.", "answer": "We have lived here for 5 years"},
-            {"type": "translate", "q": "Переведи на английский: Он только что ушёл.", "answer": "He has just left"},
+            {"type": "translate", "q": "Переведи: Я уже поел.", "answer": "I have already eaten"},
+            {"type": "translate", "q": "Переведи: Она никогда не была в Лондоне.", "answer": "She has never been to London"},
+            {"type": "translate", "q": "Переведи: Ты когда-нибудь пробовал суши?", "answer": "Have you ever tried sushi"},
+            {"type": "translate", "q": "Переведи: Мы живём здесь 5 лет.", "answer": "We have lived here for 5 years"},
+            {"type": "translate", "q": "Переведи: Он только что ушёл.", "answer": "He has just left"},
             {"type": "write", "q": "Напиши 3-5 предложений на тему «Что я уже сделал сегодня».", "sample": "Today I have already woken up early, had breakfast and finished my morning workout. I have also checked my emails and read the news. I haven't started my work project yet, but I have planned it. I have drunk two cups of coffee so far."}
         ]
     },
 
         # ═══════════════════════════════════════════
-    # УРОК — PAST CONTINUOUS (расширенный формат)
+    # УРОК — PAST CONTINUOUS (B1)
     # ═══════════════════════════════════════════
     {
         "id": "past_continuous",
-        "module": "B1",
         "title": "Past Continuous",
         "emoji": "⌛",
         "level": "B1",
+        "module": "B1",
         "intro": "Прошедшее длительное время. Действие, которое происходило в определённый момент в прошлом. «Я читал в 8 вечера», «Она спала, когда он позвонил». Ключевое время для рассказа историй.",
-        "why": "Past Continuous — это «фон» для прошедших событий. Он описывает, ЧТО происходило, когда случилось что-то другое. Без него ты не сможешь рассказать историю: «Я шёл по улице, когда увидел друга». Русские говорят «шёл» — английские «was walking». В 80% случаев Past Continuous используется вместе с Past Simple — они идут парой. Если ты не освоишь Past Continuous, твои истории будут звучать рвано и неуклюже.",
+        
+        "why": "Представь, что ты рассказываешь другу, как вчера гулял по парку. Ты не просто говоришь «я гулял», ты описываешь атмосферу: светило солнце, пели птицы, дети играли. Если ты не знаешь Past Continuous, ты не сможешь передать этот фон. Ты будешь просто перечислять факты: «я пришел, я увидел, я ушел». Это звучит сухо и безжизненно. Past Continuous — это краски для твоей истории. Он используется в 80% рассказов, чтобы описать, что происходило в момент, когда случилось что-то важное. Без него твой английский будет плоским, как доска.",
 
         "rules": [
-            {"h": "Когда использовать", "text": "1) Действие в конкретный момент в прошлом: At 8 pm I was reading a book. 2) Фон для другого действия: I was cooking when he called. 3) Два одновременных действия: I was reading while she was cooking. 4) Повторяющиеся раздражающие действия (с always): He was always losing his keys."},
-            {"h": "Как образуется", "text": "was / were + глагол-ing. I was working. He was sleeping. They were playing. was — для I, he, she, it. were — для you, we, they. Без was/were — конструкция не работает."},
-            {"h": "Правило -ing", "text": "Обычно + ing: work → working, play → playing. Если кончается на -e: убираем e + ing (write → writing, make → making). Если короткий слог и ударение: удваиваем согласную (run → running, sit → sitting). Если на -ie: ie → y + ing (die → dying, lie → lying)."},
-            {"h": "Отрицание", "text": "was not / were not + глагол-ing. Сокращения: wasn't / weren't. I wasn't sleeping. They weren't working. She wasn't listening."},
-            {"h": "Вопрос", "text": "Was / Were + подлежащее + глагол-ing? Was he working? Were you sleeping? What were you doing at 8 pm? Ответы: Yes, I was. No, I wasn't. Yes, they were. No, they weren't."},
-            {"h": "Past Continuous + Past Simple", "text": "Самая частая конструкция. Past Continuous — длительное действие (фон). Past Simple — короткое действие, которое прервало фон. I was reading a book WHEN the phone rang. She was cooking dinner WHEN he came home. Союзы: when (когда), while (пока). While — обычно с Continuous, when — с Simple."},
-            {"h": "While vs When", "text": "WHILE + Past Continuous: While I was reading, she called. (Пока я читал...). WHEN + Past Simple: I was reading when she called. (Я читал, когда она позвонила). While подчёркивает длительность, when — момент."},
-            {"h": "Два одновременных действия", "text": "I was reading while she was cooking. (Я читал, пока она готовила.) Past Continuous + Past Continuous. Союз while (пока). Оба действия длились одновременно."},
-            {"h": "Маркеры времени", "text": "at 5 o'clock yesterday, at 8 pm last night, all day, all morning, the whole evening, from 6 to 8 pm, when, while. Также: yesterday at this time, last week at this time."},
-            {"h": "Глаголы-исключения", "text": "Как и в Present Continuous, глаголы состояния НЕ используются в Past Continuous: know, like, love, hate, want, need, understand, believe. Нельзя 'I was knowing'. Только I knew."},
-            {"h": "Past Continuous vs Past Simple", "text": "Past Simple — законченное действие: I read a book yesterday. Past Continuous — длительное действие в процессе: I was reading a book at 8 pm yesterday. Past Simple отвечает на «что случилось?». Past Continuous отвечает на «что происходило?»."},
-            {"h": "Для описания атмосферы", "text": "Past Continuous используется для описания обстановки в начале истории: The sun was shining, the birds were singing, and the children were playing in the park. This sets the scene before the main action."},
-            {"h": "Always + Past Continuous", "text": "Конструкция was always + -ing выражает раздражение или повторяющееся действие в прошлом: He was always losing his keys. (Он вечно терял ключи.) She was always complaining. (Она вечно жаловалась.)"},
-            {"h": "Порядок действий в истории", "text": "Обычно: Past Continuous (фон) → Past Simple (событие) → Past Continuous (что происходило после). Например: I was walking home (фон). Suddenly I saw a cat (событие). The cat was sitting on a tree (продолжение)."},
-            {"h": "Разница с Present Continuous", "text": "Present Continuous — сейчас: I am reading. Past Continuous — тогда: I was reading. Смысл тот же, только перенесён в прошлое. Если понимаешь Present Continuous — поймёшь и Past."}
+            {"h": "Когда использовать Past Continuous?", "text": "Past Continuous используется в нескольких случаях: 1) Действие в конкретный момент в прошлом: 'At 8 pm I was reading a book' (В 8 вечера я читал книгу). 2) Фон для другого действия: 'I was cooking when he called' (Я готовил, когда он позвонил). 3) Два одновременных действия: 'I was reading while she was cooking' (Я читал, пока она готовила). 4) Повторяющиеся раздражающие действия с 'always': 'He was always losing his keys' (Он вечно терял ключи)."},
+            
+            {"h": "Как образуется (Формула)", "text": "Формула: подлежащее + was/were + глагол с окончанием -ing. 'I was working' (Я работал). 'He was sleeping' (Он спал). 'They were playing' (Они играли). Was используется для единственного числа (I, he, she, it). Were используется для множественного (you, we, they). Без was/were конструкция не работает. Нельзя сказать 'I working'."},
+            
+            {"h": "Правило -ing", "text": "Обычно просто добавляем -ing: work -> working, play -> playing. Если глагол кончается на -e, убираем e: write -> writing, make -> making. Если короткий слог с ударением, удваиваем согласную: run -> running, sit -> sitting. Если на -ie, меняем на y: die -> dying, lie -> lying. Это базовые правила, которые нужно помнить."},
+            
+            {"h": "Отрицание (wasn't / weren't)", "text": "Отрицание строится добавлением частицы 'not' после was/were. Сокращения: wasn't / weren't. 'I wasn't sleeping' (Я не спал). 'They weren't working' (Они не работали). Никаких did/didn't не нужно. Только was/were + not."},
+            
+            {"h": "Вопрос (Was/Were...?)", "text": "Вопрос строится путем перестановки was/were на первое место. 'Was he working?' (Он работал?). 'Were you sleeping?' (Ты спал?). Ответы: Yes, I was. / No, I wasn't. Yes, they were. / No, they weren't."},
+            
+            {"h": "Past Continuous + Past Simple (Главная связка)", "text": "Это самая частая конструкция в историях. Past Continuous — это фон (что происходило). Past Simple — это событие, которое прервало фон. 'I was reading a book WHEN the phone rang' (Я читал книгу, когда зазвонил телефон). 'She was cooking dinner WHEN he came home' (Она готовила ужин, когда он пришел домой). Союзы: when (когда) и while (пока). While обычно используется с Continuous, when — с Simple."},
+            
+            {"h": "While vs When", "text": "WHILE + Past Continuous: 'While I was reading, she called' (Пока я читал, она позвонила). WHEN + Past Simple: 'I was reading when she called' (Я читал, когда она позвонила). While подчеркивает длительность, when — момент. Если два действия длились одновременно, используй while + Past Continuous + Past Continuous: 'I was reading while she was cooking'."},
+            
+            {"h": "Глаголы-исключения (State Verbs)", "text": "Как и в Present Continuous, глаголы состояния НЕ используются в Past Continuous: know, like, love, hate, want, need, understand, believe. Нельзя сказать 'I was knowing him'. Только 'I knew him'. Это правило важно, потому что новички часто пытаются поставить всё подряд в Continuous."},
+            
+            {"h": "Маркеры времени", "text": "Чтобы понять, что нужен Past Continuous, ищи: at 5 o'clock yesterday, at 8 pm last night, all day, all morning, the whole evening, from 6 to 8 pm, when, while. Также: yesterday at this time, last week at this time. Если видишь эти слова, скорее всего, речь о процессе в прошлом."}
         ],
 
         "tables": [
@@ -3338,16 +3323,6 @@ GRAMMAR_LESSONS = [
                     ["It", "was working", "wasn't working", "Was it working?"],
                     ["We", "were working", "weren't working", "Were we working?"],
                     ["They", "were working", "weren't working", "Were they working?"]
-                ]
-            },
-            {
-                "title": "was vs were",
-                "headers": ["Местоимение", "Форма", "Пример"],
-                "rows": [
-                    ["I", "was", "I was reading"],
-                    ["He / She / It", "was", "He was sleeping"],
-                    ["You", "were", "You were working"],
-                    ["We / They", "were", "We were playing"]
                 ]
             },
             {
@@ -3373,28 +3348,25 @@ GRAMMAR_LESSONS = [
         ],
 
         "mistakes": [
-            {"wrong": "I was read a book.", "right": "I was reading a book.", "why": "После was/were — глагол в -ing"},
-            {"wrong": "They was playing.", "right": "They were playing.", "why": "They — множественное → were"},
-            {"wrong": "He were sleeping.", "right": "He was sleeping.", "why": "He — единственное → was"},
-            {"wrong": "I was knowing him.", "right": "I knew him.", "why": "Know — глагол состояния, не используется в Continuous"},
-            {"wrong": "I was reading when she was calling.", "right": "I was reading when she called.", "why": "Короткое действие (звонок) — Past Simple"},
-            {"wrong": "While I read, she was cooking.", "right": "While I was reading, she was cooking.", "why": "While + длительное действие → Past Continuous"},
-            {"wrong": "I were working at 8 pm.", "right": "I was working at 8 pm.", "why": "I → was"},
-            {"wrong": "She was cook when I came.", "right": "She was cooking when I came.", "why": "После was — глагол в -ing"},
-            {"wrong": "What you were doing?", "right": "What were you doing?", "why": "В вопросе — were перед you"},
-            {"wrong": "He was always complain.", "right": "He was always complaining.", "why": "После was always — глагол в -ing"},
-            {"wrong": "When I was arrived, she was cooking.", "right": "When I arrived, she was cooking.", "why": "Arrive — короткое действие, Past Simple"},
-            {"wrong": "We was watching TV.", "right": "We were watching TV.", "why": "We → were"}
+            {"wrong": "I was read a book.", "right": "I was reading a book.", "why": "После was/were глагол должен быть с -ing."},
+            {"wrong": "They was playing.", "right": "They were playing.", "why": "They — множественное число, поэтому were."},
+            {"wrong": "He were sleeping.", "right": "He was sleeping.", "why": "He — единственное число, поэтому was."},
+            {"wrong": "I was knowing him.", "right": "I knew him.", "why": "Know — глагол состояния, не используется в Continuous."},
+            {"wrong": "I was reading when she was calling.", "right": "I was reading when she called.", "why": "Короткое действие (звонок) — Past Simple."},
+            {"wrong": "While I read, she was cooking.", "right": "While I was reading, she was cooking.", "why": "While + длительное действие -> Past Continuous."},
+            {"wrong": "I were working at 8 pm.", "right": "I was working at 8 pm.", "why": "I -> was."},
+            {"wrong": "She was cook when I came.", "right": "She was cooking when I came.", "why": "После was — глагол в -ing."},
+            {"wrong": "What you were doing?", "right": "What were you doing?", "why": "В вопросе were ставится перед подлежащим."},
+            {"wrong": "He was always complain.", "right": "He was always complaining.", "why": "После was always — глагол в -ing."}
         ],
 
         "lifehacks": [
-            "Запомни пару: Past Continuous (фон) + Past Simple (событие). 'Я читал, когда зазвонил телефон.'",
+            "Запомни пару: Past Continuous (фон) + Past Simple (событие). 'Я читал, когда зазвонил телефон'.",
             "was — для I, he, she, it. were — для you, we, they. Одна буква 'a' — один предмет, 'e' — много.",
             "While + длительное. When + короткое. While я читал — When она позвонила.",
             "Глаголы состояния (know, like, want) — НИКОГДА в Past Continuous. Только Past Simple.",
             "Описание обстановки в рассказе — всегда Past Continuous: 'Солнце светило, дети играли...'",
-            "Видишь 'at 5 pm yesterday' — почти всегда Past Continuous.",
-            "After 'was always' — глагол в -ing. Показывает раздражение: 'Он вечно терял ключи'."
+            "Видишь 'at 5 pm yesterday' — почти всегда Past Continuous."
         ],
 
         "text": {
@@ -3426,7 +3398,7 @@ GRAMMAR_LESSONS = [
             {"type": "choice", "q": "She ___ when I called her.", "options": ["slept", "was sleeping", "sleeps", "is sleeping"], "correct": "was sleeping"},
             {"type": "choice", "q": "They ___ football when it started to rain.", "options": ["played", "were playing", "play", "are playing"], "correct": "were playing"},
             {"type": "choice", "q": "What ___ you ___ at 8 pm?", "options": ["was / doing", "were / doing", "did / do", "are / doing"], "correct": "were / doing"},
-            {"type": "choice", "q": "He ___ his keys again — he was always ___.", "options": ["lost / losing", "was losing / lost", "loses / losing", "lost / loses"], "correct": "lost / losing"},
+            {"type": "choice", "q": "He ___ his keys again - he was always ___.", "options": ["lost / losing", "was losing / lost", "loses / losing", "lost / loses"], "correct": "lost / losing"},
             {"type": "choice", "q": "While I ___ dinner, my sister ___ TV.", "options": ["cooked / watched", "was cooking / was watching", "cooked / was watching", "was cooking / watched"], "correct": "was cooking / was watching"},
             {"type": "choice", "q": "I ___ home when I ___ my old friend.", "options": ["walked / was seeing", "was walking / saw", "walked / saw", "was walking / was seeing"], "correct": "was walking / saw"},
             {"type": "choice", "q": "They ___ all morning yesterday.", "options": ["studied", "were studying", "study", "are studying"], "correct": "were studying"},
@@ -3437,49 +3409,52 @@ GRAMMAR_LESSONS = [
             {"type": "fill", "q": "While she ___ (cook), he ___ (watch) TV.", "answer": "was cooking / was watching"},
             {"type": "fill", "q": "I ___ (walk) home when I ___ (see) him.", "answer": "was walking / saw"},
             {"type": "fill", "q": "We ___ (not / work) at 10 pm.", "answer": "weren't working"},
-            {"type": "error", "q": "Найди ошибку:", "options": ["I was read a book", "I was reading a book", "I were reading a book", "I am reading a book"], "correct": "I was reading a book"},
-            {"type": "error", "q": "Найди ошибку:", "options": ["They was playing", "They were playing", "They are playing", "They is playing"], "correct": "They were playing"},
-            {"type": "error", "q": "Найди правильное:", "options": ["I was knowing him", "I knew him", "I was known him", "I know him yesterday"], "correct": "I knew him"},
-            {"type": "error", "q": "Найди правильное:", "options": ["While I read, she was cooking", "While I was reading, she was cooking", "While I read, she cooked", "While I reading, she was cooking"], "correct": "While I was reading, she was cooking"},
-            {"type": "error", "q": "Найди правильное:", "options": ["I was reading when she was calling", "I was reading when she called", "I read when she was calling", "I was reading when she calls"], "correct": "I was reading when she called"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["I was read a book", "I was reading a book", "I were reading a book", "I am reading a book"], "correct": "I was reading a book"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["They was playing", "They were playing", "They are playing", "They is playing"], "correct": "They were playing"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["I was knowing him", "I knew him", "I was known him", "I know him yesterday"], "correct": "I knew him"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["While I read, she was cooking", "While I was reading, she was cooking", "While I read, she cooked", "While I reading, she was cooking"], "correct": "While I was reading, she was cooking"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["I was reading when she was calling", "I was reading when she called", "I read when she was calling", "I was reading when she calls"], "correct": "I was reading when she called"},
             {"type": "translate", "q": "Переведи: Я читал книгу в 8 вечера.", "answer": "I was reading a book at 8 pm"},
             {"type": "translate", "q": "Переведи: Она спала, когда он позвонил.", "answer": "She was sleeping when he called"},
             {"type": "translate", "q": "Переведи: Что ты делал вчера в 5 часов?", "answer": "What were you doing yesterday at 5"},
             {"type": "translate", "q": "Переведи: Они играли в футбол, когда начался дождь.", "answer": "They were playing football when it started to rain"},
             {"type": "translate", "q": "Переведи: Пока я готовил, она смотрела ТВ.", "answer": "While I was cooking, she was watching TV"},
             {"type": "translate", "q": "Переведи: Я шёл домой, когда увидел друга.", "answer": "I was walking home when I saw a friend"},
-            {"type": "write", "q": "Напиши 3-5 предложений на тему «Что я делал вчера в разное время».", "sample": "Yesterday at 8 am I was having breakfast and reading the news. At noon I was working on a new project. In the evening I was cooking dinner when my friend called. We were talking for an hour. Later I was watching a film while my wife was reading a book."}
+            {"type": "write", "q": "Напиши 3-5 предложений на тему «Что я делал вчера в разное время».", "sample": "Yesterday at 8 am I was having breakfast and reading the news. At noon I was working on a new project. In the evening I was cooking dinner when my friend called. We were talking for an hour."}
         ]
     },
 
-        # ═══════════════════════════════════════════
-    # УРОК — PAST PERFECT (расширенный формат)
+           # ═══════════════════════════════════════════
+    # УРОК — PAST PERFECT (B1)
     # ═══════════════════════════════════════════
     {
         "id": "past_perfect",
-        "module": "B1",
         "title": "Past Perfect",
         "emoji": "⏮️",
         "level": "B1",
+        "module": "B1",
         "intro": "Предпрошедшее время. Действие, которое произошло РАНЬШЕ другого действия в прошлом. «Когда я пришёл, они уже ушли» — вот здесь нужен Past Perfect. Ключевое время для последовательности событий.",
-        "why": "Past Perfect — это «прошлое в прошлом». Он нужен, когда ты рассказываешь о двух событиях, и одно случилось РАНЬШЕ другого. Без него невозможно выстроить хронологию: «Я пришёл на вокзал, но поезд уже ушёл» — тут два действия, и поезд ушёл раньше. Английский требует Past Perfect для того, что случилось раньше, и Past Simple — для того, что позже. Это время часто используется в историях, отчётах, объяснениях: «Я не пошёл в кино, потому что уже посмотрел фильм».",
+        
+        "why": "Представь, что ты рассказываешь другу историю: «Я пришел на вокзал, но поезд ушел». В русском языке мы понимаем последовательность из контекста. В английском, если ты скажешь 'I arrived at the station, the train left', это будет звучать так, будто ты пришел, а потом поезд ушел (то есть ты успел на него). Чтобы показать, что поезд ушел ДО твоего прихода, нужно использовать Past Perfect: 'When I arrived, the train had left'. Без этого времени твои рассказы будут путать слушателя. Past Perfect — это машина времени, которая позволяет тебе вернуться в еще более раннее прошлое, чтобы объяснить причины или хронологию событий.",
 
         "rules": [
-            {"h": "Когда использовать", "text": "1) Действие раньше другого в прошлом: When I arrived, they had already left. 2) С before / after: After I had finished work, I went home. 3) Причина в прошлом: I was tired because I hadn't slept. 4) С reported speech: He said he had finished. 5) С third conditional: If I had known, I would have told you."},
-            {"h": "Как образуется", "text": "had + Past Participle (третья форма глагола). Форма 'had' одинакова для ВСЕХ лиц — I had worked, you had worked, he had worked, she had worked, we had worked, they had worked. Никаких изменений! Это самая простая часть."},
-            {"h": "Правильные глаголы", "text": "had + глагол + -ed. work → had worked, play → had played, finish → had finished. Правило добавления -ed такое же, как в Past Simple и Present Perfect."},
-            {"h": "Неправильные глаголы", "text": "had + третья форма из таблицы. go → had gone, eat → had eaten, see → had seen, do → had done, take → had taken, write → had written. Третья форма — та же, что в Present Perfect."},
-            {"h": "Отрицание", "text": "had not (hadn't) + Past Participle. I hadn't finished. She hadn't called. They hadn't arrived. Всегда с 'had', не с did!"},
-            {"h": "Вопрос", "text": "Had + подлежащее + Past Participle? Had you finished? Had she called? Where had you been? Ответы: Yes, I had. No, I hadn't."},
-            {"h": "Past Perfect + Past Simple", "text": "ГЛАВНАЯ конструкция. Past Perfect — что случилось РАНЬШЕ. Past Simple — что случилось ПОЗЖЕ. When I arrived at the station, the train had already left. (Сначала поезд ушёл, потом я пришёл.) Порядок в предложении может быть любым — время указывает на хронологию."},
-            {"h": "Before и After", "text": "BEFORE + Past Simple (позже): Before I went to work, I had had breakfast. AFTER + Past Perfect (раньше): After I had finished work, I went home. Логика: after — что раньше (Perfect), before — что позже (Simple)."},
-            {"h": "Already, Just, Never, Ever", "text": "Те же маркеры, что в Present Perfect, но для Past Perfect. They had already left. She had just finished. I had never seen such a thing. Had you ever been there before?"},
-            {"h": "For и Since", "text": "Как в Present Perfect: for + период, since + точка. But: I had lived there for 5 years (до определённого момента в прошлом). He had worked there since 2010 (до какого-то события)."},
-            {"h": "Past Perfect vs Past Simple", "text": "Past Simple — просто факт из прошлого: I ate breakfast. Past Perfect — что было РАНЬШЕ другого события: I had eaten breakfast before I left. Если нет второго события в прошлом — Past Perfect не нужен."},
-            {"h": "Past Perfect Continuous", "text": "Отдельное время: had been + -ing. Используется, когда действие длилось какое-то время ДО другого события. I had been waiting for 2 hours when she finally arrived. (Я ждал 2 часа до того, как она пришла.)"},
-            {"h": "В рассказах", "text": "Past Perfect используется, когда автор возвращается назад во времени: 'Он вошёл в комнату (Past Simple). Он был здесь раньше (Past Perfect). Всё изменилось (Past Simple).' Возврат назад — всегда Past Perfect."},
-            {"h": "С 'by the time'", "text": "By the time — к тому моменту, как. By the time I arrived, they had already eaten. By the time she called, I had finished. Всегда Past Perfect после by the time."},
-            {"h": "С глаголами мысли", "text": "После think, know, realize, remember — можно использовать Past Perfect: I thought I had seen him before. I realized I had forgotten my keys. Особенно когда говоришь о воспоминании в прошлом."}
+            {"h": "Что такое Past Perfect и зачем он нужен?", "text": "Past Perfect — это «прошлое в прошлом». Он используется, когда у нас есть два действия в прошлом, и нам нужно показать, что одно из них произошло РАНЬШЕ другого. Мы как бы ставим маркер: «Внимание, это случилось до того, как случилось основное событие». Например: 'When I arrived at the party, everyone had gone home' (Когда я пришел на вечеринку, все уже ушли домой). Сначала все ушли, потом я пришел. Именно поэтому «ушли» — это Past Perfect (had gone), а «пришел» — обычное Past Simple (arrived)."},
+            
+            {"h": "Как образуется (Формула)", "text": "Формула очень простая: подлежащее + had + третья форма глагола (Past Participle / V3). Форма 'had' одинаковая для ВСЕХ лиц и чисел. Нет никаких 'hads' или 'hadde'. 'I had worked' (Я поработал до этого). 'She had gone' (Она ушла до этого). 'They had eaten' (Они поели до этого). Третья форма у правильных глаголов — это -ed (worked, played). У неправильных — своя форма (go -> gone, eat -> eaten, see -> seen)."},
+            
+            {"h": "Неправильные глаголы (V3)", "text": "В Past Perfect, как и в Present Perfect, мы используем ТРЕТЬЮ форму глагола (V3). Это самое важное. Нельзя использовать вторую форму (V2). Нельзя сказать 'I had went'. Только 'I had gone'. Если ты не уверен в третьей форме, лучше подсмотреть в таблицу неправильных глаголов. Самые частые: be - was/were - been, go - went - gone, do - did - done, have - had - had, see - saw - seen, make - made - made."},
+            
+            {"h": "Отрицание (hadn't)", "text": "Отрицание строится добавлением частицы 'not' к 'had'. Сокращение — 'hadn't'. 'I hadn't finished my work when he called' (Я не закончил работу, когда он позвонил). 'She hadn't seen him before' (Она не видела его раньше). Никаких did/didn't не нужно. Только had + not."},
+            
+            {"h": "Вопрос (Had...?)", "text": "Вопрос строится перестановкой 'had' на первое место. 'Had you finished your work before he came?' (Ты закончил работу до того, как он пришел?). 'Had she seen him before?' (Она видела его раньше?). Ответы: Yes, I had. / No, I hadn't."},
+            
+            {"h": "Past Perfect + Past Simple (Главная связка)", "text": "Это самая частая конструкция. Past Perfect показывает, что случилось РАНЬШЕ. Past Simple показывает, что случилось ПОЗЖЕ. Порядок в предложении может быть любым, но смысл всегда один: 'When I arrived (позже), the train had left (раньше)'. Или: 'The train had left (раньше) when I arrived (позже)'. Союзы, которые часто используются: when (когда), before (до того как), after (после того как), by the time (к тому моменту как)."},
+            
+            {"h": "Before и After (Как не запутаться)", "text": "С союзом AFTER мы используем Past Perfect, потому что действие после него произошло раньше: 'After I had finished work, I went home' (После того как я закончил работу, я пошел домой). С союзом BEFORE мы используем Past Simple, потому что действие после него произошло позже: 'Before I went home, I had finished work' (До того как я пошел домой, я закончил работу). Но в разговорной речи sometimes можно использовать Past Simple в обоих случаях, но на экзаменах требуют именно так."},
+            
+            {"h": "By the time (К тому моменту)", "text": "Очень частая конструкция. 'By the time' переводится как «к тому моменту, как». После 'by the time' мы используем Past Simple (это точка отсчета), а для действия, которое завершилось до этого момента — Past Perfect. 'By the time I arrived, they had already eaten' (К тому моменту, как я пришел, они уже поели). 'By the time she called, I had finished' (К тому моменту, как она позвонила, я уже закончил)."},
+            
+            {"h": "When использовать Past Perfect, а когда Past Simple?", "text": "Если в предложении только ОДНО действие в прошлом, используй только Past Simple. 'I ate breakfast' (Я поел). Past Perfect нужен ТОЛЬКО тогда, когда есть два действия, и нужно подчеркнуть, что одно из них было раньше другого. Нельзя говорить 'I had eaten breakfast' просто так, без контекста. Это ошибка."}
         ],
 
         "tables": [
@@ -3489,23 +3464,9 @@ GRAMMAR_LESSONS = [
                 "rows": [
                     ["I", "had worked", "hadn't worked", "Had I worked?"],
                     ["You", "had worked", "hadn't worked", "Had you worked?"],
-                    ["He", "had worked", "hadn't worked", "Had he worked?"],
-                    ["She", "had worked", "hadn't worked", "Had she worked?"],
-                    ["It", "had worked", "hadn't worked", "Had it worked?"],
+                    ["He / She / It", "had worked", "hadn't worked", "Had he worked?"],
                     ["We", "had worked", "hadn't worked", "Had we worked?"],
                     ["They", "had worked", "hadn't worked", "Had they worked?"]
-                ]
-            },
-            {
-                "title": "Спряжение глагола go (неправильный)",
-                "headers": ["Местоимение", "Утверждение", "Отрицание", "Вопрос"],
-                "rows": [
-                    ["I", "had gone", "hadn't gone", "Had I gone?"],
-                    ["You", "had gone", "hadn't gone", "Had you gone?"],
-                    ["He", "had gone", "hadn't gone", "Had he gone?"],
-                    ["She", "had gone", "hadn't gone", "Had she gone?"],
-                    ["We", "had gone", "hadn't gone", "Had we gone?"],
-                    ["They", "had gone", "hadn't gone", "Had they gone?"]
                 ]
             },
             {
@@ -3524,35 +3485,32 @@ GRAMMAR_LESSONS = [
                 "rows": [
                     ["before", "Past Simple (что позже)", "Before I left, I had eaten"],
                     ["after", "Past Perfect (что раньше)", "After I had eaten, I left"],
-                    ["before", "Проще: Before I left, I ate", "Both are correct"],
-                    ["after", "Проще: After I ate, I left", "Both are correct"]
+                    ["by the time", "Past Perfect (что раньше)", "By the time I arrived, they had left"]
                 ]
             }
         ],
 
         "mistakes": [
-            {"wrong": "When I arrived, they already left.", "right": "When I arrived, they had already left.", "why": "Действие раньше — Past Perfect"},
-            {"wrong": "I had went home.", "right": "I had gone home.", "why": "После had — третья форма (gone)"},
-            {"wrong": "She had saw him.", "right": "She had seen him.", "why": "See → saw → seen. После had — seen"},
-            {"wrong": "I had eat breakfast.", "right": "I had eaten breakfast.", "why": "Eat → ate → eaten. После had — eaten"},
-            {"wrong": "Did you had finished?", "right": "Had you finished?", "why": "Вопрос в Past Perfect — без did"},
-            {"wrong": "I didn't had finished.", "right": "I hadn't finished.", "why": "Отрицание — hadn't, не didn't had"},
-            {"wrong": "After I finished work, I had gone home.", "right": "After I had finished work, I went home.", "why": "После after — Past Perfect (что раньше), потом Past Simple"},
-            {"wrong": "He had wrote a book.", "right": "He had written a book.", "why": "Write → wrote → written"},
-            {"wrong": "She was tired because she didn't slept.", "right": "She was tired because she hadn't slept.", "why": "Причина в прошлом — Past Perfect"},
-            {"wrong": "I had been knowing him.", "right": "I had known him.", "why": "Know — глагол состояния, не используется в Continuous"},
-            {"wrong": "By the time I arrived, they ate.", "right": "By the time I arrived, they had eaten.", "why": "После by the time — Past Perfect"},
-            {"wrong": "When she came, I already finished.", "right": "When she came, I had already finished.", "why": "Раньше — Past Perfect"}
+            {"wrong": "When I arrived, they already left.", "right": "When I arrived, they had already left.", "why": "Действие раньше — Past Perfect."},
+            {"wrong": "I had went home.", "right": "I had gone home.", "why": "После had — третья форма (gone)."},
+            {"wrong": "She had saw him.", "right": "She had seen him.", "why": "See - saw - seen. После had - seen."},
+            {"wrong": "I had eat breakfast.", "right": "I had eaten breakfast.", "why": "Eat - ate - eaten. После had - eaten."},
+            {"wrong": "Did you had finished?", "right": "Had you finished?", "why": "Вопрос в Past Perfect без did."},
+            {"wrong": "I didn't had finished.", "right": "I hadn't finished.", "why": "Отрицание - hadn't, не didn't had."},
+            {"wrong": "After I finished work, I had gone home.", "right": "After I had finished work, I went home.", "why": "После after - Past Perfect (что раньше), потом Past Simple."},
+            {"wrong": "He had wrote a book.", "right": "He had written a book.", "why": "Write - wrote - written."},
+            {"wrong": "She was tired because she didn't slept.", "right": "She was tired because she hadn't slept.", "why": "Причина в прошлом - Past Perfect."},
+            {"wrong": "I had been knowing him.", "right": "I had known him.", "why": "Know - глагол состояния, не используется в Continuous."},
+            {"wrong": "By the time I arrived, they ate.", "right": "By the time I arrived, they had eaten.", "why": "После by the time - Past Perfect."}
         ],
 
         "lifehacks": [
             "Past Perfect — это «прошлое в прошлом». Если есть два события, и одно раньше — оно в Past Perfect.",
-            "had — одинаковый для всех. Запомни, никаких hads, haded и т.д.",
-            "После had — ТРЕТЬЯ форма (как в Present Perfect). go → had gone, eat → had eaten.",
-            "After + Past Perfect, потом Past Simple. Порядок как в жизни: сначала первое, потом второе.",
-            "By the time + Past Simple → Past Perfect. Запомни пару.",
-            "Если в предложении только одно действие в прошлом — Past Perfect не нужен. Только Past Simple.",
-            "Причина в прошлом — тоже Past Perfect: 'Я устал, потому что не спал' = I was tired because I hadn't slept."
+            "had — одинаковый для всех. Запомни, никаких hads, haded.",
+            "После had — ТРЕТЬЯ форма (как в Present Perfect). go -> had gone.",
+            "After + Past Perfect, потом Past Simple. Порядок как в жизни.",
+            "By the time + Past Simple -> Past Perfect. Запомни пару.",
+            "Если в предложении только одно действие в прошлом — Past Perfect не нужен."
         ],
 
         "text": {
@@ -3595,48 +3553,51 @@ GRAMMAR_LESSONS = [
             {"type": "fill", "q": "By the time they came, we ___ (already / eat).", "answer": "had already eaten"},
             {"type": "fill", "q": "He said he ___ (finish) the project.", "answer": "had finished"},
             {"type": "fill", "q": "I was tired because I ___ (not / sleep).", "answer": "hadn't slept"},
-            {"type": "error", "q": "Найди правильное:", "options": ["I had went home", "I had gone home", "I had go home", "I had going home"], "correct": "I had gone home"},
-            {"type": "error", "q": "Найди правильное:", "options": ["She had saw him", "She had seen him", "She had see him", "She had seeing him"], "correct": "She had seen him"},
-            {"type": "error", "q": "Найди правильное:", "options": ["When I arrived, they already left", "When I arrived, they had already left", "When I arrived, they have already left", "When I arrived, they were already left"], "correct": "When I arrived, they had already left"},
-            {"type": "error", "q": "Найди правильное:", "options": ["Did you had finished?", "Had you finished?", "Have you had finished?", "Were you finished?"], "correct": "Had you finished?"},
-            {"type": "error", "q": "Найди правильное:", "options": ["I didn't had finished", "I hadn't finished", "I hadn't finish", "I not finished"], "correct": "I hadn't finished"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["I had went home", "I had gone home", "I had go home", "I had going home"], "correct": "I had gone home"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["She had saw him", "She had seen him", "She had see him", "She had seeing him"], "correct": "She had seen him"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["When I arrived, they already left", "When I arrived, they had already left", "When I arrived, they have already left", "When I arrived, they were already left"], "correct": "When I arrived, they had already left"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["Did you had finished?", "Had you finished?", "Have you had finished?", "Were you finished?"], "correct": "Had you finished?"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["I didn't had finished", "I hadn't finished", "I hadn't finish", "I not finished"], "correct": "I hadn't finished"},
             {"type": "translate", "q": "Переведи: Когда я пришёл, они уже ушли.", "answer": "When I arrived, they had already left"},
             {"type": "translate", "q": "Переведи: Я устал, потому что не спал.", "answer": "I was tired because I hadn't slept"},
             {"type": "translate", "q": "Переведи: После того как я закончил работу, я пошёл домой.", "answer": "After I had finished work, I went home"},
             {"type": "translate", "q": "Переведи: К тому моменту, как она позвонила, я уже закончил.", "answer": "By the time she called, I had already finished"},
             {"type": "translate", "q": "Переведи: Он сказал, что прочитал книгу.", "answer": "He said he had read the book"},
-            {"type": "write", "q": "Напиши 3-5 предложений на тему «Что я сделал до того, как что-то случилось вчера».", "sample": "Yesterday I had already had breakfast before I went to work. I had finished all my emails by 10 am. By the time my colleague arrived, I had already prepared the presentation. I had almost forgotten my lunch, but I remembered in time. After I had finished work, I went to the gym."}
+            {"type": "write", "q": "Напиши 3-5 предложений на тему «Что я сделал до того, как что-то случилось вчера».", "sample": "Yesterday I had already had breakfast before I went to work. I had finished all my emails by 10 am. By the time my colleague arrived, I had already prepared the presentation. I had almost forgotten my lunch, but I remembered in time."}
         ]
     },
 
-        # ═══════════════════════════════════════════
-    # УРОК — PRESENT PERFECT CONTINUOUS (расширенный формат)
+    # ═══════════════════════════════════════════
+    # УРОК — PRESENT PERFECT CONTINUOUS (B1)
     # ═══════════════════════════════════════════
     {
         "id": "present_perfect_continuous",
-        "module": "B1",
         "title": "Present Perfect Continuous",
         "emoji": "🔄",
         "level": "B1",
-        "intro": "Настоящее совершённое длительное время. Действие началось в прошлом, продолжается сейчас или только что закончилось. «Я жду уже 2 часа», «Она работает здесь с 2020». Ключевое время для выражения длительности.",
-        "why": "Present Perfect Continuous — это «мостик» между Present Perfect и Present Continuous. Он говорит о действии, которое ДЛИТСЯ уже какое-то время и ещё не закончилось. Или только что закончилось, но результат виден. Без него ты не скажешь «Я учу английский 5 лет», «Он ждёт с утра», «Мы работаем над проектом уже месяц». Это время звучит очень естественно для носителей и показывает, что ты не просто «знаешь правила», а реально используешь язык. Особенно часто — с for и since.",
+        "module": "B1",
+        "intro": "Настоящее совершённое длительное время. Действие началось в прошлом, продолжается сейчас или только что закончилось, но результат виден. «Я жду уже 2 часа», «Она работает здесь с 2020». Ключевое время для выражения длительности.",
+        
+        "why": "Представь, что ты пришел на встречу, а друг опаздывает. Ты звонишь ему и говоришь: «Я жду тебя уже 40 минут!». Если ты скажешь 'I wait for you for 40 minutes', это будет звучать как бред сумасшедшего. Если скажешь 'I am waiting for 40 minutes', носитель подумает, что ты путаешь времена. Правильно только одно: 'I have been waiting for 40 minutes'. Present Perfect Continuous — это единственное время, которое передает эту самую длительность, которая началась в прошлом и длится до сих пор. Без него ты не сможешь пожаловаться на долгую работу, рассказать, как долго ты учишь английский, или объяснить, почему ты такой уставший (потому что ты весь день убирался).",
 
         "rules": [
-            {"h": "Когда использовать", "text": "1) Действие длится до сих пор: I have been learning English for 5 years (и сейчас учу). 2) Только что закончилось, результат виден: I have been running (и я запыхался). 3) С for / since: She has been working here since 2020. 4) Временные ситуации: I have been staying with my parents this week. 5) Объяснение текущей ситуации: Why are you so tired? — I have been cleaning all day."},
-            {"h": "Как образуется", "text": "have been / has been + глагол-ing. I have been working. She has been reading. They have been playing. have been — для I / you / we / they. has been — для he / she / it. ВАЖНО: 'been' — это третья форма от 'be'. Всегда 'been', не 'be'."},
-            {"h": "Правило -ing", "text": "Обычно + ing: work → working, play → playing. Если кончается на -e: убираем e + ing (write → writing, make → making). Если короткий слог и ударение: удваиваем согласную (run → running, sit → sitting). Если на -ie: ie → y + ing (die → dying, lie → lying)."},
-            {"h": "Отрицание", "text": "haven't been / hasn't been + глагол-ing. I haven't been sleeping well. She hasn't been feeling good. They haven't been working much lately."},
-            {"h": "Вопрос", "text": "Have / Has + подлежащее + been + глагол-ing? Have you been waiting long? Has she been crying? How long have you been studying English? Ответы: Yes, I have. No, I haven't."},
-            {"h": "Разница с Present Perfect", "text": "Present Perfect — результат (I have read 5 books this year). Present Perfect Continuous — длительность (I have been reading for 3 hours). Первый отвечает на 'что сделал?', второй на 'сколько делал?'."},
-            {"h": "Разница с Present Continuous", "text": "Present Continuous — прямо сейчас: I am reading (в моменте). Present Perfect Continuous — длится уже какое-то время: I have been reading for 3 hours (с прошлого, ещё не закончил)."},
-            {"h": "For и Since", "text": "FOR + период времени: for 5 years, for 3 hours, for a week. SINCE + точка отсчёта: since 2020, since Monday, since 9 am. Пример: I have been waiting for 2 hours. I have been waiting since 9 am. Оба правильны, но с разной логикой."},
-            {"h": "Только что закончилось", "text": "Когда действие только что закончилось, но результат виден: I have been running — I'm tired. She has been cooking — the kitchen smells great. They have been painting — their hands are dirty."},
-            {"h": "Не используется с глаголами состояния", "text": "Как и Present Continuous, Present Perfect Continuous НЕ используется с глаголами состояния: know, like, love, want, need, understand, believe. НЕ 'I have been knowing him for 5 years', а 'I have known him for 5 years'."},
-            {"h": "С 'how long'", "text": "How long have you been learning English? How long has she been waiting? Это самая частая конструкция — вопрос о длительности. Отвечаем: I have been learning for 5 years."},
-            {"h": "Маркеры времени", "text": "for (в течение), since (с), how long (как долго), all day (весь день), all morning (всё утро), lately (в последнее время), recently (недавно), these days (в эти дни)."},
-            {"h": "Состояние vs процесс", "text": "Иногда разница между Present Perfect и Present Perfect Continuous тонкая. Present Perfect подчёркивает результат: I have painted the wall (стена готова). Present Perfect Continuous подчёркивает процесс: I have been painting the wall (и я весь в краске)."},
-            {"h": "В новостях и объяснениях", "text": "Why is the ground wet? — It has been raining. Why are your eyes red? — I have been crying. Это классические примеры: действие только что закончилось, но результат виден сейчас."},
-            {"h": "Изменения и развитие", "text": "Present Perfect Continuous может показывать постепенные изменения: The climate has been getting warmer. My English has been improving. Ключевое слово — 'gradually' или 'slowly'."}
+            {"h": "Что такое Present Perfect Continuous и зачем он нужен?", "text": "Present Perfect Continuous (PPC) — это «мостик» между Present Perfect и Present Continuous. Он говорит о действии, которое ДЛИТСЯ уже какое-то время и еще не закончилось. Или только что закончилось, но результат виден. Главный акцент в этом времени делается не на результате (что сделано), а на ПРОЦЕССЕ (как долго это делается)."},
+            
+            {"h": "Как образуется (Формула)", "text": "Формула: подлежащее + have/has + been + глагол с окончанием -ing. 'I have been working' (Я работаю уже какое-то время). 'She has been reading' (Она читает). 'They have been playing' (Они играют). Have been — для I, you, we, they. Has been — для he, she, it. Важно: 'been' — это третья форма от глагола 'be'. Всегда 'been', не 'be'."},
+            
+            {"h": "Правило -ing", "text": "Обычно + ing: work -> working, play -> playing. Если глагол кончается на -e, убираем e: write -> writing, make -> making. Если короткий слог с ударением, удваиваем согласную: run -> running, sit -> sitting. Если на -ie, меняем на y: die -> dying, lie -> lying."},
+            
+            {"h": "Отрицание (haven't been / hasn't been)", "text": "Отрицание строится добавлением 'not' к have/has. 'I haven't been sleeping well' (Я плохо сплю в последнее время). 'She hasn't been feeling good' (Она чувствует себя не очень). 'They haven't been working much lately' (Они мало работают в последнее время)."},
+            
+            {"h": "Вопрос (Have you been...?)", "text": "Вопрос строится перестановкой have/has на первое место. 'Have you been waiting long?' (Ты долго ждешь?). 'Has she been crying?' (Она плакала?). 'How long have you been studying English?' (Как долго ты учишь английский?)."},
+            
+            {"h": "Present Perfect vs PPC (Главное отличие)", "text": "Present Perfect (PP) отвечает на вопрос «что сделал?» (результат). PPC отвечает на вопрос «сколько делал?» (длительность). Сравни: 'I have read 5 books this year' (Я прочитал 5 книг в этом году — результат). 'I have been reading for 3 hours' (Я читаю уже 3 часа — процесс). Если тебе важен результат — PP. Если важен процесс — PPC."},
+            
+            {"h": "Глаголы состояния (State Verbs) — исключение", "text": "Как и в Present Continuous, глаголы состояния НЕ используются в PPC. Это know, like, love, want, need, understand, believe. Мы не говорим 'I have been knowing him for 5 years'. Мы говорим 'I have known him for 5 years' (Present Perfect). Запомни это, потому что это частая ошибка."},
+            
+            {"h": "For и Since", "text": "PPC часто используется с этими словами. FOR + период времени (for 5 years, for 2 hours). SINCE + точка отсчета (since 2020, since Monday). Пример: 'I have been waiting for 2 hours' (Я жду уже 2 часа). 'I have been living here since 2020' (Я живу здесь с 2020 года)."},
+            
+            {"h": "Действие только что закончилось", "text": "PPC используется, когда действие только что закончилось, но результат виден сейчас. Почему ты такой уставший? — 'I have been running' (Я бегал). Почему у тебя руки в краске? — 'I have been painting' (Я красил). Почему глаза красные? — 'I have been crying' (Я плакал)."}
         ],
 
         "tables": [
@@ -3646,9 +3607,7 @@ GRAMMAR_LESSONS = [
                 "rows": [
                     ["I", "have been working", "haven't been working", "Have I been working?"],
                     ["You", "have been working", "haven't been working", "Have you been working?"],
-                    ["He", "has been working", "hasn't been working", "Has he been working?"],
-                    ["She", "has been working", "hasn't been working", "Has she been working?"],
-                    ["It", "has been working", "hasn't been working", "Has it been working?"],
+                    ["He / She / It", "has been working", "hasn't been working", "Has he been working?"],
                     ["We", "have been working", "haven't been working", "Have we been working?"],
                     ["They", "have been working", "haven't been working", "Have they been working?"]
                 ]
@@ -3662,41 +3621,20 @@ GRAMMAR_LESSONS = [
                     ["Вопрос", "Сколько сделал?", "Сколько делаю?"],
                     ["Маркеры", "already, just, yet", "for, since, how long"]
                 ]
-            },
-            {
-                "title": "For vs Since",
-                "headers": ["Слово", "Значение", "Пример"],
-                "rows": [
-                    ["for", "период времени", "for 5 years, for 3 hours, for a week"],
-                    ["since", "точка отсчёта", "since 2020, since Monday, since 9 am"]
-                ]
-            },
-            {
-                "title": "Глаголы состояния — исключения",
-                "headers": ["Глагол", "Нельзя (PPC)", "Правильно (PP)"],
-                "rows": [
-                    ["know", "I have been knowing him", "I have known him"],
-                    ["like", "I have been liking pizza", "I have liked pizza"],
-                    ["want", "I have been wanting a car", "I have wanted a car"],
-                    ["believe", "I have been believing", "I have believed"],
-                    ["understand", "I have been understanding", "I have understood"]
-                ]
             }
         ],
 
         "mistakes": [
-            {"wrong": "I have been know him for 5 years.", "right": "I have known him for 5 years.", "why": "Know — глагол состояния, не используется в Continuous"},
-            {"wrong": "I have working here for 2 years.", "right": "I have been working here for 2 years.", "why": "Нужен 'been' — have been + -ing"},
-            {"wrong": "She has work here since 2020.", "right": "She has been working here since 2020.", "why": "После has — been + глагол в -ing"},
-            {"wrong": "I am waiting for 2 hours.", "right": "I have been waiting for 2 hours.", "why": "For + период → Present Perfect Continuous, не Present Continuous"},
-            {"wrong": "How long you have been learning?", "right": "How long have you been learning?", "why": "В вопросе — have перед you"},
-            {"wrong": "I have been read a book.", "right": "I have been reading a book.", "why": "После been — глагол в -ing"},
-            {"wrong": "She has been cook dinner.", "right": "She has been cooking dinner.", "why": "После been — глагол в -ing"},
-            {"wrong": "We have been friends for 10 years.", "right": "We have been friends for 10 years.", "why": "Здесь 'have been friends' — правильно, потому что это состояние, не действие. Форма без -ing."},
-            {"wrong": "I have been wanting to go.", "right": "I have wanted to go.", "why": "Want — глагол состояния"},
-            {"wrong": "They have been played football.", "right": "They have been playing football.", "why": "После been — глагол в -ing, не Past Participle"},
-            {"wrong": "I have been live here for a year.", "right": "I have been living here for a year.", "why": "После been — глагол в -ing"},
-            {"wrong": "He has been runing.", "right": "He has been running.", "why": "Удвоение согласной: run → running"}
+            {"wrong": "I have been know him for 5 years.", "right": "I have known him for 5 years.", "why": "Know — глагол состояния, не используется в Continuous."},
+            {"wrong": "I have working here for 2 years.", "right": "I have been working here for 2 years.", "why": "Нужен 'been' — have been + -ing."},
+            {"wrong": "She has work here since 2020.", "right": "She has been working here since 2020.", "why": "После has — been + глагол в -ing."},
+            {"wrong": "I am waiting for 2 hours.", "right": "I have been waiting for 2 hours.", "why": "For + период -> Present Perfect Continuous."},
+            {"wrong": "How long you have been learning?", "right": "How long have you been learning?", "why": "В вопросе have ставится перед подлежащим."},
+            {"wrong": "I have been read a book.", "right": "I have been reading a book.", "why": "После been — глагол в -ing."},
+            {"wrong": "She has been cook dinner.", "right": "She has been cooking dinner.", "why": "После been — глагол в -ing."},
+            {"wrong": "I have been wanting to go.", "right": "I have wanted to go.", "why": "Want — глагол состояния."},
+            {"wrong": "They have been played football.", "right": "They have been playing football.", "why": "После been — глагол в -ing, не V3."},
+            {"wrong": "He has been runing.", "right": "He has been running.", "why": "Удвоение согласной: run -> running."}
         ],
 
         "lifehacks": [
@@ -3705,14 +3643,13 @@ GRAMMAR_LESSONS = [
             "Глаголы состояния (know, like, want) — НЕ используются в этой форме. Только Present Perfect: I have known.",
             "После 'been' — всегда -ing. been working, been reading, been doing. Не 'been work'.",
             "Только что закончилось, но результат виден: 'I have been running' (я запыхался). Классика.",
-            "How long have you been...? — самая частая конструкция. Отвечай: for / since + время.",
-            "Если путаешь с Present Perfect — спроси себя: тебе важен РЕЗУЛЬТАТ (Perfect) или ПРОЦЕСС (Perfect Continuous)?"
+            "How long have you been...? — самая частая конструкция."
         ],
 
         "text": {
             "title": "Maria's Big Project",
             "paragraphs": [
-                "Maria has been working at a design studio for three years now. She has been doing really well — her boss has already given her two big projects. Right now, she has been working on a new project for about two months. It has been taking all her energy.",
+                "Maria has been working at a design studio for three years now. She has been doing really well - her boss has already given her two big projects. Right now, she has been working on a new project for about two months. It has been taking all her energy.",
                 "Her colleagues have been helping her a lot. They have been meeting every morning to discuss the work. Some of them have been staying late with her to finish the details. Maria has been feeling very grateful for their support.",
                 "Her husband has been cooking dinner every night because Maria has been coming home so late. Their children have been missing her, but they understand. Maria has been promising to take a holiday after this project.",
                 "The project has been going well, but it has been quite stressful. Maria has been sleeping only 5 hours a night. She has been drinking too much coffee, and she hasn't been exercising at all. She knows she has been neglecting her health.",
@@ -3728,9 +3665,7 @@ GRAMMAR_LESSONS = [
             {"q": "Why has Maria been coming home late?", "options": ["Traffic", "Working on the project", "Visiting friends", "Going to the gym"], "correct": "Working on the project"},
             {"q": "How many hours has Maria been sleeping?", "options": ["8 hours", "6 hours", "5 hours", "4 hours"], "correct": "5 hours"},
             {"q": "What has Maria been dreaming about?", "options": ["A new job", "The project finishing", "Going on holiday", "Buying a car"], "correct": "The project finishing"},
-            {"q": "Has Maria been complaining?", "options": ["Yes, a lot", "No, she hasn't", "Sometimes", "Only to her husband"], "correct": "No, she hasn't"},
-            {"q": "What has been improving every week?", "options": ["Her salary", "Her skills", "The office", "The project"], "correct": "Her skills"},
-            {"q": "How much longer until the project is done?", "options": ["One week", "Two weeks", "One month", "Six months"], "correct": "Two weeks"}
+            {"q": "Has Maria been complaining?", "options": ["Yes, a lot", "No, she hasn't", "Sometimes", "Only to her husband"], "correct": "No, she hasn't"}
         ],
 
         "test": [
@@ -3738,7 +3673,7 @@ GRAMMAR_LESSONS = [
             {"type": "choice", "q": "She ___ here since 2020.", "options": ["works", "has worked", "has been working", "is working"], "correct": "has been working"},
             {"type": "choice", "q": "How long ___ you ___ for me?", "options": ["are / waiting", "have / waited", "have / been waiting", "did / wait"], "correct": "have / been waiting"},
             {"type": "choice", "q": "They ___ for 3 hours.", "options": ["have walked", "have been walking", "walked", "are walking"], "correct": "have been walking"},
-            {"type": "choice", "q": "Why are your eyes red? — I ___.", "options": ["cried", "have cried", "have been crying", "am crying"], "correct": "have been crying"},
+            {"type": "choice", "q": "Why are your eyes red? - I ___.", "options": ["cried", "have cried", "have been crying", "am crying"], "correct": "have been crying"},
             {"type": "choice", "q": "The ground is wet. It ___ raining.", "options": ["has been", "is", "was", "has"], "correct": "has been"},
             {"type": "choice", "q": "She ___ a lot of coffee lately.", "options": ["drinks", "drank", "has drunk", "has been drinking"], "correct": "has been drinking"},
             {"type": "choice", "q": "I ___ for this company for 10 years.", "options": ["work", "have worked", "have been working", "am working"], "correct": "have been working"},
@@ -3748,49 +3683,50 @@ GRAMMAR_LESSONS = [
             {"type": "fill", "q": "How long ___ you ___ (learn) English?", "answer": "have been learning"},
             {"type": "fill", "q": "He ___ (not / sleep) well lately.", "answer": "hasn't been sleeping"},
             {"type": "fill", "q": "The children ___ (play) in the garden all day.", "answer": "have been playing"},
-            {"type": "fill", "q": "Why is she tired? — She ___ (clean) the house.", "answer": "has been cleaning"},
-            {"type": "error", "q": "Найди правильное:", "options": ["I have working here for a year", "I have been working here for a year", "I have been work here for a year", "I am working here for a year"], "correct": "I have been working here for a year"},
-            {"type": "error", "q": "Найди правильное:", "options": ["She has work here since 2020", "She has been working here since 2020", "She has been work here since 2020", "She is working here since 2020"], "correct": "She has been working here since 2020"},
-            {"type": "error", "q": "Найди правильное:", "options": ["I have been knowing him for 5 years", "I have known him for 5 years", "I have been know him for 5 years", "I know him for 5 years"], "correct": "I have known him for 5 years"},
-            {"type": "error", "q": "Найди правильное:", "options": ["How long you have been waiting?", "How long have you been waiting?", "How long are you waiting?", "How long did you wait?"], "correct": "How long have you been waiting?"},
-            {"type": "error", "q": "Найди правильное:", "options": ["I have been read a book", "I have been reading a book", "I have read a book for 2 hours", "I read a book for 2 hours"], "correct": "I have been reading a book"},
+            {"type": "fill", "q": "Why is she tired? - She ___ (clean) the house.", "answer": "has been cleaning"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["I have working here for a year", "I have been working here for a year", "I have been work here for a year", "I am working here for a year"], "correct": "I have been working here for a year"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["She has work here since 2020", "She has been working here since 2020", "She has been work here since 2020", "She is working here since 2020"], "correct": "She has been working here since 2020"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["I have been knowing him for 5 years", "I have known him for 5 years", "I have been know him for 5 years", "I know him for 5 years"], "correct": "I have known him for 5 years"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["How long you have been waiting?", "How long have you been waiting?", "How long are you waiting?", "How long did you wait?"], "correct": "How long have you been waiting?"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["I have been read a book", "I have been reading a book", "I have read a book for 2 hours", "I read a book for 2 hours"], "correct": "I have been reading a book"},
             {"type": "translate", "q": "Переведи: Я учу английский 5 лет.", "answer": "I have been learning English for 5 years"},
             {"type": "translate", "q": "Переведи: Она работает здесь с 2020.", "answer": "She has been working here since 2020"},
             {"type": "translate", "q": "Переведи: Как долго ты меня ждёшь?", "answer": "How long have you been waiting for me"},
-            {"type": "translate", "q": "Переведи: Я так устал — я весь день работал.", "answer": "I am so tired — I have been working all day"},
+            {"type": "translate", "q": "Переведи: Я так устал - я весь день работал.", "answer": "I am so tired - I have been working all day"},
             {"type": "translate", "q": "Переведи: Земля мокрая. Шёл дождь.", "answer": "The ground is wet. It has been raining"},
-            {"type": "write", "q": "Напиши 3-5 предложений на тему «Чем я занимался в последнее время».", "sample": "Lately I have been learning to play the guitar. I have been practising for one hour every day. I have also been reading more books in English. I have been trying to eat healthier, so I have been cooking at home. I have been feeling much better these days."}
+            {"type": "write", "q": "Напиши 3-5 предложений на тему «Чем я занимался в последнее время».", "sample": "Lately I have been learning to play the guitar. I have been practising for one hour every day. I have also been reading more books in English. I have been trying to eat healthier, so I have been cooking at home."}
         ]
     },
 
         # ═══════════════════════════════════════════
-    # УРОК — CONDITIONALS (расширенный формат)
+    # УРОК — УСЛОВНЫЕ ПРЕДЛОЖЕНИЯ (CONDITIONALS)
     # ═══════════════════════════════════════════
     {
         "id": "conditionals",
-        "module": "B1",
         "title": "Условные предложения",
         "emoji": "🔀",
         "level": "B1",
-        "intro": "Четыре типа условий: реальные, возможные, нереальные и невозможные. «Если пойдёт дождь — останусь дома», «Если бы у меня было время — поехал бы», «Если бы я знал раньше — сделал бы по-другому». Одна из самых важных тем для B1-B2.",
-        "why": "Условные предложения — это «мозг» английского. Они показывают, как ты думаешь: что реально, что возможно, что уже не случится. Без них ты не сможешь сказать «если», «бы», «если бы». А это огромный пласт языка: договорённости, планы, сожаления, мечты. Носители используют Conditionals постоянно. Если ты не освоишь их — будешь звучать как иностранец, который говорит только в настоящем времени. Это тема, которая отличает A2 от B1 и B2.",
+        "module": "B1",
+        "intro": "Условные предложения — это предложения с союзом 'если' (if). В английском языке они делятся на четыре типа, в зависимости от того, реальное это условие, нереальное или вообще уже невозможное. Если использовать не тот тип, смысл исказится.",
+        
+        "why": "Представь, что ты хочешь сказать: «Если пойдёт дождь, я останусь дома» (это реально). Или «Если бы у меня было больше денег, я бы путешествовал» (это фантазия, денег нет). Или «Если бы я знал тогда, я бы поступил иначе» (это уже не исправить). В русском языке мы используем слово «бы» для всех этих ситуаций, и нас понимают. В английском для каждого из этих случаев нужна своя формула. Если ты перепутаешь времена, тебя поймут, но для носителя это будет звучать как каша. Условные предложения используются постоянно: в договоренностях, мечтах, сожалениях и советах. Это тема, которая отличает уровень A2 от B1.",
 
         "rules": [
-            {"h": "Zero Conditional (0 тип)", "text": "Реальные, всегда истинные факты. If + Present Simple, Present Simple. If you heat water to 100°C, it boils. If I don't sleep, I feel tired. Используется для научных фактов, привычек, общих правил. If можно заменить на when — смысл тот же."},
-            {"h": "First Conditional (1 тип)", "text": "Реальное будущее. If + Present Simple, will + глагол. If it rains tomorrow, I will stay home. If you study hard, you will pass the exam. Реальное условие в будущем, которое может случиться. Очень часто используется в повседневной речи."},
-            {"h": "Second Conditional (2 тип)", "text": "Нереальное настоящее. If + Past Simple, would + глагол. If I had more money, I would travel the world. If I were you, I would accept the offer. Действие нереально или маловероятно в настоящем. Внимание: с 'to be' используем WERE для всех лиц (If I were you)."},
-            {"h": "Third Conditional (3 тип)", "text": "Нереальное прошлое (сожаление). If + Past Perfect, would have + V3. If I had studied harder, I would have passed the exam. If she had called, I would have answered. Действие уже не случилось, и мы сожалеем. Это время для «если бы я тогда знал»."},
-            {"h": "Mixed Conditional (смешанный)", "text": "Смешивает 2 и 3 тип. Условие — в прошлом, результат — сейчас. If I had studied medicine, I would be a doctor now. (Если бы я учил медицину тогда — был бы врачом сейчас.) Или условие — сейчас, результат — в прошлом (реже)."},
-            {"h": "Порядок частей", "text": "Условная часть (if) может идти первой или второй. Если она первая — между частями запятая. If it rains, I will stay home. I will stay home if it rains. Оба варианта правильны."},
-            {"h": "Unless = if not", "text": "Unless = if... not. Unless you hurry, you will be late = If you don't hurry, you will be late. Unless используется в любом типе: Unless it rains, we will go out (1 тип)."},
-            {"h": "Второй тип с to be", "text": "В 2 типе с глаголом to be используем WERE для всех лиц: If I were you, If he were here, If she were taller. В разговорной речи 'was' тоже допустимо, но 'were' — правильнее."},
-            {"h": "Просьбы и советы", "text": "Второй тип используется для вежливых просьб: Would you mind if I opened the window? (Вы не против, если я открою окно?). И для советов: If I were you, I would... (На твоём месте я бы...)."},
-            {"h": "Разница между 1 и 2 типом", "text": "1 тип — реально (может случиться): If I win the lottery, I will buy a house. 2 тип — нереально (фантазия): If I won the lottery, I would buy a house. Разница — в вероятности."},
-            {"h": "Разница между 2 и 3 типом", "text": "2 тип — нереально сейчас: If I had time, I would help (но у меня нет времени сейчас). 3 тип — нереально в прошлом: If I had had time, I would have helped (но тогда не было времени)."},
-            {"h": "Модальные глаголы в Conditionals", "text": "Вместо will / would можно использовать can, could, might, may, should, must. If you finish early, you can go home. If I had time, I could help. If I had studied, I might have passed."},
-            {"h": "Inverted Conditionals (формальный стиль)", "text": "В формальном английском 'if' можно убрать и инвертировать: Were I you, I would... (вместо If I were you). Had I known, I would have told you. Should you need help, call me. Используется в литературе и официальных текстах."},
-            {"h": "I wish = сожаление", "text": "I wish + Past Simple — сожаление о настоящем: I wish I had more time. I wish + Past Perfect — сожаление о прошлом: I wish I had studied harder. I wish + would — раздражение: I wish he would stop calling."},
-            {"h": "Частые ошибки с русским", "text": "В русском 'если' одно — в английском 4 типа. Русское 'если будет дождь' = If it rains (Present Simple, не will). Русское 'если бы знал' = If I knew (Past Simple, не would). Главное — не использовать will в if-части."}
+            {"h": "Zero Conditional (0 тип) — Реальные факты", "text": "Это самый простой тип. Он используется для научных фактов, привычек или общих истин. Если что-то происходит, то результат всегда один и тот же. Формула: If + Present Simple, Present Simple. Например: 'If you heat water to 100 degrees, it boils' (Если нагреть воду до 100 градусов, она кипит). 'If I don't sleep, I feel tired' (Если я не сплю, я чувствую усталость). Здесь союз 'if' можно заменить на 'when' (когда) — смысл не изменится."},
+            
+            {"h": "First Conditional (1 тип) — Реальное будущее", "text": "Этот тип используется для реальных событий, которые могут произойти в будущем. Условие реально, и мы надеемся, что оно сбудется. Формула: If + Present Simple, will + глагол. Например: 'If it rains tomorrow, I will stay at home' (Если завтра пойдет дождь, я останусь дома). 'If you study hard, you will pass the exam' (Если будешь усердно учиться, сдашь экзамен). Главное правило этого типа: после 'if' мы используем Present Simple, а не будущее время (нельзя 'If it will rain')."},
+            
+            {"h": "Second Conditional (2 тип) — Нереальное настоящее", "text": "Этот тип используется для фантазий, мечт или ситуаций, которые нереальны в настоящем. Мы как бы представляем, что было бы, если бы все было по-другому. Формула: If + Past Simple, would + глагол. Например: 'If I had a million dollars, I would buy a house' (Если бы у меня был миллион долларов, я бы купил дом — но у меня его нет). 'If I were you, I would accept the offer' (На твоем месте я бы согласился). Обрати внимание на глагол 'to be': в этом типе для всех лиц используется 'were' (If I were, If he were)."},
+            
+            {"h": "Third Conditional (3 тип) — Нереальное прошлое (Сожаления)", "text": "Этот тип используется, когда мы сожалеем о прошлом. Действие уже произошло (или не произошло), и мы ничего не можем изменить. Формула: If + Past Perfect, would have + третья форма глагола (V3). Например: 'If I had studied harder, I would have passed the exam' (Если бы я учился усерднее тогда, я бы сдал экзамен — но я не учился, и я не сдал). 'If she had called me, I would have helped her' (Если бы она позвонила мне тогда, я бы помог). Это время сплошных 'если бы я знал тогда'."},
+            
+            {"h": "Почему нельзя ставить WILL после IF?", "text": "Это самая частая ошибка русскоговорящих. В русском языке мы говорим «Если завтра будет дождь». В английском после 'if' мы НЕ используем 'will'. Мы используем Present Simple. Правильно: 'If it rains tomorrow'. Неправильно: 'If it will rain tomorrow'. Запомни это как закон: if + will не дружат."},
+            
+            {"h": "Unless (Если не)", "text": "Слово 'unless' заменяет 'if not'. Оно делает предложение короче. Например: 'Unless you hurry, you will be late' (Если ты не поторопишься, ты опоздаешь). Это то же самое, что 'If you don't hurry'. Но обрати внимание: после 'unless' мы НЕ ставим 'not', потому что 'unless' уже означает 'если не'."},
+            
+            {"h": "Второй тип с to be", "text": "В Second Conditional с глаголом to be есть особенность. Мы используем 'were' для всех лиц. 'If I were you' (На твоем месте), 'If he were here' (Если бы он был здесь), 'If she were taller' (Если бы она была выше). В разговорной речи иногда можно услышать 'was', но 'were' — это правильный и безопасный вариант."},
+            
+            {"h": "Порядок частей в предложении", "text": "Ты можешь менять части местами. Если условие (if) стоит первым, между частями ставится запятая. Например: 'If it rains, I will stay at home'. Если условие стоит вторым, запятая не нужна: 'I will stay at home if it rains'. Смысл не меняется, меняется только акцент."}
         ],
 
         "tables": [
@@ -3805,12 +3741,12 @@ GRAMMAR_LESSONS = [
                 ]
             },
             {
-                "title": "Когда какой тип",
-                "headers": ["Тип", "Вероятность", "Когда"],
+                "title": "Вероятность и смысл",
+                "headers": ["Тип", "Вероятность", "Когда использовать"],
                 "rows": [
-                    ["0", "100%", "Всегда, научные факты"],
+                    ["0", "100%", "Научные факты, привычки"],
                     ["1", "Реально (50-90%)", "Возможное будущее"],
-                    ["2", "Маловероятно (10-40%)", "Нереальное настоящее"],
+                    ["2", "Маловероятно (10-40%)", "Нереальное настоящее, фантазии"],
                     ["3", "0% (уже не случится)", "Сожаление о прошлом"]
                 ]
             },
@@ -3822,40 +3758,26 @@ GRAMMAR_LESSONS = [
                     ["2", "If I won the lottery, I would buy a house", "Фантазия (не выиграю)"],
                     ["3", "If I had won the lottery, I would have bought a house", "Сожаление (не выиграл тогда)"]
                 ]
-            },
-            {
-                "title": "I wish — сожаления",
-                "headers": ["Форма", "О чём", "Пример"],
-                "rows": [
-                    ["I wish + Past Simple", "Настоящее", "I wish I had more time"],
-                    ["I wish + Past Perfect", "Прошлое", "I wish I had studied harder"],
-                    ["I wish + would", "Раздражение", "I wish he would stop talking"]
-                ]
             }
         ],
 
         "mistakes": [
-            {"wrong": "If it will rain, I will stay home.", "right": "If it rains, I will stay home.", "why": "После if — НЕ will, а Present Simple"},
-            {"wrong": "If I would have money, I would travel.", "right": "If I had money, I would travel.", "why": "В условии 2 типа — Past Simple, не would"},
-            {"wrong": "If I was you, I would accept.", "right": "If I were you, I would accept.", "why": "В 2 типе с to be — were для всех лиц"},
-            {"wrong": "If I had studied, I would pass.", "right": "If I had studied, I would have passed.", "why": "3 тип: would have + третья форма"},
-            {"wrong": "If I would have known, I would have told you.", "right": "If I had known, I would have told you.", "why": "В условии 3 типа — Past Perfect, не would have"},
-            {"wrong": "If I will have time, I will call you.", "right": "If I have time, I will call you.", "why": "После if — Present Simple, не will"},
-            {"wrong": "I wish I would have more time.", "right": "I wish I had more time.", "why": "I wish + Past Simple (для настоящего)"},
-            {"wrong": "If she will come, tell me.", "right": "If she comes, tell me.", "why": "После if — Present Simple"},
-            {"wrong": "When it will rain, we will stay home.", "right": "When it rains, we will stay home.", "why": "После when — тоже Present Simple"},
-            {"wrong": "If I knew, I would have told you.", "right": "If I had known, I would have told you.", "why": "Для прошлого — 3 тип, Past Perfect"},
-            {"wrong": "Unless you don't hurry, you will be late.", "right": "Unless you hurry, you will be late.", "why": "Unless = if not, двойное отрицание не нужно"},
-            {"wrong": "If I am you, I would call her.", "right": "If I were you, I would call her.", "why": "2 тип: were + would"}
+            {"wrong": "If it will rain, I will stay home.", "right": "If it rains, I will stay home.", "why": "После if не используем will. Только Present Simple."},
+            {"wrong": "If I would have money, I would travel.", "right": "If I had money, I would travel.", "why": "В условии 2 типа используем Past Simple, а не would."},
+            {"wrong": "If I was you, I would accept.", "right": "If I were you, I would accept.", "why": "В 2 типе с to be используем were для всех лиц."},
+            {"wrong": "If I had studied, I would pass.", "right": "If I had studied, I would have passed.", "why": "3 тип требует would have + V3."},
+            {"wrong": "If I would have known, I would have told you.", "right": "If I had known, I would have told you.", "why": "В условии 3 типа используем Past Perfect (had known), а не would have."},
+            {"wrong": "Unless you don't hurry, you will be late.", "right": "Unless you hurry, you will be late.", "why": "Unless уже означает 'если не'. Двойное отрицание не нужно."},
+            {"wrong": "When it will rain, we will stay home.", "right": "When it rains, we will stay home.", "why": "После when также не используем will."},
+            {"wrong": "If I knew, I would have told you.", "right": "If I had known, I would have told you.", "why": "Если речь о прошлом, нужен 3 тип (Past Perfect)."}
         ],
 
         "lifehacks": [
-            "Главное правило: после IF никогда не ставим WILL. If it rains (не will rain), I will stay home.",
+            "Главное правило: после IF никогда не ставим WILL. Только Present Simple.",
             "Запомни связку: 1 тип — Present Simple + will. 2 тип — Past Simple + would. 3 тип — Past Perfect + would have.",
-            "If I were you — фиксированная фраза для советов. Всегда were, не was.",
-            "Unless = if not. Не удваивай отрицание: Unless you hurry (не don't hurry).",
-            "I wish + Past Simple = сожаление о настоящем. I wish + Past Perfect = сожаление о прошлом.",
-            "3 тип — это «поезд ушёл». Уже не случится, только сожаление.",
+            "If I were you — фиксированная фраза для советов. Всегда were.",
+            "Unless = if not. Не удваивай отрицание.",
+            "3 тип — это 'поезд ушел'. Уже не случится, только сожаление.",
             "Если путаешь 1 и 2 тип — спроси: реально это или фантазия? Реально — 1. Фантазия — 2."
         ],
 
@@ -3865,8 +3787,8 @@ GRAMMAR_LESSONS = [
                 "Last year, I had a big opportunity. My company offered me a job in London. If I had accepted it, I would have moved to England. I would have learned so much and met amazing people. But I said no. I said no because my family was here and I didn't want to leave them. Now I sometimes think: if I had said yes, my life would be completely different.",
                 "If I had more free time now, I would study more languages. I would learn Spanish and maybe Italian. If I were richer, I would travel the world. I would visit Japan, Australia and South America. If I had a bigger flat, I would have a home office and a small gym.",
                 "But these are just dreams. In reality, if I want to change something, I need to start today. If I study English for one hour every day, I will speak fluently in two years. If I save money every month, I will travel next summer. If I exercise three times a week, I will feel better.",
-                "My friend Tom always says: 'If you don't try, you will never know.' He is right. If I hadn't tried to change my career five years ago, I would still be unhappy. If I hadn't met my wife, I wouldn't have my wonderful children. Sometimes the best things happen when you take a risk.",
-                "So here is my advice for you: If I were you, I would start today. Don't wait. If you wait for the perfect moment, it will never come. Unless you take action now, nothing will change. If you want something, go and get it. That is the only way."
+                "My friend Tom always says: 'If you don't try, you will never know.' He is right. If I hadn't tried to change my career five years ago, I would still be unhappy. Sometimes the best things happen when you take a risk.",
+                "So here is my advice for you: If I were you, I would start today. Don't wait. If you wait for the perfect moment, it will never come. Unless you take action now, nothing will change. If you want something, go and get it."
             ]
         },
 
@@ -3899,49 +3821,48 @@ GRAMMAR_LESSONS = [
             {"type": "fill", "q": "If you ___ (heat) water, it boils.", "answer": "heat"},
             {"type": "fill", "q": "If I had known, I ___ (tell) you.", "answer": "would have told"},
             {"type": "fill", "q": "___ (Unless / If) you hurry, you will be late.", "answer": "Unless"},
-            {"type": "error", "q": "Найди правильное:", "options": ["If it will rain, I will stay home", "If it rains, I will stay home", "If it rain, I will stay home", "If it would rain, I will stay home"], "correct": "If it rains, I will stay home"},
-            {"type": "error", "q": "Найди правильное:", "options": ["If I would have money, I would travel", "If I had money, I would travel", "If I have money, I would travel", "If I will have money, I would travel"], "correct": "If I had money, I would travel"},
-            {"type": "error", "q": "Найди правильное:", "options": ["If I was you, I would accept", "If I were you, I would accept", "If I am you, I would accept", "If I be you, I would accept"], "correct": "If I were you, I would accept"},
-            {"type": "error", "q": "Найди правильное:", "options": ["If I had studied, I would pass", "If I had studied, I would have passed", "If I studied, I would have passed", "If I would study, I would have passed"], "correct": "If I had studied, I would have passed"},
-            {"type": "error", "q": "Найди правильное:", "options": ["If I would have known, I would have told you", "If I had known, I would have told you", "If I knew, I would have told you", "If I have known, I would have told you"], "correct": "If I had known, I would have told you"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["If it will rain, I will stay home", "If it rains, I will stay home", "If it rain, I will stay home", "If it would rain, I will stay home"], "correct": "If it rains, I will stay home"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["If I would have money, I would travel", "If I had money, I would travel", "If I have money, I would travel", "If I will have money, I would travel"], "correct": "If I had money, I would travel"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["If I was you, I would accept", "If I were you, I would accept", "If I am you, I would accept", "If I be you, I would accept"], "correct": "If I were you, I would accept"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["If I had studied, I would pass", "If I had studied, I would have passed", "If I studied, I would have passed", "If I would study, I would have passed"], "correct": "If I had studied, I would have passed"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["If I would have known, I would have told you", "If I had known, I would have told you", "If I knew, I would have told you", "If I have known, I would have told you"], "correct": "If I had known, I would have told you"},
             {"type": "translate", "q": "Переведи: Если пойдёт дождь, я останусь дома.", "answer": "If it rains, I will stay home"},
             {"type": "translate", "q": "Переведи: Если бы у меня было больше денег, я бы путешествовал.", "answer": "If I had more money, I would travel"},
             {"type": "translate", "q": "Переведи: На твоём месте я бы согласился.", "answer": "If I were you, I would accept"},
             {"type": "translate", "q": "Переведи: Если бы я знал раньше, я бы помог.", "answer": "If I had known, I would have helped"},
             {"type": "translate", "q": "Переведи: Если нагреть воду, она закипает.", "answer": "If you heat water, it boils"},
             {"type": "translate", "q": "Переведи: Если не поторопишься, опоздаешь.", "answer": "Unless you hurry, you will be late"},
-            {"type": "write", "q": "Напиши 3-5 предложений на тему «Что бы я сделал, если бы у меня было больше времени / денег / возможностей».", "sample": "If I had more free time, I would learn to play the piano. I would also read more books and travel to new countries. If I were richer, I would buy a house near the sea and invite all my friends. If I had started learning English earlier, I would speak it fluently by now. But I know that if I start today and study every day, I will achieve my goals."}
+            {"type": "write", "q": "Напиши 3-5 предложений на тему «Что бы я сделал, если бы у меня было больше времени / денег / возможностей».", "sample": "If I had more free time, I would learn to play the piano. I would also read more books and travel to new countries. If I were richer, I would buy a house near the sea and invite all my friends. If I had started learning English earlier, I would speak it fluently by now."}
         ]
     },
-
-        # ═══════════════════════════════════════════
-    # УРОК — PASSIVE VOICE (расширенный формат)
+        
+       # ═══════════════════════════════════════════
+    # УРОК — ПАССИВНЫЙ ЗАЛОГ (PASSIVE VOICE)
     # ═══════════════════════════════════════════
     {
         "id": "passive_voice",
-        "module": "B1",
         "title": "Пассивный залог",
         "emoji": "🧙‍♂️",
         "level": "B1",
+        "module": "B1",
         "intro": "Пассивный залог — когда действие важнее, чем тот, кто его совершает. «Дом построили в 1990», «Письмо отправлено», «Машину украли». Одна из самых недооценённых тем: без неё ты не поймёшь новости, объявления, научные тексты и не сможешь звучать формально.",
-        "why": "Пассивный залог — это «взгляд со стороны действия». В русском мы тоже используем пассив: «Дом строится», «Письмо было отправлено». В английском это делается через be + V3. Без пассива ты не поймёшь половину новостей (The law was passed yesterday), объявлений (English is spoken here), инструкций (The form must be filled in). Плюс пассив звучит формально и вежливо: вместо «Ты сломал вазу» — «Ваза была сломана». Если ты не освоишь пассив — будешь звучать по-детски в формальных ситуациях.",
+        
+        "why": "Представь, что ты смотришь новости на английском. Диктор говорит: 'The president was elected yesterday' (Президент был избран вчера). Если ты не знаешь пассивный залог, ты подумаешь, что президент сам себя избрал. В русском мы тоже используем пассив: «Дом строится», «Письмо было отправлено». В английском это делается через формулу be + V3. Без пассива ты не поймёшь половину объявлений (English is spoken here), инструкций (The form must be filled in) и новостей (The law was passed). Плюс пассив звучит формально и вежливо: вместо «Ты сломал вазу» — «Ваза была сломана». Если ты не освоишь пассив, ты будешь звучать по-детски в формальных ситуациях и не поймёшь половину текстов.",
 
         "rules": [
-            {"h": "Что такое пассив", "text": "Активный залог: Кто-то делает что-то. The chef cooked the meal. (Шеф приготовил блюдо.) Пассивный: Что-то делается кем-то. The meal was cooked by the chef. (Блюдо было приготовлено шефом.) Акцент смещается с того, КТО делает, на то, ЧТО происходит."},
-            {"h": "Как образуется", "text": "be + Past Participle (V3). Время глагола 'be' меняется, а V3 остаётся неизменным. Present Simple: The letter is written. Past Simple: The letter was written. Present Perfect: The letter has been written. Future: The letter will be written."},
-            {"h": "Когда использовать", "text": "1) Исполнитель неизвестен: My car was stolen. 2) Исполнитель неважен: The bridge was built in 1990. 3) Исполнитель очевиден: He was arrested (полицией). 4) Формальный стиль: The report has been submitted. 5) В новостях: The law was passed yesterday."},
-            {"h": "By — кем", "text": "Если нужно указать исполнителя, используем BY. The book was written by Tolstoy. The song was performed by the Beatles. Но в 80% случаев 'by' не нужен — исполнитель неважен."},
-            {"h": "Пассив в Present Simple", "text": "am / is / are + V3. English is spoken all over the world. These cars are made in Germany. The office is cleaned every day."},
-            {"h": "Пассив в Past Simple", "text": "was / were + V3. The house was built in 1990. The letters were sent yesterday. I was born in Russia (born — это пассив от bear)."},
-            {"h": "Пассив в Present Perfect", "text": "have been / has been + V3. The project has been finished. The emails have been sent. The window has been broken."},
-            {"h": "Пассив в Future Simple", "text": "will be + V3. The meeting will be held tomorrow. The results will be published soon. The decision will be made by the manager."},
-            {"h": "Пассив с модальными глаголами", "text": "modal + be + V3. The form must be filled in. The work should be done today. The email can be sent later. This book may be interesting."},
-            {"h": "Пассив в Continuous", "text": "is / are being + V3 (сейчас). was / were being + V3 (тогда). The road is being repaired. The house was being painted when I arrived."},
-            {"h": "Пассив с 'get' (разговорный)", "text": "В разговорной речи вместо be используется get: I got fired. She got promoted. He got hit by a car. Это неформальный вариант, но очень частый."},
-            {"h": "Безличный пассив", "text": "It is said that... It is believed that... It is known that... It is reported that... Используется в формальных текстах. It is said that he is a genius. It is believed that the Earth is round."},
-            {"h": "Когда НЕ использовать пассив", "text": "1) С непереходными глаголами (нет объекта): нельзя 'was arrived', 'was happened'. 2) Когда исполнитель важен: I broke the vase — не The vase was broken by me. 3) В разговорной речи, если можно сказать активно."},
-            {"h": "Активный vs пассивный — как выбрать", "text": "Актив: я делаю акцент на том, КТО делает. Пассив: я делаю акцент на том, ЧТО происходит. The chef cooked the meal (важен шеф). The meal was cooked (важно блюдо). Выбор зависит от того, что ты хочешь подчеркнуть."},
-            {"h": "В русском и английском", "text": "В русском пассив образуется через 'быть' + краткое причастие: 'Дом построен', 'Письмо отправлено'. В английском — через be + V3. Логика похожа, но в английском пассив используется чаще, особенно в новостях и официальных текстах."}
+            {"h": "Что такое Активный и Пассивный залог?", "text": "В активном залоге мы говорим о том, КТО совершает действие: 'The chef cooked the meal' (Шеф приготовил блюдо). В пассивном залоге мы говорим о том, ЧТО происходит с предметом: 'The meal was cooked' (Блюдо было приготовлено). Мы переносим внимание с исполнителя на само действие или на объект. Исполнитель может быть неизвестен, неважен или очевиден из контекста."},
+            
+            {"h": "Как образуется (Формула)", "text": "Формула пассивного залога: подлежащее + форма глагола to be + третья форма глагола (Past Participle / V3). Меняется только глагол 'to be' (в зависимости от времени), а сама третья форма (V3) всегда остается неизменной. Например: 'The letter is written' (Письмо пишется). 'The letter was written' (Письмо было написано). 'The letter has been written' (Письмо было написано)."},
+            
+            {"h": "Когда использовать пассив?", "text": "1) Исполнитель неизвестен: 'My car was stolen' (Мою машину украли — я не знаю кто). 2) Исполнитель неважен: 'The bridge was built in 1990' (Мост был построен в 1990 — нам неважно, кто именно его строил). 3) Исполнитель очевиден: 'He was arrested' (Его арестовали — понятно, что полиция). 4) Формальный стиль: 'The report has been submitted' (Отчет был подан). 5) В новостях: 'The law was passed yesterday' (Закон был принят вчера)."},
+            
+            {"h": "Указываем исполнителя (Предлог BY)", "text": "Если нам всё-таки нужно указать, КТО совершил действие, мы используем предлог 'by'. 'The book was written by Tolstoy' (Книга была написана Толстым). 'The song was performed by the Beatles' (Песня была исполнена Битлз). Но в 80% случаев 'by' не нужен, потому что исполнитель либо неизвестен, либо неважен."},
+            
+            {"h": "Пассив в разных временах (Как менять to be)", "text": "Форма V3 никогда не меняется, меняется только 'to be'. Смотри: Present Simple: 'The letter is written' (am/is/are + V3). Past Simple: 'The letter was written' (was/were + V3). Future Simple: 'The letter will be written' (will be + V3). Present Perfect: 'The letter has been written' (have/has been + V3). Past Perfect: 'The letter had been written' (had been + V3). С модальными глаголами: 'The letter must be written' (must be + V3)."},
+            
+            {"h": "Когда НЕЛЬЗЯ использовать пассив", "text": "Пассивный залог возможен только с переходными глаголами (теми, после которых может стоять объект). Нельзя сказать 'The accident was happened'. Happen — непереходный глагол, у него нет объекта, с которым можно что-то сделать. Также нельзя 'was arrived', 'was come'. Если глагол отвечает на вопрос 'что сделать?', но не имеет объекта (происходить, приходить, случаться) — он не ставится в пассив."},
+            
+            {"h": "Разница между Активом и Пассивом на практике", "text": "Актив: 'Someone broke the window' (Кто-то сломал окно). Пассив: 'The window was broken' (Окно было сломано). В активе мы делаем акцент на том, что был какой-то нарушитель. В пассиве мы делаем акцент на том, что окно теперь разбито, и нам всё равно, кто это сделал. Выбор зависит от того, что ты хочешь подчеркнуть."}
         ],
 
         "tables": [
@@ -3949,73 +3870,46 @@ GRAMMAR_LESSONS = [
                 "title": "Пассив во всех временах",
                 "headers": ["Время", "Формула", "Пример"],
                 "rows": [
-                    ["Present Simple", "am / is / are + V3", "The letter is written"],
-                    ["Past Simple", "was / were + V3", "The letter was written"],
-                    ["Present Perfect", "have / has been + V3", "The letter has been written"],
-                    ["Past Perfect", "had been + V3", "The letter had been written"],
+                    ["Present Simple", "am/is/are + V3", "The letter is written"],
+                    ["Past Simple", "was/were + V3", "The letter was written"],
                     ["Future Simple", "will be + V3", "The letter will be written"],
-                    ["Modal", "modal + be + V3", "The letter must be written"],
-                    ["Present Continuous", "am / is / are being + V3", "The letter is being written"],
-                    ["Past Continuous", "was / were being + V3", "The letter was being written"]
+                    ["Present Perfect", "have/has been + V3", "The letter has been written"],
+                    ["Past Perfect", "had been + V3", "The letter had been written"],
+                    ["Modal", "modal + be + V3", "The letter must be written"]
                 ]
             },
             {
-                "title": "Активный → Пассивный",
+                "title": "Активный -> Пассивный",
                 "headers": ["Активный", "Пассивный", "Перевод"],
                 "rows": [
                     ["The chef cooked the meal.", "The meal was cooked by the chef.", "Блюдо было приготовлено шефом"],
                     ["Someone stole my car.", "My car was stolen.", "Машину украли"],
                     ["They built the house in 1990.", "The house was built in 1990.", "Дом построили в 1990"],
-                    ["People speak English everywhere.", "English is spoken everywhere.", "На английском говорят везде"],
-                    ["They will publish the book.", "The book will be published.", "Книгу опубликуют"]
-                ]
-            },
-            {
-                "title": "Модальные глаголы + пассив",
-                "headers": ["Модальный", "Формула", "Пример"],
-                "rows": [
-                    ["can", "can be + V3", "The email can be sent"],
-                    ["must", "must be + V3", "The form must be filled"],
-                    ["should", "should be + V3", "The work should be done"],
-                    ["may", "may be + V3", "The book may be interesting"],
-                    ["might", "might be + V3", "The results might be published"]
-                ]
-            },
-            {
-                "title": "Безличные конструкции",
-                "headers": ["Фраза", "Перевод", "Пример"],
-                "rows": [
-                    ["It is said that...", "Говорят, что...", "It is said that he is rich"],
-                    ["It is believed that...", "Считается, что...", "It is believed that the Earth is round"],
-                    ["It is known that...", "Известно, что...", "It is known that smoking is bad"],
-                    ["It is reported that...", "Сообщается, что...", "It is reported that the president is ill"]
+                    ["People speak English everywhere.", "English is spoken everywhere.", "На английском говорят везде"]
                 ]
             }
         ],
 
         "mistakes": [
-            {"wrong": "The letter was wrote yesterday.", "right": "The letter was written yesterday.", "why": "После was/were — V3, не V2"},
-            {"wrong": "The house is build in 1990.", "right": "The house was built in 1990.", "why": "Прошлое — was + V3"},
-            {"wrong": "English speaks all over the world.", "right": "English is spoken all over the world.", "why": "Актив говорит о английском как о субъекте; нужно пассив"},
-            {"wrong": "The work must done.", "right": "The work must be done.", "why": "Modal + be + V3, не просто V3"},
-            {"wrong": "The project has finished.", "right": "The project has been finished.", "why": "Пассив в Perfect: has been + V3"},
-            {"wrong": "I was borned in Russia.", "right": "I was born in Russia.", "why": "Born — уже V3 от bear, не borned"},
-            {"wrong": "The email was send.", "right": "The email was sent.", "why": "Send → sent (V3), не send"},
-            {"wrong": "The car is being repair.", "right": "The car is being repaired.", "why": "Continuous пассив: be being + V3"},
-            {"wrong": "The book will published.", "right": "The book will be published.", "why": "Future пассив: will be + V3"},
-            {"wrong": "The song was performed from the Beatles.", "right": "The song was performed by the Beatles.", "why": "Исполнитель — с 'by', не 'from'"},
-            {"wrong": "It is say that he is rich.", "right": "It is said that he is rich.", "why": "It is said (V3), не it is say"},
-            {"wrong": "The window has broke.", "right": "The window has been broken.", "why": "Пассив: has been + V3"}
+            {"wrong": "The letter was wrote yesterday.", "right": "The letter was written yesterday.", "why": "После was/were нужна третья форма (V3), а не вторая (V2)."},
+            {"wrong": "The house is build in 1990.", "right": "The house was built in 1990.", "why": "Прошлое время требует was + V3."},
+            {"wrong": "English speaks all over the world.", "right": "English is spoken all over the world.", "why": "Актив говорит об английском как о действующем лице; нужен пассив (is spoken)."},
+            {"wrong": "The work must done.", "right": "The work must be done.", "why": "С модальными глаголами в пассиве нужен 'be' (modal + be + V3)."},
+            {"wrong": "The project has finished.", "right": "The project has been finished.", "why": "В Present Perfect пассив требует 'been' (has been + V3)."},
+            {"wrong": "I was borned in Russia.", "right": "I was born in Russia.", "why": "Born — уже третья форма (V3) от bear, добавлять -ed не нужно."},
+            {"wrong": "The email was send.", "right": "The email was sent.", "why": "Send — sent — sent. Нужна третья форма (sent)."},
+            {"wrong": "The car is being repair.", "right": "The car is being repaired.", "why": "В Continuous пассиве нужно -ing (is being + V3)."},
+            {"wrong": "The song was performed from the Beatles.", "right": "The song was performed by the Beatles.", "why": "Исполнитель указывается через 'by', а не 'from'."},
+            {"wrong": "It is say that he is rich.", "right": "It is said that he is rich.", "why": "Безличный пассив: it is said (V3), не it is say."}
         ],
 
         "lifehacks": [
-            "Пассив = be + V3. Меняешь время только у 'be' — V3 никогда не меняется.",
+            "Пассив = be + V3. Меняешь время только у 'be', V3 никогда не меняется.",
             "Не знаешь, кто сделал — пассив. Кто сделал неважен — пассив. Кто очевиден — пассив.",
             "'By' указывает исполнителя. Но в 80% случаев он не нужен.",
-            "It is said, it is believed — формальные фразы для новостей и эссе. Запомни их.",
-            "Born — всегда пассив. I was born. She was born. He was born. Никогда не 'borned'.",
-            "Если глагол непереходный (arrive, happen, come) — пассив невозможен. Нет объекта — нечего ставить в начало.",
-            "В новостях 70% предложений — пассив. Читай BBC, CNN — увидишь."
+            "It is said, it is believed — формальные фразы для новостей и эссе.",
+            "Born — всегда пассив. I was born. Никогда не 'borned'.",
+            "Если глагол непереходный (arrive, happen, come) — пассив невозможен."
         ],
 
         "text": {
@@ -4024,8 +3918,7 @@ GRAMMAR_LESSONS = [
                 "Penicillin was discovered by Alexander Fleming in 1928. It was found almost by accident. Fleming was working in his laboratory when he noticed that some bacteria had been killed by a strange mould. He didn't understand what had happened at first.",
                 "The discovery was published in a scientific journal, but at first it was ignored by most scientists. Years later, penicillin was developed into a medicine by Howard Florey and Ernst Chain. Their work was supported by the American and British governments during World War II.",
                 "Penicillin has been used to save millions of lives. Before its discovery, many people died from simple infections. Today, this medicine is produced all over the world. It is still considered one of the most important medical discoveries of the 20th century.",
-                "However, today many bacteria are becoming resistant to antibiotics. New medicines must be developed to fight them. If nothing is done, we may return to the time when simple infections cannot be cured. Scientists say that new antibiotics will be needed in the next 20 years.",
-                "Fleming's work is still celebrated today. His laboratory has been turned into a museum. Books have been written about him, and films have been made. It is said that his discovery was accidental, but it was also the result of years of hard work."
+                "However, today many bacteria are becoming resistant to antibiotics. New medicines must be developed to fight them. If nothing is done, we may return to the time when simple infections cannot be cured. Scientists say that new antibiotics will be needed in the next 20 years."
             ]
         },
 
@@ -4037,7 +3930,6 @@ GRAMMAR_LESSONS = [
             {"q": "Who developed penicillin into a medicine?", "options": ["Fleming only", "Florey and Chain", "American scientists", "British scientists only"], "correct": "Florey and Chain"},
             {"q": "When was penicillin developed into a medicine?", "options": ["During WWI", "During WWII", "After 1990", "In 2000"], "correct": "During WWII"},
             {"q": "What has penicillin been used for?", "options": ["To save lives", "To make food", "To clean water", "To grow plants"], "correct": "To save lives"},
-            {"q": "What happened to Fleming's laboratory?", "options": ["It was destroyed", "It was turned into a museum", "It was sold", "It's still a lab"], "correct": "It was turned into a museum"},
             {"q": "What is a problem today with antibiotics?", "options": ["They are expensive", "Bacteria are becoming resistant", "They don't work at all", "They are illegal"], "correct": "Bacteria are becoming resistant"},
             {"q": "What do scientists say about new antibiotics?", "options": ["They are not needed", "They will be needed in 20 years", "They already exist", "They are impossible to make"], "correct": "They will be needed in 20 years"}
         ],
@@ -4058,22 +3950,22 @@ GRAMMAR_LESSONS = [
             {"type": "fill", "q": "The meeting ___ (hold) tomorrow.", "answer": "will be held"},
             {"type": "fill", "q": "The window ___ (break) by the boys.", "answer": "was broken"},
             {"type": "fill", "q": "The road ___ (repair) right now.", "answer": "is being repaired"},
-            {"type": "error", "q": "Найди правильное:", "options": ["The letter was wrote yesterday", "The letter was written yesterday", "The letter was write yesterday", "The letter was writing yesterday"], "correct": "The letter was written yesterday"},
-            {"type": "error", "q": "Найди правильное:", "options": ["English speaks all over the world", "English is spoken all over the world", "English was spoken all over the world", "English is speaking all over the world"], "correct": "English is spoken all over the world"},
-            {"type": "error", "q": "Найди правильное:", "options": ["The project has finished", "The project has been finished", "The project is finished already", "The project finished"], "correct": "The project has been finished"},
-            {"type": "error", "q": "Найди правильное:", "options": ["The form must fill in", "The form must be filled in", "The form must be fill in", "The form must filled in"], "correct": "The form must be filled in"},
-            {"type": "error", "q": "Найди правильное:", "options": ["I was borned in Russia", "I was born in Russia", "I borned in Russia", "I am born in Russia"], "correct": "I was born in Russia"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["The letter was wrote yesterday", "The letter was written yesterday", "The letter was write yesterday", "The letter was writing yesterday"], "correct": "The letter was written yesterday"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["English speaks all over the world", "English is spoken all over the world", "English was spoken all over the world", "English is speaking all over the world"], "correct": "English is spoken all over the world"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["The project has finished", "The project has been finished", "The project is finished already", "The project finished"], "correct": "The project has been finished"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["The form must fill in", "The form must be filled in", "The form must be fill in", "The form must filled in"], "correct": "The form must be filled in"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["I was borned in Russia", "I was born in Russia", "I borned in Russia", "I am born in Russia"], "correct": "I was born in Russia"},
             {"type": "translate", "q": "Переведи: Письмо было отправлено вчера.", "answer": "The letter was sent yesterday"},
             {"type": "translate", "q": "Переведи: На английском говорят по всему миру.", "answer": "English is spoken all over the world"},
             {"type": "translate", "q": "Переведи: Проект уже закончен.", "answer": "The project has already been finished"},
             {"type": "translate", "q": "Переведи: Форму нужно заполнить.", "answer": "The form must be filled in"},
             {"type": "translate", "q": "Переведи: Дом был построен в 1990.", "answer": "The house was built in 1990"},
             {"type": "translate", "q": "Переведи: Говорят, что он богат.", "answer": "It is said that he is rich"},
-            {"type": "write", "q": "Напиши 3-5 предложений на тему «Известное изобретение или открытие» с использованием пассива.", "sample": "The telephone was invented by Alexander Graham Bell in 1876. At first, it was not taken seriously by most people. Years later, it was developed into a device that changed the world. Today, billions of phones are produced every year. It is believed that the telephone is one of the most important inventions in history."}
+            {"type": "write", "q": "Напиши 3-5 предложений на тему «Известное изобретение или открытие» с использованием пассива.", "sample": "The telephone was invented by Alexander Graham Bell in 1876. At first, it was not taken seriously by most people. Years later, it was developed into a device that changed the world. Today, billions of phones are produced every year."}
         ]
     },
 
-        # ═══════════════════════════════════════════
+    # ═══════════════════════════════════════════
     # УРОК — WILL VS GOING TO
     # ═══════════════════════════════════════════
     {
