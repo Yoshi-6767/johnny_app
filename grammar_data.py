@@ -4085,50 +4085,48 @@ GRAMMAR_LESSONS = [
         ]
     },
 
-        # ═══════════════════════════════════════════
-    # УРОК — REPORTED SPEECH (расширенный формат)
+         # ═══════════════════════════════════════════
+    # УРОК — КОСВЕННАЯ РЕЧЬ (REPORTED SPEECH)
     # ═══════════════════════════════════════════
     {
         "id": "reported_speech",
-        "module": "B1",
         "title": "Косвенная речь",
-        "emoji": "💬",
+        "emoji": "🗣️",
         "level": "B1",
+        "module": "B1",
         "intro": "Косвенная речь — как передать чужие слова, не цитируя их напрямую. «Он сказал, что устал» вместо «Он сказал: \"Я устал\"». Ключевая тема для B1: без неё ты не сможешь пересказать разговор, новость или чьё-то мнение.",
-        "why": "Косвенная речь — это «пересказ» чужих слов. В жизни мы постоянно пересказываем: «Она сказала, что придёт позже», «Он спросил, где я живу». Без этой темы ты не сможешь передать чужую речь, а это огромный пласт языка. Особенно важно: при переводе из прямой речи в косвенную меняются времена, местоимения, время и место. Носители используют это постоянно. Если не освоишь — будешь путаться в «он сказал, что...» и говорить «He said that I am tired» вместо «He said that he was tired».",
+        
+        "why": "Представь, что твой друг рассказал тебе интересную историю, а тебе нужно пересказать её жене. Ты не будешь говорить: «Он сказал: \"Я вчера видел кота\"». Ты скажешь: «Он сказал, что вчера видел кота». В английском этот процесс (перевод из прямой речи в косвенную) требует соблюдения нескольких жестких правил. Нужно поменять местоимения (я -> он), сдвинуть время на шаг назад (видел -> видел до этого), и поменять слова вроде «завтра» на «следующий день». Если ты забудешь сдвинуть время, носитель подумает, что действие все еще происходит. Это одна из самых любимых тем на экзаменах и в реальных сплетнях. Освоив её, ты сможешь пересказывать любые разговоры.",
 
         "rules": [
-            {"h": "Что такое косвенная речь", "text": "Прямая речь (direct speech): He said, 'I am tired.' (Он сказал: «Я устал».) Косвенная (reported speech): He said that he was tired. (Он сказал, что устал.) В косвенной речи мы не цитируем, а пересказываем. Меняются времена, местоимения, время и место."},
-            {"h": "Сдвиг времён (backshift)", "text": "Когда главный глагол в прошедшем (said, told), время в придаточном сдвигается НАЗАД: Present Simple → Past Simple. Present Continuous → Past Continuous. Past Simple → Past Perfect. Present Perfect → Past Perfect. Will → Would. Can → Could. May → Might. Must → Had to."},
-            {"h": "Сдвиг — таблица", "text": "am / is → was. are → were. do / does → did. have / has → had. will → would. can → could. may → might. must → had to. Past Simple → Past Perfect. Present Perfect → Past Perfect."},
-            {"h": "Местоимения", "text": "Местоимения меняются по смыслу: I → he / she. We → they. My → his / her. Our → their. You → I / he / she (зависит от контекста). Пример: 'I love my job', he said → He said he loved his job."},
-            {"h": "Время и место", "text": "now → then. today → that day. tomorrow → the next day / the following day. yesterday → the day before / the previous day. last week → the week before. next week → the following week. here → there. this → that. these → those."},
-            {"h": "Say vs Tell", "text": "SAY — без объекта: He said that he was tired. TELL — с объектом: He told me that he was tired. Нельзя 'He said me', нужно 'He told me'. SAY + to + человек допустимо: He said to me."},
-            {"h": "Косвенные вопросы (Yes / No)", "text": "Прямой: 'Do you like coffee?' Косвенный: He asked if / whether I liked coffee. Меняем порядок слов на прямой, убираем do / does / did, добавляем if / whether. Не нужен вопросительный знак."},
-            {"h": "Косвенные вопросы (Wh-)", "text": "Прямой: 'Where do you live?' Косвенный: He asked where I lived. Убираем do / does / did, ставим прямой порядок слов. What → what, where → where, when → when, why → why, how → how."},
-            {"h": "Косвенные команды и просьбы", "text": "Прямой: 'Close the door!' Косвенный: He told me to close the door. Прямой: 'Please help me.' Косвенный: She asked me to help her. Tell + to + V (команда). Ask + to + V (просьба). Отрицание: tell + not to + V: He told me not to go."},
-            {"h": "Когда НЕ сдвигаем времена", "text": "1) Если главный глагол в настоящем: He says he is tired. 2) Если говорим о факте, который всегда верен: He said that the Earth is round. 3) С модальными: would, could, should, might, ought to — не меняются. 4) Если указано точное время: He said he was born in 1995."},
-            {"h": "That — можно опускать", "text": "В разговорной речи 'that' часто опускается: He said (that) he was tired. Оба варианта правильны. В формальном стиле 'that' чаще оставляют."},
-            {"h": "Reported Speech в новостях", "text": "В новостях часто используют пассив + reported speech: It is reported that the president will visit France. The minister said that new laws would be introduced. Это стандартный стиль новостей."},
-            {"h": "С указанием времени", "text": "Если в прямой речи было точное время (yesterday, last week, in 2020), сдвиг всё равно работает, но иногда можно сохранить указание: 'I saw him yesterday' → He said he had seen him the day before. Или He said he saw him yesterday (если говорим в тот же день)."},
-            {"h": "Смешанные случаи", "text": "Иногда в одном предложении могут быть разные сдвиги. 'I am reading a book I bought yesterday', she said. → She said she was reading a book she had bought the day before. Каждое время сдвигается по своему правилу."},
-            {"h": "Частые ошибки с русским", "text": "В русском мы сдвигаем времена реже: «Он сказал, что устал» — «устал» в прошедшем. В английском: 'I am tired' → He said he was tired. Запомни: главный глагол в прошедшем → время в придаточном сдвигается назад."}
+            {"h": "Что такое прямая и косвенная речь?", "text": "Прямая речь (Direct Speech) — это точная цитата. Мы используем кавычки. 'He said, \"I am tired\"' (Он сказал: «Я устал»). Косвенная речь (Reported Speech) — это пересказ. Без кавычек. 'He said that he was tired' (Он сказал, что устал). В косвенной речи мы не цитируем, а передаем суть. Для этого нам нужно сделать три вещи: 1) Сдвинуть время глагола на шаг назад (Backshift). 2) Поменять местоимения. 3) Поменять указатели времени и места."},
+            
+            {"h": "Сдвиг времён (Backshift) — Главное правило", "text": "Если вводный глагол (said, told) стоит в прошедшем времени, то время в придаточном предложении сдвигается НАЗАД на один шаг. Present Simple (am/is/are/do) превращается в Past Simple (was/were/did). Present Continuous (am doing) превращается в Past Continuous (was doing). Past Simple (did) превращается в Past Perfect (had done). Present Perfect (have done) превращается в Past Perfect (had done). Will превращается в Would. Can превращается в Could. May превращается в Might."},
+            
+            {"h": "Say vs Tell (Как не запутаться)", "text": "Это два главных глагола для ввода речи. SAY (говорить) не требует после себя объекта. Мы говорим 'He said that...'. Если хотим указать, кому он говорил, используем предлог 'to': 'He said to me...'. TELL (рассказывать) требует после себя объекта. Мы говорим 'He told me that...'. Нельзя сказать 'He told that...' или 'He said me...'. Запомни: Tell + кому, Say + что."},
+            
+            {"h": "Местоимения (I, me, my)", "text": "В косвенной речи местоимения меняются по смыслу. Если Том говорит: 'I love my job', и мы пересказываем его слова, мы меняем 'I' на 'he', а 'my' на 'his'. Получается: 'He said he loved his job'. Тут главное логика: кто говорит и о ком."},
+            
+            {"h": "Сдвиг времени и места", "text": "Если мы пересказываем разговор, который был вчера, то слова, указывающие на 'сейчас' или 'здесь', тоже меняются. Now (сейчас) -> then (тогда). Today (сегодня) -> that day (в тот день). Tomorrow (завтра) -> the next day / the following day (на следующий день). Yesterday (вчера) -> the day before / the previous day (за день до этого). Here (здесь) -> there (там). This (это) -> that (то). These (эти) -> those (те)."},
+            
+            {"h": "Косвенные вопросы (Yes/No)", "text": "Когда мы пересказываем вопрос, он перестает быть вопросом (мы не ставим вопросительный знак, порядок слов прямой). Если это общий вопрос (да/нет), мы используем союз IF или WHETHER (ли). Прямой вопрос: 'Do you like coffee?' Косвенный: 'He asked if I liked coffee' (Он спросил, люблю ли я кофе). Обрати внимание: порядок слов прямой, без do/does, и время сдвинулось."},
+            
+            {"h": "Косвенные вопросы (Wh-questions)", "text": "Если вопрос начинается с вопросительного слова (What, Where, When, Why, How), мы сохраняем это слово и делаем прямой порядок слов. Прямой: 'Where do you live?' Косвенный: 'He asked where I lived' (Он спросил, где я живу). Без did, без do."},
+            
+            {"h": "Косвенные команды и просьбы", "text": "Когда мы пересказываем приказ или просьбу, мы не используем времена. Мы используем конструкцию Tell/Ask + объект + to + глагол. Прямой: 'Close the door!' Косвенный: 'He told me to close the door' (Он сказал мне закрыть дверь). Прямой: 'Please help me.' Косвенный: 'She asked me to help her' (Она попросила меня помочь). Отрицательная команда: Tell/Ask + объект + NOT to + глагол: 'He told me not to go' (Он сказал мне не ходить)."}
         ],
 
         "tables": [
             {
-                "title": "Сдвиг времён (backshift)",
+                "title": "Сдвиг времён (Backshift)",
                 "headers": ["Прямая речь", "Косвенная речь", "Пример"],
                 "rows": [
-                    ["Present Simple", "Past Simple", "am → was"],
-                    ["Present Continuous", "Past Continuous", "am doing → was doing"],
-                    ["Past Simple", "Past Perfect", "did → had done"],
-                    ["Present Perfect", "Past Perfect", "have done → had done"],
-                    ["Past Perfect", "Past Perfect", "had done → had done"],
-                    ["will", "would", "will do → would do"],
-                    ["can", "could", "can do → could do"],
-                    ["may", "might", "may do → might do"],
-                    ["must", "had to", "must do → had to do"]
+                    ["Present Simple", "Past Simple", "am -> was"],
+                    ["Present Continuous", "Past Continuous", "am doing -> was doing"],
+                    ["Past Simple", "Past Perfect", "did -> had done"],
+                    ["Present Perfect", "Past Perfect", "have done -> had done"],
+                    ["will", "would", "will do -> would do"],
+                    ["can", "could", "can do -> could do"]
                 ]
             },
             {
@@ -4139,112 +4137,92 @@ GRAMMAR_LESSONS = [
                     ["today", "that day"],
                     ["tomorrow", "the next day"],
                     ["yesterday", "the day before"],
-                    ["last week", "the week before"],
-                    ["next week", "the following week"],
                     ["here", "there"],
-                    ["this", "that"],
-                    ["these", "those"]
+                    ["this / these", "that / those"]
                 ]
             },
             {
-                "title": "Say vs Tell",
-                "headers": ["Глагол", "Правильно", "Неправильно"],
+                "title": "Вопросы и Команды",
+                "headers": ["Тип", "Прямая", "Косвенная"],
                 "rows": [
-                    ["say", "He said (that) he was tired", "He said me"],
-                    ["tell", "He told me (that) he was tired", "He told that he was tired"],
-                    ["say to", "He said to me (that) he was tired", "—"],
-                    ["ask", "He asked me if I was tired", "He asked that I was tired"]
-                ]
-            },
-            {
-                "title": "Косвенные вопросы",
-                "headers": ["Прямой вопрос", "Косвенный"],
-                "rows": [
-                    ["Do you like coffee?", "He asked if I liked coffee"],
-                    ["Where do you live?", "He asked where I lived"],
-                    ["What are you doing?", "He asked what I was doing"],
-                    ["Have you seen him?", "He asked if I had seen him"],
-                    ["Will you come?", "He asked if I would come"]
+                    ["Yes/No вопрос", "Do you like coffee?", "He asked if I liked coffee."],
+                    ["Wh-вопрос", "Where do you live?", "He asked where I lived."],
+                    ["Команда", "Close the door!", "He told me to close the door."],
+                    ["Отриц. команда", "Don't go!", "He told me not to go."]
                 ]
             }
         ],
 
         "mistakes": [
-            {"wrong": "He said me that he was tired.", "right": "He told me that he was tired.", "why": "Tell + объект, say без объекта"},
-            {"wrong": "He said he is tired.", "right": "He said he was tired.", "why": "Backshift: is → was"},
-            {"wrong": "He asked me where do I live.", "right": "He asked me where I lived.", "why": "В косвенном вопросе — прямой порядок слов, без do"},
-            {"wrong": "She said she will come.", "right": "She said she would come.", "why": "Backshift: will → would"},
-            {"wrong": "He told that he was tired.", "right": "He told me that he was tired.", "why": "Tell нужен объект (me, him, her)"},
-            {"wrong": "He said I am reading.", "right": "He said he was reading.", "why": "И местоимение, и время меняются"},
-            {"wrong": "She asked me if I like coffee.", "right": "She asked me if I liked coffee.", "why": "Backshift: like → liked"},
-            {"wrong": "He asked where was I.", "right": "He asked where I was.", "why": "Прямой порядок слов в косвенном вопросе"},
-            {"wrong": "She told me close the door.", "right": "She told me to close the door.", "why": "Tell + to + V (команда)"},
-            {"wrong": "He asked me to not go.", "right": "He asked me not to go.", "why": "Отрицание: not + to + V"},
-            {"wrong": "She said she had went there.", "right": "She said she had gone there.", "why": "Go → went → gone. После had — gone"},
-            {"wrong": "He said that he can swim.", "right": "He said that he could swim.", "why": "Backshift: can → could"}
+            {"wrong": "He said me that he was tired.", "right": "He told me that he was tired.", "why": "Tell требует объект, say не требует."},
+            {"wrong": "He said he is tired.", "right": "He said he was tired.", "why": "Backshift: is -> was."},
+            {"wrong": "He asked me where do I live.", "right": "He asked me where I lived.", "why": "В косвенном вопросе прямой порядок слов, без do."},
+            {"wrong": "She said she will come.", "right": "She said she would come.", "why": "Backshift: will -> would."},
+            {"wrong": "He told that he was tired.", "right": "He told me that he was tired.", "why": "Tell нужен объект (me, him, her)."},
+            {"wrong": "He said I am reading.", "right": "He said he was reading.", "why": "И местоимение, и время меняются."},
+            {"wrong": "She asked me if I like coffee.", "right": "She asked me if I liked coffee.", "why": "Backshift: like -> liked."},
+            {"wrong": "He asked where was I.", "right": "He asked where I was.", "why": "Прямой порядок слов в косвенном вопросе."},
+            {"wrong": "She told me close the door.", "right": "She told me to close the door.", "why": "Команда: tell + to + глагол."},
+            {"wrong": "He asked me to not go.", "right": "He asked me not to go.", "why": "Отрицание: not + to + глагол."}
         ],
 
         "lifehacks": [
-            "Запомни главное: главный глагол в прошедшем (said, told) → время в придаточном сдвигается НАЗАД на один шаг.",
+            "Запомни главное: главный глагол в прошедшем (said, told) -> время в придаточном сдвигается НАЗАД на один шаг.",
             "Say — без 'me'. Tell — только с 'me / him / her'. Запомни раз и навсегда.",
-            "В косвенных вопросах — всегда ПРЯМОЙ порядок слов. Никаких 'where do you' — только 'where you'.",
-            "Меняются 4 вещи: время, местоимение, время-маркер (yesterday → the day before), место (here → there).",
-            "If / whether — для вопросов 'да / нет'. Where / when / why — для Wh-вопросов.",
-            "Команда: tell + to + V. Просьба: ask + to + V. Отрицание: not + to + V.",
-            "Если в прямой речи был факт (Earth is round) — можно не сдвигать: He said the Earth is round."
+            "В косвенных вопросах — всегда ПРЯМОЙ порядок слов. Никаких 'where do you'.",
+            "Меняются 4 вещи: время, местоимение, время-маркер (yesterday -> the day before), место (here -> there).",
+            "Команда: tell + to + V. Просьба: ask + to + V. Отрицание: not + to + V."
         ],
 
         "text": {
-            "title": "The Job Interview Story",
+            "title": "The Office Rumour",
             "paragraphs": [
-                "Yesterday my friend Tom told me about his job interview. He said that he had applied for a job at a big IT company. He said he was very nervous before the interview. 'I have never been so nervous in my life,' he told me.",
-                "Tom said that the interviewer had asked him many questions. She asked him where he had studied and what he had done before. She also asked him if he had any experience with programming. Tom told her that he had been learning Python for two years.",
-                "The interviewer asked him if he could start next week. Tom said that he could. She also asked him if he had any questions. He asked her what the company's main projects were. She told him that they were working on an AI project.",
-                "At the end, the interviewer told Tom to wait for their answer by email. She said they would contact him within a week. Tom told me that he was feeling optimistic. He said that the interview had gone well.",
-                "This morning Tom called me again. He said that he had received an email. They had offered him the job! He said he was so happy. He told me that he would start on Monday. 'I can't believe it,' he said. 'I am going to celebrate tonight!'"
+                "On Monday, Sarah told me that she had seen a ghost in the office. She said she was working late at night when she heard a strange noise. She told me that she had looked behind the door and saw a shadow.",
+                "I asked her if she was scared. She said that she was terrified. She told me she had run out of the building and had called her husband. He told her to go home and rest.",
+                "On Tuesday, I asked our boss if he knew anything about it. He said he didn't believe in ghosts. He told me that it was probably just a mouse. He asked me if I had seen anything strange.",
+                "I said I hadn't seen anything, but I told him that I had heard a strange noise on Friday. He asked me where I had heard it. I told him it was in the kitchen.",
+                "On Wednesday, we found out the truth. Our colleague Mike said he had been playing a prank. He told us he had bought a fake ghost costume and had made scary noises. He asked us not to be angry. We all laughed and told him he was crazy."
             ]
         },
 
         "text_questions": [
-            {"q": "Where did Tom apply for a job?", "options": ["A bank", "A big IT company", "A school", "A hospital"], "correct": "A big IT company"},
-            {"q": "What language had Tom been learning?", "options": ["Java", "C++", "Python", "JavaScript"], "correct": "Python"},
-            {"q": "What did the interviewer ask Tom about his studies?", "options": ["Where he had studied", "What he liked", "Why he wanted the job", "How old he was"], "correct": "Where he had studied"},
-            {"q": "What did Tom ask the interviewer?", "options": ["About salary", "About main projects", "About holidays", "About dress code"], "correct": "About main projects"},
-            {"q": "What project is the company working on?", "options": ["A game", "An AI project", "A website", "A mobile app"], "correct": "An AI project"},
-            {"q": "How did the interviewer say they would contact Tom?", "options": ["By phone", "By email", "By letter", "In person"], "correct": "By email"},
-            {"q": "How long did they say Tom should wait?", "options": ["One day", "Within a week", "One month", "Three days"], "correct": "Within a week"},
-            {"q": "What happened the next morning?", "options": ["Tom got the job", "Tom was rejected", "Tom called the interviewer", "Tom forgot about it"], "correct": "Tom got the job"},
-            {"q": "When will Tom start?", "options": ["Next week", "On Monday", "In a month", "Tomorrow"], "correct": "On Monday"},
-            {"q": "How does Tom feel?", "options": ["Sad", "Nervous", "Happy", "Angry"], "correct": "Happy"}
+            {"q": "What did Sarah tell the author on Monday?", "options": ["She saw a mouse", "She saw a ghost", "She saw the boss", "She saw a movie"], "correct": "She saw a ghost"},
+            {"q": "What was Sarah doing when she heard the noise?", "options": ["Sleeping", "Working late", "Eating lunch", "Talking on the phone"], "correct": "Working late"},
+            {"q": "Did Sarah say she was scared?", "options": ["Yes, she was terrified", "No, she wasn't", "She didn't say", "She was excited"], "correct": "Yes, she was terrified"},
+            {"q": "Who did the author ask on Tuesday?", "options": ["Sarah", "The boss", "Mike", "Her husband"], "correct": "The boss"},
+            {"q": "What did the boss think it was?", "options": ["A ghost", "A mouse", "A shadow", "Mike"], "correct": "A mouse"},
+            {"q": "Where had the author heard a strange noise?", "options": ["In the office", "In the kitchen", "In the hall", "In the bathroom"], "correct": "In the kitchen"},
+            {"q": "Who was playing a prank?", "options": ["Sarah", "The boss", "Mike", "The husband"], "correct": "Mike"},
+            {"q": "What did Mike buy?", "options": ["A mouse", "A fake ghost costume", "A camera", "A present"], "correct": "A fake ghost costume"}
         ],
 
         "test": [
-            {"type": "choice", "q": "'I am tired,' he said. → He said he ___ tired.", "options": ["is", "was", "were", "will be"], "correct": "was"},
-            {"type": "choice", "q": "'I will call you,' she said. → She said she ___ call me.", "options": ["will", "would", "can", "could"], "correct": "would"},
-            {"type": "choice", "q": "'Do you like tea?' he asked. → He asked if I ___ tea.", "options": ["like", "liked", "am liking", "will like"], "correct": "liked"},
-            {"type": "choice", "q": "'Where do you live?' she asked. → She asked where I ___.", "options": ["live", "do live", "lived", "am living"], "correct": "lived"},
-            {"type": "choice", "q": "'Close the door!' he said. → He told me ___ the door.", "options": ["close", "to close", "closing", "closed"], "correct": "to close"},
-            {"type": "choice", "q": "'I have finished,' he said. → He said he ___ finished.", "options": ["has", "had", "have", "was"], "correct": "had"},
-            {"type": "choice", "q": "'Can you help?' she asked. → She asked if I ___ help.", "options": ["can", "could", "will", "would"], "correct": "could"},
+            {"type": "choice", "q": "'I am tired,' he said. -> He said he ___ tired.", "options": ["is", "was", "were", "will be"], "correct": "was"},
+            {"type": "choice", "q": "'I will call you,' she said. -> She said she ___ call me.", "options": ["will", "would", "can", "could"], "correct": "would"},
+            {"type": "choice", "q": "'Do you like tea?' he asked. -> He asked if I ___ tea.", "options": ["like", "liked", "am liking", "will like"], "correct": "liked"},
+            {"type": "choice", "q": "'Where do you live?' she asked. -> She asked where I ___.", "options": ["live", "do live", "lived", "am living"], "correct": "lived"},
+            {"type": "choice", "q": "'Close the door!' he said. -> He told me ___ the door.", "options": ["close", "to close", "closing", "closed"], "correct": "to close"},
+            {"type": "choice", "q": "'I have finished,' he said. -> He said he ___ finished.", "options": ["has", "had", "have", "was"], "correct": "had"},
+            {"type": "choice", "q": "'Can you help?' she asked. -> She asked if I ___ help.", "options": ["can", "could", "will", "would"], "correct": "could"},
             {"type": "choice", "q": "He ___ me that he was busy.", "options": ["said", "told", "spoke", "talked"], "correct": "told"},
-            {"type": "fill", "q": "'I am reading,' he said. → He said he ___ reading.", "answer": "was"},
-            {"type": "fill", "q": "'I will come,' she said. → She said she ___ come.", "answer": "would"},
-            {"type": "fill", "q": "'Do you speak English?' he asked. → He asked if I ___ English.", "answer": "spoke"},
-            {"type": "fill", "q": "'Where is the bank?' she asked. → She asked where the bank ___.", "answer": "was"},
-            {"type": "fill", "q": "'Help me!' he said. → He asked me ___ him.", "answer": "to help"},
-            {"type": "fill", "q": "'I have seen him,' she said. → She said she ___ seen him.", "answer": "had"},
-            {"type": "error", "q": "Найди правильное:", "options": ["He said me that he was tired", "He told me that he was tired", "He said to me that he is tired", "He told that he was tired"], "correct": "He told me that he was tired"},
-            {"type": "error", "q": "Найди правильное:", "options": ["He said he is tired", "He said he was tired", "He says he was tired", "He said he were tired"], "correct": "He said he was tired"},
-            {"type": "error", "q": "Найди правильное:", "options": ["He asked me where do I live", "He asked me where I lived", "He asked me where I live", "He asked me where did I live"], "correct": "He asked me where I lived"},
-            {"type": "error", "q": "Найди правильное:", "options": ["She said she will come", "She said she would come", "She said she come", "She said she was come"], "correct": "She said she would come"},
-            {"type": "error", "q": "Найди правильное:", "options": ["He told me close the door", "He told me to close the door", "He told me closing the door", "He said me close the door"], "correct": "He told me to close the door"},
+            {"type": "fill", "q": "'I am reading,' he said. -> He said he ___ reading.", "answer": "was"},
+            {"type": "fill", "q": "'I will come,' she said. -> She said she ___ come.", "answer": "would"},
+            {"type": "fill", "q": "'Do you speak English?' he asked. -> He asked if I ___ English.", "answer": "spoke"},
+            {"type": "fill", "q": "'Where is the bank?' she asked. -> She asked where the bank ___.", "answer": "was"},
+            {"type": "fill", "q": "'Help me!' he said. -> He asked me ___ him.", "answer": "to help"},
+            {"type": "fill", "q": "'I have seen him,' she said. -> She said she ___ seen him.", "answer": "had"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["He said me that he was tired", "He told me that he was tired", "He said to me that he is tired", "He told that he was tired"], "correct": "He told me that he was tired"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["He said he is tired", "He said he was tired", "He says he was tired", "He said he were tired"], "correct": "He said he was tired"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["He asked me where do I live", "He asked me where I lived", "He asked me where I live", "He asked me where did I live"], "correct": "He asked me where I lived"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["She said she will come", "She said she would come", "She said she come", "She said she was come"], "correct": "She said she would come"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["He told me close the door", "He told me to close the door", "He told me closing the door", "He said me close the door"], "correct": "He told me to close the door"},
             {"type": "translate", "q": "Переведи: Он сказал, что устал.", "answer": "He said that he was tired"},
             {"type": "translate", "q": "Переведи: Она спросила, где я живу.", "answer": "She asked where I lived"},
             {"type": "translate", "q": "Переведи: Он сказал мне закрыть дверь.", "answer": "He told me to close the door"},
             {"type": "translate", "q": "Переведи: Она спросила, люблю ли я кофе.", "answer": "She asked if I liked coffee"},
             {"type": "translate", "q": "Переведи: Он сказал, что приедет завтра.", "answer": "He said he would come the next day"},
             {"type": "translate", "q": "Переведи: Том сказал, что закончил проект.", "answer": "Tom said that he had finished the project"},
-            {"type": "write", "q": "Напиши 3-5 предложений — пересказ любого короткого разговора в косвенной речи.", "sample": "Yesterday my friend asked me if I wanted to go to the cinema. I told her that I was busy, but I said I could go on Saturday. She asked what film I wanted to see. I told her I had heard about a new comedy. She said she would buy the tickets online. She also told me not to be late."}
+            {"type": "write", "q": "Напиши 3-5 предложений — пересказ любого короткого разговора в косвенной речи.", "sample": "Yesterday my friend asked me if I wanted to go to the cinema. I told her that I was busy, but I said I could go on Saturday. She asked what film I wanted to see. I told her I had heard about a new comedy. She said she would buy the tickets online."}
         ]
     },
 ]
