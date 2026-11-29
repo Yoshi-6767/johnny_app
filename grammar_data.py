@@ -4333,4 +4333,227 @@ GRAMMAR_LESSONS = [
             {"type": "write", "q": "Напиши 3-5 предложений — пересказ любого короткого разговора в косвенной речи.", "sample": "Yesterday my friend asked me if I wanted to go to the cinema. I told her that I was busy, but I said I could go on Saturday. She asked what film I wanted to see. I told her I had heard about a new comedy. She said she would buy the tickets online."}
         ]
     },
+
+        # ═══════════════════════════════════════════
+    # УРОК — ОТНОСИТЕЛЬНЫЕ МЕСТОИМЕНИЯ (RELATIVE CLAUSES)
+    # ═══════════════════════════════════════════
+    {
+        "id": "relative_clauses",
+        "title": "Относительные местоимения (who/which)",
+        "emoji": "🔗",
+        "level": "B1",
+        "module": "B1",
+        "intro": "Относительные местоимения — это слова-связки (who, which, that, whose, where). Они помогают нам соединить два предложения в одно, чтобы не повторять одно и то же слово дважды. В русском языке мы используем слово «который» во всех случаях. В английском нужно смотреть на то, о чем идет речь: о человеке, о предмете или о месте.",
+        
+        "why": "Представь, что ты рассказываешь про своего друга. Ты можешь сказать двумя способами: 'I have a friend. He lives in Moscow' (У меня есть друг. Он живет в Москве) или 'I have a friend who lives in Moscow' (У меня есть друг, который живет в Москве). Второй вариант звучит гораздо естественнее и показывает, что ты умеешь строить сложные предложения. Без этих слов-связок твоя речь будет состоять из коротких рубленых фраз, как у детсадовца. Относительные местоимения используются постоянно: когда мы описываем людей, места, вещи или рассказываем истории. Это один из главных шагов от уровня выживания (A2) к уверенному общению (B1).",
+
+        "rules": [
+            {"h": "Зачем вообще нужны Relative Clauses?", "text": "Относительные придаточные (Relative Clauses) дают нам дополнительную информацию о существительном. Вместо того чтобы говорить два отдельных предложения ('I saw a man. The man was crying'), мы объединяем их в одно ('I saw a man who was crying'). Это делает речь плавной и естественной. В русском языке мы для этого используем слово «который» (мужчина, который плакал). В английском языке нет одного универсального слова, поэтому мы выбираем местоимение в зависимости от того, о ком или о чем идет речь."},
+            
+            {"h": "WHO — для людей", "text": "Если мы говорим о человеке (или о людях), мы используем 'who'. Это аналог русского «который» для одушевленных предметов. Например: 'The woman who lives next door is a doctor' (Женщина, которая живет по соседству, врач). 'I know a guy who can help you' (Я знаю парня, который может тебе помочь). Нельзя использовать 'who' для неодушевленных предметов."},
+            
+            {"h": "WHICH — для предметов и животных", "text": "Если мы говорим о неодушевленных предметах (вещи, машины, дома) или о животных, мы используем 'which'. Это аналог русского «который» для неодушевленных. Например: 'The book which I bought yesterday is very interesting' (Книга, которую я купил вчера, очень интересная). 'The dog which is barking belongs to my neighbour' (Собака, которая лает, принадлежит моему соседу)."},
+            
+            {"h": "THAT — универсальное слово", "text": "Слово 'that' может заменять и 'who', и 'which' в разговорной речи. Это твой спасатель, если ты забыл, какое слово ставить. 'The man that called you is my brother' (Мужчина, который тебе звонил, мой брат). 'The film that we watched was boring' (Фильм, который мы смотрели, был скучным). Но есть нюанс: 'that' нельзя использовать после запятой (в так называемых non-defining clauses, которые мы разберем позже). В обычной речи 'that' используется в 80% случаев."},
+            
+            {"h": "WHOSE — чей (принадлежность)", "text": "Если нам нужно сказать «чей» (принадлежность), мы используем 'whose'. Например: 'That's the man whose car was stolen' (Это тот мужчина, чью машину украли). 'I have a friend whose father is a pilot' (У меня есть друг, чей отец пилот). Обрати внимание, что после 'whose' сразу идет существительное (car, father), без артикля."},
+            
+            {"h": "WHERE и WHEN", "text": "Иногда мы используем не местоимения, а наречия. 'Where' используется для мест: 'The house where I grew up is very old' (Дом, где я вырос, очень старый). 'When' используется для времени: 'I remember the day when we met' (Я помню день, когда мы встретились). Обрати внимание, что 'where' и 'when' нельзя заменить на 'which' в этих контекстах, они звучат гораздо естественнее."},
+            
+            {"h": "Object vs Subject (Пропуск местоимения)", "text": "В английском есть правило, которое часто путает русских. Если относительное местоимение является ПОДЛЕЖАЩИМ (кто делает действие), его НЕЛЬЗЯ пропускать. 'The man who called you is my brother' (нельзя 'The man called you is my brother'). Если же местоимение является ДОПОЛНЕНИЕМ (на кого направлено действие), его МОЖНО пропустить. 'The book (which/that) I bought yesterday is interesting' (можно 'The book I bought yesterday'). В русском мы всегда говорим «который», а в английском его можно выкинуть, чтобы не усложнять речь."},
+            
+            {"h": "Запятые (Defining vs Non-defining)", "text": "Если придаточное предложение дает важную информацию (без него смысл меняется), мы НЕ ставим запятую. 'The students who study hard pass the exam' (Студенты, которые усердно учатся, сдают экзамен — важно, какие именно студенты). Если придаточное дает дополнительную информацию (мы уже знаем, о ком речь), мы ставим запятую и НЕ используем 'that'. 'My brother, who lives in Moscow, is a doctor' (Мой брат, который живет в Москве, врач — у меня один брат, это просто уточнение). В разговорной речи на B1 запятые не так критичны, но на экзаменах за них снижают баллы."}
+        ],
+
+        "tables": [
+            {
+                "title": "Какое местоимение выбрать",
+                "headers": ["Слово", "Для кого/чего", "Пример"],
+                "rows": [
+                    ["who", "Люди", "The man who called me"],
+                    ["which", "Предметы, животные", "The book which I bought"],
+                    ["that", "Все (универсально)", "The film that we watched"],
+                    ["whose", "Принадлежность", "The man whose car is new"],
+                    ["where", "Места", "The city where I live"],
+                    ["when", "Время", "The day when we met"]
+                ]
+            },
+            {
+                "title": "Subject vs Object",
+                "headers": ["Роль", "Можно ли пропустить", "Пример"],
+                "rows": [
+                    ["Подлежащее (кто делает)", "Нельзя", "The man who called you"],
+                    ["Дополнение (на кого направлено)", "Можно (в разговорной речи)", "The book (that) I bought"]
+                ]
+            }
+        ],
+
+        "mistakes": [
+            {"wrong": "The man which called you is my brother.", "right": "The man who called you is my brother.", "why": "Для людей используем who, а не which."},
+            {"wrong": "The book who I bought is interesting.", "right": "The book which I bought is interesting.", "why": "Для предметов используем which (или that)."},
+            {"wrong": "The man who car was stolen.", "right": "The man whose car was stolen.", "why": "Принадлежность (чей) — это whose."},
+            {"wrong": "The house which I grew up is old.", "right": "The house where I grew up is old.", "why": "Для мест лучше использовать where."},
+            {"wrong": "The man called you is my brother.", "right": "The man who called you is my brother.", "why": "Нельзя пропускать местоимение, если оно является подлежащим."},
+            {"wrong": "My brother, that lives in Moscow, is a doctor.", "right": "My brother, who lives in Moscow, is a doctor.", "why": "После запятой нельзя использовать that, только who/which."}
+        ],
+
+        "lifehacks": [
+            "Люди — WHO. Предметы — WHICH. Если сомневаешься — ставь THAT.",
+            "Чей (принадлежность) — WHOSE.",
+            "Место — WHERE. Время — WHEN.",
+            "Если местоимение отвечает на вопрос «кто?» (подлежащее), его нельзя выкидывать.",
+            "Если оно отвечает на вопрос «кого?» (дополнение), его можно пропустить: 'The book (that) I read'."
+        ],
+
+        "text": {
+            "title": "My Best Friend",
+            "paragraphs": [
+                "I have a best friend who lives in another city. His name is Alex, and he is a person who always helps me when I have problems. He has a dog which is very funny and friendly.",
+                "Last year, we went to a small town where his grandmother lives. The house where she lives is very old, but it is beautiful. She cooked us a cake which was absolutely delicious.",
+                "I remember the day when we met for the first time. It was at a school party, and he was the guy who was dancing the craziest. Now he is a person whose jokes always make me laugh.",
+                "I think that a friend who is always there for you is the most valuable thing in the world. I am very happy that I have a friend like Alex."
+            ]
+        },
+
+        "text_questions": [
+            {"q": "Where does Alex live?", "options": ["In the same city", "In another city", "In another country", "In Moscow"], "correct": "In another city"},
+            {"q": "What kind of person is Alex?", "options": ["Who never helps", "Who always helps", "Who is angry", "Who is sad"], "correct": "Who always helps"},
+            {"q": "What animal does Alex have?", "options": ["A cat", "A dog", "A bird", "A fish"], "correct": "A dog"},
+            {"q": "Where did they go last year?", "options": ["To the sea", "To a small town", "To the mountains", "To a big city"], "correct": "To a small town"},
+            {"q": "What is the house of the grandmother like?", "options": ["New", "Old but beautiful", "Very small", "Ugly"], "correct": "Old but beautiful"},
+            {"q": "What kind of cake did she cook?", "options": ["Chocolate", "Delicious", "Bad", "Small"], "correct": "Delicious"},
+            {"q": "Where did they meet for the first time?", "options": ["At school", "At a party", "At work", "At the park"], "correct": "At a party"},
+            {"q": "What was Alex doing when they met?", "options": ["Eating", "Dancing the craziest", "Singing", "Running"], "correct": "Dancing the craziest"}
+        ],
+
+        "test": [
+            {"type": "choice", "q": "The man ___ called you is my brother.", "options": ["who", "which", "whose", "where"], "correct": "who"},
+            {"type": "choice", "q": "The book ___ I bought is interesting.", "options": ["who", "which", "whose", "where"], "correct": "which"},
+            {"type": "choice", "q": "The woman ___ car was stolen called the police.", "options": ["who", "which", "whose", "where"], "correct": "whose"},
+            {"type": "choice", "q": "The house ___ I grew up is very old.", "options": ["who", "which", "whose", "where"], "correct": "where"},
+            {"type": "choice", "q": "I remember the day ___ we met.", "options": ["who", "which", "whose", "when"], "correct": "when"},
+            {"type": "fill", "q": "The man ___ (который) is standing there is my uncle.", "answer": "who"},
+            {"type": "fill", "q": "The film ___ (который) we watched was boring.", "answer": "which"},
+            {"type": "fill", "q": "That's the girl ___ (чья) brother is a famous singer.", "answer": "whose"},
+            {"type": "fill", "q": "This is the café ___ (где) we first met.", "answer": "where"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["The man which called you is my brother", "The man who called you is my brother", "The man whose called you is my brother", "The man where called you is my brother"], "correct": "The man who called you is my brother"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["The book who I bought is interesting", "The book which I bought is interesting", "The book whose I bought is interesting", "The book where I bought is interesting"], "correct": "The book which I bought is interesting"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["The house which I grew up is old", "The house where I grew up is old", "The house who I grew up is old", "The house whose I grew up is old"], "correct": "The house where I grew up is old"},
+            {"type": "translate", "q": "Переведи: Мужчина, который живет по соседству, врач.", "answer": "The man who lives next door is a doctor"},
+            {"type": "translate", "q": "Переведи: Книга, которую я читаю, очень интересная.", "answer": "The book which I am reading is very interesting"},
+            {"type": "translate", "q": "Переведи: Дом, где я вырос, очень старый.", "answer": "The house where I grew up is very old"},
+            {"type": "translate", "q": "Переведи: Я знаю девушку, чей отец работает в IT.", "answer": "I know a girl whose father works in IT"},
+            {"type": "write", "q": "Напиши 5 предложений о своих друзьях или местах, используя who, which, whose, where.", "sample": "I have a friend who is a doctor. The park where I walk is beautiful. I read a book which was very interesting. I know a boy whose father is a pilot. I remember the day when we met."}
+        ]
+    },
+
+        # ═══════════════════════════════════════════
+    # УРОК — МОДАЛЬНЫЕ ГЛАГОЛЫ ВЕРОЯТНОСТИ (MODALS OF DEDUCTION)
+    # ═══════════════════════════════════════════
+    {
+        "id": "modals_deduction",
+        "title": "Модальные глаголы вероятности",
+        "emoji": "🎱",
+        "level": "B1",
+        "module": "B1",
+        "intro": "Как сказать, что мы в чем-то уверены, или наоборот, только предполагаем? В русском мы используем слова «наверное», «возможно», «точно». В английском для этого есть модальные глаголы: must, might, may, could, can't. Они показывают степень нашей уверенности.",
+        
+        "why": "Представь, что ты слышишь странный шум на кухне ночью. Ты можешь сказать: «Там точно кто-то есть» (must be), «Там, возможно, кот» (might be), или «Там никого не может быть, я закрыл дверь» (can't be). Без этих модальных глаголов твоя речь будет слишком категоричной. Ты не сможешь выразить догадку, предположение или логический вывод. В повседневной жизни мы постоянно что-то предполагаем: почему человек опоздал, куда он ушел, что случилось. Эта тема делает твой английский живым и гибким. Ты перестанешь звучать как робот, который знает только факты.",
+
+        "rules": [
+            {"h": "Must — 100% уверенность (Логический вывод)", "text": "Когда мы видим доказательства и делаем логический вывод, мы используем 'must' (должно быть, наверняка). Например: 'He has been working for 12 hours. He must be tired' (Он работал 12 часов. Он, должно быть, устал). 'The light is on. She must be at home' (Свет включен. Она, должно быть, дома). В этом значении 'must' не означает обязанность (как в 'I must go'), а означает уверенность на основе фактов."},
+            
+            {"h": "Might / May / Could — 50% вероятность (Возможно)", "text": "Когда мы не уверены и просто предполагаем, мы используем 'might', 'may' или 'could' (возможно, может быть). 'He might be at work' (Он, возможно, на работе). 'She may come later' (Она, может быть, придет позже). 'It could rain tomorrow' (Завтра, возможно, пойдет дождь). В разговорной речи 'might' используется чаще всего. Разницы в смысле между ними почти нет, все они означают 'возможно, но я не уверен'."},
+            
+            {"h": "Can't — 100% уверенность, что это НЕПРАВДА", "text": "Когда мы уверены, что что-то невозможно (потому что есть факты, которые это опровергают), мы используем 'can't' (не может быть). Например: 'He can't be tired, he just woke up' (Он не может быть уставшим, он только что проснулся). 'She can't be at home, I saw her in the office' (Ее не может быть дома, я видел ее в офисе). В этом контексте 'can't' это антоним к 'must'. Если 'must be' — это точно да, то 'can't be' — это точно нет."},
+            
+            {"h": "Как образуется (Формула для настоящего времени)", "text": "Формула очень простая: подлежащее + модальный глагол (must/might/may/could/can't) + глагол BE + прилагательное/существительное/место. Например: 'He must be tired' (Он должно быть устал). 'She might be at home' (Она возможно дома). 'It can't be true' (Это не может быть правдой). Если мы говорим о действии (глаголе), то после модального ставим глагол с -ing: 'He must be sleeping' (Он должно быть спит). 'They might be playing football' (Они возможно играют в футбол)."},
+            
+            {"h": "Модальные глаголы вероятности в прошлом", "text": "Если мы говорим о прошлом (догадка о том, что уже случилось), мы используем формулу: модальный глагол + have + V3 (третья форма глагола). Например: 'He must have forgotten his keys' (Он, должно быть, забыл ключи — я вижу, он стоит у двери). 'She might have missed the bus' (Она, возможно, опоздала на автобус). 'They can't have arrived so early' (Они не могли приехать так рано — это невозможно)."},
+            
+            {"h": "Разница между Must (обязанность) и Must (догадка)", "text": "Важно не путать два значения 'must'. 1) Обязанность: 'I must study' (Я должен учиться — я сам так решил). 2) Догадка: 'He must be a student' (Он, должно быть, студент — я вижу его рюкзак и учебники). Если после 'must' стоит глагол действия (как в первом примере), это обязанность. Если после 'must' стоит 'be' или 'have+V3', это скорее всего догадка."},
+            
+            {"h": "Вопросы и отрицания с вероятностью", "text": "С модальными глаголами вероятности мы почти не задаем вопросы (мы скорее утверждаем свою догадку). Но если и задаем, то вопрос строится перестановкой: 'Can he be at home?' (Может ли он быть дома?). Отрицание для 'must' (догадка) строится не через 'mustn't', а через 'can't' (потому что mustn't означает запрет). 'He must be tired' -> 'He can't be tired' (Он не может быть уставшим)."}
+        ],
+
+        "tables": [
+            {
+                "title": "Степень уверенности",
+                "headers": ["Глагол", "Уверенность", "Значение", "Пример"],
+                "rows": [
+                    ["must", "100% (Да)", "Должно быть", "He must be tired."],
+                    ["might / may / could", "50%", "Возможно", "He might be at work."],
+                    ["can't", "100% (Нет)", "Не может быть", "He can't be tired."]
+                ]
+            },
+            {
+                "title": "Формулы для разных ситуаций",
+                "headers": ["Ситуация", "Формула", "Пример"],
+                "rows": [
+                    ["Состояние (сейчас)", "modal + be + прилагательное", "She must be happy."],
+                    ["Действие (сейчас)", "modal + be + глагол-ing", "He must be sleeping."],
+                    ["Действие (в прошлом)", "modal + have + V3", "She might have left."]
+                ]
+            }
+        ],
+
+        "mistakes": [
+            {"wrong": "He musts be tired.", "right": "He must be tired.", "why": "Модальные глаголы не меняются по лицам, окончание -s не добавляется."},
+            {"wrong": "He must to be tired.", "right": "He must be tired.", "why": "После модальных глаголов нет частицы to."},
+            {"wrong": "He isn't must be tired.", "right": "He can't be tired.", "why": "Отрицательная догадка строится через can't, а не isn't must."},
+            {"wrong": "She can't be at home, I saw her in the office (это верно)", "right": "She can't be at home, I saw her in the office.", "why": "Здесь ошибки нет, но если сказать 'She mustn't be at home', это будет означать 'ей нельзя быть дома', что нелогично."},
+            {"wrong": "They might to come later.", "right": "They might come later.", "why": "После might нет частицы to."},
+            {"wrong": "He must have forgot his keys.", "right": "He must have forgotten his keys.", "why": "Для догадки о прошлом нужна третья форма глагола (forgotten), а не вторая (forgot)."},
+            {"wrong": "You must be tired, aren't you? (в значении догадки)", "right": "You must be tired.", "why": "Мы редко используем разделительные вопросы с догадками в таком виде."}
+        ],
+
+        "lifehacks": [
+            "Must — это логика. Если я вижу доказательство, я говорю must.",
+            "Might — это когда я гадаю. 50 на 50.",
+            "Can't — это когда я вижу, что это невозможно.",
+            "Must be — для настоящего. Must have done — для прошлого.",
+            "Отрицание от must (догадки) — это can't. Не путай с mustn't (запрет)."
+        ],
+
+        "text": {
+            "title": "Where is Everyone?",
+            "paragraphs": [
+                "I came home, but the flat is empty. My wife isn't here. She might be at the supermarket because the fridge is empty. Or she could be at her mother's house, she often goes there on Fridays.",
+                "My son isn't in his room. He must be playing football in the yard. His football boots are missing. But wait, it's raining outside. He can't be playing football in the rain.",
+                "Maybe he is at his friend's house. They usually play computer games together. I will call him. He must have left his phone at home because I see it on the table.",
+                "And what about my dog? He might have run away when I opened the door. Or he might be sleeping under the bed. I'll check. Oh, here he is! He must have been sleeping there all this time."
+            ]
+        },
+
+        "text_questions": [
+            {"q": "Why does the author think his wife might be at the supermarket?", "options": ["She likes shopping", "The fridge is empty", "She is late", "She called him"], "correct": "The fridge is empty"},
+            {"q": "Where does the wife often go on Fridays?", "options": ["To the supermarket", "To her mother's house", "To the gym", "To the park"], "correct": "To her mother's house"},
+            {"q": "What does the author think his son must be doing?", "options": ["Sleeping", "Playing football", "Reading", "Eating"], "correct": "Playing football"},
+            {"q": "Why can't the son be playing football?", "options": ["He is sick", "It's raining", "He doesn't like it", "He is at home"], "correct": "It's raining"},
+            {"q": "Where might the son actually be?", "options": ["At his friend's house", "At school", "In the park", "At the supermarket"], "correct": "At his friend's house"},
+            {"q": "What has the son left on the table?", "options": ["His keys", "His phone", "His shoes", "His bag"], "correct": "His phone"},
+            {"q": "Where does the author think the dog might be?", "options": ["In the kitchen", "Under the bed", "Outside", "On the sofa"], "correct": "Under the bed"},
+            {"q": "Where was the dog actually?", "options": ["Under the bed", "In the kitchen", "Outside", "He ran away"], "correct": "Under the bed"}
+        ],
+
+        "test": [
+            {"type": "choice", "q": "He has been working all day. He ___ be tired.", "options": ["must", "might", "can't", "should"], "correct": "must"},
+            {"type": "choice", "q": "I don't know where she is. She ___ be at home.", "options": ["must", "might", "can't", "should"], "correct": "might"},
+            {"type": "choice", "q": "He just ate a whole pizza. He ___ be hungry.", "options": ["must", "might", "can't", "should"], "correct": "can't"},
+            {"type": "choice", "q": "The light is on. Someone ___ be in the house.", "options": ["must", "might", "can't", "shouldn't"], "correct": "must"},
+            {"type": "choice", "q": "She isn't answering the phone. She ___ have gone out.", "options": ["must", "might", "can't", "should"], "correct": "might"},
+            {"type": "fill", "q": "He ___ (must / can't) be tired, he just woke up. (вставь правильный глагол)", "answer": "can't"},
+            {"type": "fill", "q": "You have been driving for 10 hours. You ___ (must / might) be exhausted.", "answer": "must"},
+            {"type": "fill", "q": "I ___ (might / can't) have left my keys at work, I can't find them.", "answer": "might"},
+            {"type": "fill", "q": "She ___ (must / can't) be a doctor, she doesn't have a medical bag. (она не может быть врачом)", "answer": "can't"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["He musts be tired", "He must be tired", "He must to be tired", "He is must be tired"], "correct": "He must be tired"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["She can't be at home", "She mustn't be at home", "She doesn't can't be at home", "She isn't can't be at home"], "correct": "She can't be at home"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["He might have forgot", "He might have forgotten", "He might forgot", "He might to forgot"], "correct": "He might have forgotten"},
+            {"type": "translate", "q": "Переведи: Он, должно быть, устал.", "answer": "He must be tired"},
+            {"type": "translate", "q": "Переведи: Она, возможно, дома.", "answer": "She might be at home"},
+            {"type": "translate", "q": "Переведи: Этого не может быть.", "answer": "It can't be true"},
+            {"type": "translate", "q": "Переведи: Они, возможно, опоздали на автобус. (в прошлом)", "answer": "They might have missed the bus"},
+            {"type": "write", "q": "Напиши 5 предложений-догадок о том, почему твой друг не отвечает на звонок (используй must, might, can't).", "sample": "He must be busy at work. He might be sleeping. He can't be at home because his car is not there. He might have left his phone in the car. He must have forgotten to charge it."}
+        ]
+    },
 ]
