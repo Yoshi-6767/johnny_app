@@ -1863,10 +1863,6 @@ def study_page():
         # --- A1 БАЗА ---
         {"id": "intro_english", "title": "Введение в английский", "emoji": "👋", "level": "A1", "module": "A1"},
 
-        # --- B1 СРЕДНИЙ ---
-        {"id": "relative_clauses", "title": "Относительные местоимения (who/which)", "emoji": "🔗", "level": "B1", "module": "B1"},
-        {"id": "modals_deduction", "title": "Модальные глаголы вероятности", "emoji": "🎱", "level": "B1", "module": "B1"},
-
         # --- B2 ПРОДВИНУТЫЙ ---
         {"id": "past_perfect_cont", "title": "Past Perfect Continuous", "emoji": "⏳", "level": "B2", "module": "B2"},
         {"id": "future_cont_perfect", "title": "Future Continuous / Perfect", "emoji": "🚀", "level": "B2", "module": "B2"},
