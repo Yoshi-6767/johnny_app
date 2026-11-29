@@ -4085,6 +4085,114 @@ GRAMMAR_LESSONS = [
         ]
     },
 
+        # ═══════════════════════════════════════════
+    # УРОК — РАЗДЕЛИТЕЛЬНЫЕ ВОПРОСЫ (TAG QUESTIONS)
+    # ═══════════════════════════════════════════
+    {
+        "id": "question_tags",
+        "title": "Разделительные вопросы (Tag questions)",
+        "emoji": "🏷️",
+        "level": "B1",
+        "module": "B1",
+        "intro": "Разделительный вопрос — это когда мы добавляем в конец предложения короткий хвостик, чтобы переспросить или получить подтверждение. В русском мы говорим «Ты же придешь, да?» или «Он не спит, правда?». В английском для этого есть специальные хвостики (теги).",
+        
+        "why": "Представь, что ты ведешь переговоры или просто болтаешь с иностранцем. Ты сказал какую-то мысль, но хочешь убедиться, что он тебя понял, или хочешь вовлечь его в разговор. Если ты будешь просто говорить «Yes» или «No», это будет звучать как допрос. А если ты скажешь: «This is a good idea, isn't it?» (Это хорошая идея, не так ли?), это звучит дружелюбно и естественно. Без этой темы ты не сможешь вести легкую светскую беседу (small talk) и звучать как носитель. Англичане очень любят такие хвостики.",
+
+        "rules": [
+            {"h": "Что такое Tag Questions и зачем они нужны?", "text": "Tag question (разделительный вопрос) состоит из двух частей: обычного утверждения или отрицания, и короткого вопроса (тега) в конце. Например: 'You are a student, aren't you?' (Ты студент, не так ли?). Главная цель — не просто задать вопрос, а показать собеседнику, что мы ожидаем подтверждения. Если мы уверены в ответе на 90%, мы используем этот тег. Если мы вообще не знаем ответа, мы задаем обычный вопрос (Are you a student?)."},
+            
+            {"h": "Главное правило зеркала (Противоположность)", "text": "Если первая часть утвердительная (без not), то тег должен быть отрицательным. Например: 'It is cold today, isn't it?' (Сегодня холодно, не так ли?). Если первая часть отрицательная (с not), то тег должен быть утвердительным. Например: 'You don't like coffee, do you?' (Ты не любишь кофе, правда?). Это работает как зеркало: плюс меняется на минус, минус на плюс."},
+            
+            {"h": "Как образуется тег (Глаголы)", "text": "Тег всегда состоит из вспомогательного глагола и местоимения. Местоимение должно совпадать с подлежащим из первой части. Например: 'Tom is here, isn't he?' (Том здесь, не так ли?). Мы взяли 'Tom', заменили на 'he' и использовали глагол 'is'. Если в первой части нет вспомогательного глагола (Present Simple или Past Simple), мы добавляем do/does/did. Например: 'You work here, don't you?' (Ты здесь работаешь, да?). 'She went home, didn't she?' (Она пошла домой, не так ли?)."},
+            
+            {"h": "Особые случаи (I am)", "text": "Есть одно исключение. Если первая часть начинается с 'I am', то тег будет 'aren't I?'. Например: 'I am late, aren't I?' (Я опоздал, не так ли?). Это правило нужно просто запомнить, потому что 'amn't I' звучит слишком коряво."},
+            
+            {"h": "Глаголы Have (Британский и Американский)", "text": "Если 'have' используется как основной глагол (иметь, владеть), в британском английском тег будет 'haven't / hasn't'. Например: 'You have a car, haven't you?'. В американском английском чаще используют 'do / does': 'You have a car, don't you?'. Оба варианта правильные, но в современном мире второй используется чаще."},
+            
+            {"h": "Модальные глаголы", "text": "Если в предложении есть модальный глагол (can, must, should, will), мы просто переносим его в тег. Например: 'You can swim, can't you?' (Ты умеешь плавать, да?). 'She will come, won't she?' (Она придет, не так ли?)."},
+            
+            {"h": "Слова-исключения (Nobody, Never, Nothing)", "text": "Если в предложении есть слова с отрицательным смыслом (никто, никогда, ничего): nobody, no one, never, nothing, hardly, scarcely — предложение считается отрицательным. Тег должен быть утвердительным. Например: 'Nobody came, did they?' (Никто не пришел, да?). 'You never listen to me, do you?' (Ты никогда меня не слушаешь, правда?). Обрати внимание, что 'nobody' в теге меняется на 'they'."},
+            
+            {"h": "Интонация и ответы", "text": "Когда мы используем тег, мы ждем согласия. Если мы говорим с уверенностью (падающая интонация), то ждем ответа 'Yes'. Например: 'It's a beautiful day, isn't it?' — 'Yes, it is'. Если мы сомневаемся (восходящая интонация), мы реально задаем вопрос. Для русскоговорящих важно: если первая часть отрицательная, мы отвечаем по факту. 'You don't like coffee, do you?' — 'No, I don't' (Да, я не люблю — в английском 'No' означает 'я не люблю')."}
+        ],
+
+        "tables": [
+            {
+                "title": "Правило зеркала",
+                "headers": ["Первая часть", "Тег", "Пример"],
+                "rows": [
+                    ["Утверждение (+)", "Отрицание (-)", "You are tired, aren't you?"],
+                    ["Отрицание (-)", "Утверждение (+)", "You aren't tired, are you?"],
+                    ["Модальный глагол", "Тот же глагол", "You can help, can't you?"],
+                    ["Без вспомог. (Present)", "do/does", "You work here, don't you?"],
+                    ["Без вспомог. (Past)", "did", "You went home, didn't you?"]
+                ]
+            }
+        ],
+
+        "mistakes": [
+            {"wrong": "You are not a student, aren't you?", "right": "You are not a student, are you?", "why": "Если первая часть с not, тег должен быть утвердительным."},
+            {"wrong": "I am late, am not I?", "right": "I am late, aren't I?", "why": "Для I am используется тег aren't I."},
+            {"wrong": "She works here, isn't she?", "right": "She works here, doesn't she?", "why": "Если глагол works (Present Simple, без вспомогательного), в теге нужен doesn't."},
+            {"wrong": "Nobody came, didn't they?", "right": "Nobody came, did they?", "why": "Nobody это уже отрицание, поэтому тег должен быть положительным (did they)."},
+            {"wrong": "You will come, will you?", "right": "You will come, won't you?", "why": "Утверждение требует отрицательного тега (won't)."},
+            {"wrong": "He can swim, doesn't he?", "right": "He can swim, can't he?", "why": "В теге используем тот же модальный глагол (can)."}
+        ],
+
+        "lifehacks": [
+            "Правило зеркала: если слева плюс, справа минус. Если слева минус, справа плюс.",
+            "В теге всегда используй местоимение (he, she, it, they), а не имя.",
+            "Если в предложении нет am/is/are или did, просто добавь do/does/did в тег.",
+            "Слова never, nobody, nothing делают предложение отрицательным, поэтому тег будет положительным.",
+            "Помни про исключение: I am... aren't I? (но никогда am not I)."
+        ],
+
+        "text": {
+            "title": "A Conversation at a Party",
+            "paragraphs": [
+                "Tom: Hi, Alex! You are coming to the party tonight, aren't you?",
+                "Alex: Yes, I am! I love parties. You have a car, don't you?",
+                "Tom: No, I don't. I sold it last month. You didn't know that, did you?",
+                "Alex: No, I didn't. That's a pity. But you can call a taxi, can't you?",
+                "Tom: Yes, I can. But it's expensive, isn't it?",
+                "Alex: It is. But it's a beautiful evening, isn't it? Let's just walk.",
+                "Tom: Good idea. You don't mind walking, do you?",
+                "Alex: Not at all. Let's go!"
+            ]
+        },
+
+        "text_questions": [
+            {"q": "Is Alex coming to the party?", "options": ["Yes, he is", "No, he isn't", "We don't know", "He is sick"], "correct": "Yes, he is"},
+            {"q": "Does Tom have a car?", "options": ["Yes, he does", "No, he doesn't", "He sold it", "He bought it"], "correct": "No, he doesn't"},
+            {"q": "Can Alex call a taxi?", "options": ["No, he can't", "Yes, he can", "He doesn't want to", "We don't know"], "correct": "Yes, he can"},
+            {"q": "Is the taxi cheap?", "options": ["Yes, it is", "No, it isn't", "It's expensive", "We don't know"], "correct": "No, it isn't"},
+            {"q": "What is the weather like?", "options": ["It's raining", "It's a beautiful evening", "It's cold", "It's windy"], "correct": "It's a beautiful evening"},
+            {"q": "What do they decide to do?", "options": ["Take a taxi", "Walk", "Stay home", "Call a friend"], "correct": "Walk"},
+            {"q": "Does Alex mind walking?", "options": ["Yes, he does", "No, he doesn't", "He is tired", "We don't know"], "correct": "No, he doesn't"},
+            {"q": "Did Tom sell his car?", "options": ["Yes, he did", "No, he didn't", "He bought a new one", "We don't know"], "correct": "Yes, he did"}
+        ],
+
+        "test": [
+            {"type": "choice", "q": "You are a student, ___?", "options": ["aren't you", "don't you", "isn't it", "are you"], "correct": "aren't you"},
+            {"type": "choice", "q": "She doesn't like coffee, ___?", "options": ["doesn't she", "does she", "is she", "isn't she"], "correct": "does she"},
+            {"type": "choice", "q": "He can swim, ___?", "options": ["can't he", "doesn't he", "isn't he", "can he"], "correct": "can't he"},
+            {"type": "choice", "q": "You went to the party, ___?", "options": ["didn't you", "don't you", "weren't you", "did you"], "correct": "didn't you"},
+            {"type": "choice", "q": "I am late, ___?", "options": ["aren't I", "am not I", "isn't it", "am I"], "correct": "aren't I"},
+            {"type": "fill", "q": "You like pizza, ___ you? (вставь отрицательный глагол)", "answer": "don't"},
+            {"type": "fill", "q": "She is a doctor, ___ she? (вставь отрицательный глагол)", "answer": "isn't"},
+            {"type": "fill", "q": "They didn't come, ___ they? (вставь положительный глагол)", "answer": "did"},
+            {"type": "fill", "q": "He will help, ___ he? (вставь отрицательный глагол)", "answer": "won't"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["You are tired, aren't you?", "You are tired, are you?", "You aren't tired, aren't you?", "You are tired, don't you?"], "correct": "You are tired, aren't you?"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["She works here, doesn't she?", "She works here, isn't she?", "She works here, does she?", "She works here, don't she?"], "correct": "She works here, doesn't she?"},
+            {"type": "error", "q": "Найди правильное предложение:", "options": ["Nobody came, did they?", "Nobody came, didn't they?", "Nobody came, do they?", "Nobody came, was they?"], "correct": "Nobody came, did they?"},
+            {"type": "translate", "q": "Переведи: Ты же придешь на вечеринку, да?", "answer": "You are coming to the party, aren't you"},
+            {"type": "translate", "q": "Переведи: Он ведь не спит, правда?", "answer": "He isn't sleeping, is he"},
+            {"type": "translate", "q": "Переведи: Ты любишь кофе, не так ли?", "answer": "You like coffee, don't you"},
+            {"type": "translate", "q": "Переведи: Они ушли, да?", "answer": "They left, didn't they"},
+            {"type": "write", "q": "Напиши 5 предложений с разделительными вопросами о своем друге или семье.", "sample": "You are my best friend, aren't you? Your wife is a teacher, isn't she? You have a dog, don't you? You can drive, can't you? You don't like rainy weather, do you?"}
+        ]
+    },
+
          # ═══════════════════════════════════════════
     # УРОК — КОСВЕННАЯ РЕЧЬ (REPORTED SPEECH)
     # ═══════════════════════════════════════════
