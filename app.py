@@ -1864,7 +1864,6 @@ def study_page():
         {"id": "intro_english", "title": "Введение в английский", "emoji": "👋", "level": "A1", "module": "A1"},
 
         # --- B1 СРЕДНИЙ ---
-        {"id": "question_tags", "title": "Разделительные вопросы (Tag questions)", "emoji": "🏷️", "level": "B1", "module": "B1"},
         {"id": "relative_clauses", "title": "Относительные местоимения (who/which)", "emoji": "🔗", "level": "B1", "module": "B1"},
         {"id": "modals_deduction", "title": "Модальные глаголы вероятности", "emoji": "🎱", "level": "B1", "module": "B1"},
 
