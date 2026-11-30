@@ -4,130 +4,151 @@
 
 {% block styles %}
 <style>
+    /* ═══════════════════════════════════════════════
+       1. НОВЫЙ БАННЕР (GLASSMORPHISM)
+       ═══════════════════════════════════════════════ */
     .today-block {
-        background: linear-gradient(135deg, rgba(6, 182, 212, 0.85), rgba(8, 145, 178, 0.85));
-        backdrop-filter: blur(16px);
-        -webkit-backdrop-filter: blur(16px);
-        border: 1px solid rgba(255, 255, 255, 0.3);
-        box-shadow: 0 8px 32px 0 rgba(6, 182, 212, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+        background: linear-gradient(135deg, #00c6ff 0%, #0072ff 50%, #6c5ce7 100%);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        box-shadow: 0 15px 35px rgba(0, 114, 255, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.5);
         color: #fff;
-        padding: 30px;
-        border-radius: 20px;
+        padding: 30px 35px;
+        border-radius: 24px;
         margin-bottom: 30px;
-        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
     }
-    html[data-theme="dark"] .today-block, 
-    html[data-theme="neon"] .today-block,
-    html[data-theme="forest"] .today-block {
-        background: linear-gradient(135deg, rgba(6, 182, 212, 0.15), rgba(8, 145, 178, 0.15));
-        border: 1px solid rgba(6, 182, 212, 0.3);
-        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    
+    /* Слой матового стекла */
+    .today-block::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        z-index: 0;
     }
+
+    .today-block > * {
+        position: relative;
+        z-index: 1;
+    }
+
     .today-block h2 {
         color: #fff;
-        margin-bottom: 22px;
-        font-size: 22px;
+        margin-bottom: 25px;
+        font-size: 24px;
+        font-weight: 800;
         display: flex;
         align-items: center;
         gap: 10px;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
     }
+
     .today-stats {
-        display: flex;
-        gap: 35px;
-        flex-wrap: wrap;
-        margin-bottom: 22px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        margin-bottom: 25px;
     }
+
     .today-stat {
         display: flex;
-        align-items: flex-start;
-        gap: 8px;
+        align-items: center;
+        gap: 15px;
+        background: rgba(255, 255, 255, 0.15);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        padding: 15px 20px;
+        border-radius: 16px;
+        transition: transform 0.2s, background 0.2s;
     }
+    .today-stat:hover {
+        background: rgba(255, 255, 255, 0.25);
+        transform: translateY(-2px);
+    }
+
+    .stat-icon-circle {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+    .stat-icon-circle svg {
+        width: 24px;
+        height: 24px;
+        fill: #fff;
+    }
+
     .today-stat .stat-info {
         display: flex;
         flex-direction: column;
     }
+
     .today-stat .num { 
-        font-size: 32px; 
+        font-size: 28px; 
         font-weight: 900; 
-        line-height: 1; 
-        display: flex;
-        align-items: center;
-        gap: 6px;
+        line-height: 1.1; 
+        color: #fff;
     }
-    .today-stat .num .icon { 
-        width: 22px; 
-        height: 22px; 
-        flex-shrink: 0;
-    }
+
     .today-stat .label {
         font-size: 13px;
-        opacity: 0.9;
+        color: rgba(255, 255, 255, 0.8);
+        font-weight: 500;
         margin-top: 4px;
     }
 
     .today-btn-row {
         display: flex;
-        gap: 12px;
+        gap: 15px;
         flex-wrap: wrap;
-        justify-content: center;
     }
+    
     .today-btn {
         display: inline-flex;
         align-items: center;
+        justify-content: center;
         gap: 8px;
-        background: var(--bg-card);
-        color: var(--accent-dark);
-        padding: 13px 26px;
+        padding: 14px 28px;
         border-radius: 30px;
         text-decoration: none;
         font-weight: 700;
         font-size: 15px;
-        transition: transform 0.15s, box-shadow 0.15s;
+        transition: all 0.2s;
+        flex: 1;
+        max-width: 250px;
     }
-    .today-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.15); }
-    .today-btn.weak-btn { background: #ff9800; color: #fff; }
-    .today-btn.weak-btn:hover { background: #f57c00; }
-    .today-btn.ghost { background: rgba(255,255,255,0.15); color: #fff; border: 1.5px solid rgba(255,255,255,0.5); }
-    .today-btn.ghost:hover { background: rgba(255,255,255,0.25); }
+
+    .today-btn.primary {
+        background: #ffffff;
+        color: #0072ff;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .today-btn.primary:hover { 
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+
+    .today-btn.secondary {
+        background: transparent;
+        color: #fff;
+        border: 2px solid rgba(255, 255, 255, 0.6);
+    }
+    .today-btn.secondary:hover { 
+        background: rgba(255, 255, 255, 0.1);
+        border-color: #fff;
+        transform: translateY(-2px);
+    }
     .today-btn .icon { width: 18px; height: 18px; }
 
-    .daily-goal {
-        background: var(--bg-card);
-        border: 1px solid var(--border);
-        border-radius: 14px;
-        padding: 22px 25px;
-        margin-bottom: 25px;
-    }
-    .daily-goal-head {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        margin-bottom: 12px;
-        flex-wrap: wrap;
-        gap: 8px;
-    }
-    .daily-goal-title {
-        font-size: 16px;
-        font-weight: 700;
-        color: var(--text);
-        display: flex;
-        align-items: center;
-        gap: 8px;
-    }
-    .daily-goal-title .icon { width: 20px; height: 20px; }
-    .daily-goal-count { font-size: 14px; color: var(--accent); font-weight: 700; }
-    .daily-goal.done { border-color: #4caf50; background: linear-gradient(135deg, var(--bg-card), #f1f8e9); }
-    .daily-goal.done .daily-goal-title { color: #2e7d32; }
-    .daily-goal.done .daily-goal-count { color: #4caf50; }
-    .daily-goal-bar { height: 12px; background: var(--border); border-radius: 6px; overflow: hidden; }
-    .daily-goal-fill {
-        height: 100%;
-        background: linear-gradient(90deg, var(--accent), var(--accent-dark));
-        border-radius: 6px;
-        transition: width 0.5s ease;
-    }
-    .daily-goal.done .daily-goal-fill { background: linear-gradient(90deg, #4caf50, #66bb6a); }
-
+    /* ═══════════════════════════════════════════════
+       2. СЛАБЫЕ СЛОВА (РАЗНОЦВЕТНЫЕ ПЛАШКИ)
+       ═══════════════════════════════════════════════ */
     .weak-block {
         background: var(--bg-subtle);
         border-left: 4px solid var(--accent);
@@ -154,7 +175,6 @@
     .weak-block-title .icon { width: 20px; height: 20px; }
     .weak-chips { display: flex; flex-wrap: wrap; gap: 8px; }
     
-    /* ОБНОВЛЕННЫЕ ПЛАШКИ */
     .weak-chip {
         background: var(--bg-card);
         border: 1px solid var(--accent-light);
@@ -177,25 +197,24 @@
     html[data-theme="dark"] .weak-chip:nth-child(5n+1),
     html[data-theme="neon"] .weak-chip:nth-child(5n+1),
     html[data-theme="forest"] .weak-chip:nth-child(5n+1) { background: rgba(255, 183, 77, 0.1); color: #FFB74D; }
-    
     html[data-theme="dark"] .weak-chip:nth-child(5n+2),
     html[data-theme="neon"] .weak-chip:nth-child(5n+2),
     html[data-theme="forest"] .weak-chip:nth-child(5n+2) { background: rgba(129, 199, 132, 0.1); color: #81C784; }
-    
     html[data-theme="dark"] .weak-chip:nth-child(5n+3),
     html[data-theme="neon"] .weak-chip:nth-child(5n+3),
     html[data-theme="forest"] .weak-chip:nth-child(5n+3) { background: rgba(100, 181, 246, 0.1); color: #64B5F6; }
-    
     html[data-theme="dark"] .weak-chip:nth-child(5n+4),
     html[data-theme="neon"] .weak-chip:nth-child(5n+4),
     html[data-theme="forest"] .weak-chip:nth-child(5n+4) { background: rgba(240, 98, 146, 0.1); color: #F06292; }
-    
     html[data-theme="dark"] .weak-chip:nth-child(5n+5),
     html[data-theme="neon"] .weak-chip:nth-child(5n+5),
     html[data-theme="forest"] .weak-chip:nth-child(5n+5) { background: rgba(186, 104, 200, 0.1); color: #BA68C8; }
 
     .weak-chip .rus { color: var(--text-sub); font-weight: 400; margin-left: 6px; }
 
+    /* ═══════════════════════════════════════════════
+       3. ЦЕЛИ И ЦИТАТА
+       ═══════════════════════════════════════════════ */
     .goal-home {
         background: var(--bg-card);
         border: 1px solid var(--border);
@@ -211,6 +230,88 @@
         border-radius: 5px;
     }
     .goal-home-text { font-size: 13px; color: var(--text-sub); margin-top: 6px; }
+
+    .quote {
+        background: var(--bg-card); 
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 30px; 
+        margin: 0 auto; 
+        text-align: center;
+        transition: background 0.3s, border-color 0.3s, box-shadow 0.3s;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.02); 
+        position: relative;
+        overflow: hidden;
+    }
+    .quote::before {
+        content: '';
+        position: absolute;
+        top: -50%; left: -50%; width: 200%; height: 200%;
+        background: radial-gradient(circle, var(--accent-light) 0%, transparent 60%);
+        opacity: 0.1;
+        pointer-events: none;
+    }
+    .quote-text { 
+        font-size: 18px; 
+        font-weight: 500; 
+        color: var(--text); 
+        line-height: 1.6; 
+        margin-bottom: 12px; 
+        position: relative; 
+        z-index: 1;
+    }
+    .quote-author { 
+        color: var(--accent); 
+        font-size: 13px; 
+        font-weight: 700; 
+        text-transform: uppercase; 
+        letter-spacing: 1px;
+        position: relative; 
+        z-index: 1;
+    }
+
+    /* ═══════════════════════════════════════════════
+       4. КАРТОЧКИ (ГРАДИЕНТНАЯ РАМКА)
+       ═══════════════════════════════════════════════ */
+    .card { position: relative; z-index: 1; }
+    .card::after {
+        content: "";
+        position: absolute;
+        inset: -2px;
+        border-radius: 14px;
+        background: linear-gradient(135deg, var(--accent), #9C27B0, var(--accent));
+        z-index: -1;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+    .card:hover { 
+        box-shadow: 0 15px 35px var(--accent-shadow); 
+        transform: translateY(-5px) scale(1.01); 
+        border-color: transparent; 
+        background: var(--bg-hover); 
+    }
+    .card:hover::after { opacity: 1; }
+
+    /* ═══════════════════════════════════════════════
+       5. МАГИЧЕСКИЙ ШУМ (ТЕКСТУРА)
+       ═══════════════════════════════════════════════ */
+    body::after {
+        content: "";
+        position: fixed;
+        top: 0; left: 0;
+        width: 100vw; height: 100vh;
+        z-index: 99999;
+        pointer-events: none;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        opacity: 0.05;
+    }
+
+    /* Адаптив */
+    @media (max-width: 768px) {
+        .today-stats { grid-template-columns: 1fr; }
+        .today-btn-row { flex-direction: column; }
+        .today-btn { max-width: 100%; }
+    }
 </style>
 {% endblock %}
 
@@ -218,46 +319,51 @@
 
 {% if current_user.is_authenticated %}
 <div class="today-block">
-    <h2>
-        👋 Привет, {{ current_user.username }}!
-    </h2>
-        <div class="today-stats">
+    <h2>👋 Привет, {{ current_user.username }}!</h2>
+    
+    <div class="today-stats">
+        <!-- Карточка 1 -->
         <div class="today-stat">
+            <div class="stat-icon-circle">
+                <svg><use href="#icon-fire"></use></svg>
+            </div>
             <div class="stat-info">
-                <div class="num">
-                    {{ streak }}
-                    <svg class="icon" style="width: 32px; height: 32px; margin-left: 5px;"><use href="#icon-stat-fire"></use></svg>
-                </div>
+                <div class="num">{{ streak }}</div>
                 <div class="label">Дней подряд</div>
             </div>
         </div>
+        
+        <!-- Карточка 2 -->
         <div class="today-stat">
+            <div class="stat-icon-circle">
+                <svg><use href="#icon-check"></use></svg>
+            </div>
             <div class="stat-info">
-                <div class="num">
-                    {{ today_correct }}
-                    <svg class="icon" style="width: 32px; height: 32px; margin-left: 5px;"><use href="#icon-stat-check"></use></svg>
-                </div>
+                <div class="num">{{ today_correct }}</div>
                 <div class="label">Правильно сегодня</div>
             </div>
         </div>
+        
+        <!-- Карточка 3 -->
         <div class="today-stat">
+            <div class="stat-icon-circle">
+                <svg><use href="#icon-target"></use></svg>
+            </div>
             <div class="stat-info">
-                <div class="num">
-                    {{ weak_list|length }}
-                    <svg class="icon" style="width: 32px; height: 32px; margin-left: 5px;"><use href="#icon-stat-target"></use></svg>
-                </div>
+                <div class="num">{{ weak_list|length }}</div>
                 <div class="label">Слабых слов</div>
             </div>
         </div>
     </div>
+
     <div class="today-btn-row">
         {% if weak_list %}
-        <a href="/train?weak=1&reset=1" class="today-btn weak-btn">
+        <a href="/train?weak=1&reset=1" class="today-btn primary">
             <svg class="icon"><use href="#icon-target"></use></svg>
             Тренировать слабые
         </a>
         {% endif %}
-        <a href="/train?reset=1" class="today-btn {% if weak_list %}ghost{% endif %}">
+        <a href="/train?reset=1" class="today-btn secondary">
             <svg class="icon"><use href="#icon-fire"></use></svg>
             Тренировать все
         </a>
