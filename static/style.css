@@ -180,8 +180,8 @@ html[data-theme="neon"] .blob-2 { background: #00d2ff; }
 .logo-img-wrap {
     width: 50px; height: 50px;
     border-radius: 14px; display: flex; align-items: center; justify-content: center;
-    background: var(--bg-card); /* Теперь фон зависит от темы */
-    border: 1px solid var(--border); /* Добавим аккуратную рамку */
+    background: var(--bg-card);
+    border: 1px solid var(--border);
     box-shadow: 0 2px 10px rgba(0,0,0,0.08);
     transition: transform 0.2s ease, background 0.3s, border-color 0.3s; flex-shrink: 0;
 }
@@ -216,14 +216,48 @@ h2 { font-size: 24px; font-weight: 700; color: var(--text); margin-bottom: 15px;
 .hero { text-align: center; margin-bottom: 30px; }
 .hero h1 { font-size: 38px; font-weight: 900; margin-bottom: 12px; }
 .hero p { color: var(--text-sub); font-size: 16px; margin-bottom: 20px; }
+
+/* ═══════════════════════════════════════════════
+   ЦИТАТА (ОБНОВЛЕННАЯ)
+   ═══════════════════════════════════════════════ */
 .quote {
-    background: var(--bg-card); border: 1px solid var(--accent-light);
-    border-left: 4px solid var(--accent); border-radius: 12px;
-    padding: 25px 30px; margin: 0 auto; text-align: center;
-    transition: background 0.3s, border-color 0.3s;
+    background: var(--bg-card); 
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 30px; 
+    margin: 0 auto; 
+    text-align: center;
+    transition: background 0.3s, border-color 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02); 
+    position: relative;
+    overflow: hidden;
 }
-.quote-text { font-size: 17px; font-style: italic; color: var(--text); line-height: 1.6; margin-bottom: 12px; }
-.quote-author { color: var(--accent); font-size: 14px; font-weight: 600; }
+.quote::before {
+    content: '';
+    position: absolute;
+    top: -50%; left: -50%; width: 200%; height: 200%;
+    background: radial-gradient(circle, var(--accent-light) 0%, transparent 60%);
+    opacity: 0.1;
+    pointer-events: none;
+}
+.quote-text { 
+    font-size: 18px; 
+    font-weight: 500; 
+    color: var(--text); 
+    line-height: 1.6; 
+    margin-bottom: 12px; 
+    position: relative; 
+    z-index: 1;
+}
+.quote-author { 
+    color: var(--accent); 
+    font-size: 13px; 
+    font-weight: 700; 
+    text-transform: uppercase; 
+    letter-spacing: 1px;
+    position: relative; 
+    z-index: 1;
+}
 
 .btn {
     display: inline-block; background: var(--accent); color: #fff; padding: 14px 30px;
@@ -275,13 +309,37 @@ li:hover { box-shadow: 0 4px 20px var(--accent-shadow); transform: translateY(-2
 .actions button:hover { color: var(--accent); background: var(--bg-hover); }
 .actions .delete-btn:hover { color: #f44336; }
 
+/* ═══════════════════════════════════════════════
+   КАРТОЧКИ (ОБНОВЛЕННЫЕ)
+   ═══════════════════════════════════════════════ */
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 30px; }
+
 .card {
     background: var(--bg-card); border: 2px solid var(--accent-light); border-radius: 12px; padding: 25px;
     text-decoration: none; color: var(--text); transition: box-shadow 0.2s, transform 0.2s, border-color 0.2s, background 0.2s;
     display: flex; flex-direction: column; justify-content: space-between; min-height: 140px;
+    position: relative;
+    z-index: 1;
 }
-.card:hover { box-shadow: 0 4px 20px var(--accent-shadow); transform: translateY(-3px); border-color: var(--accent); background: var(--bg-hover); }
+.card::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, var(--accent), #9C27B0, var(--accent));
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.card:hover { 
+    box-shadow: 0 15px 35px var(--accent-shadow); 
+    transform: translateY(-5px) scale(1.01); 
+    border-color: transparent; 
+    background: var(--bg-hover); 
+}
+.card:hover::after {
+    opacity: 1;
+}
 .card-title { font-size: 17px; font-weight: 700; margin-bottom: 5px; color: var(--text); }
 .card-count { font-size: 14px; color: var(--text-sub); }
 .card-icon { width: 48px; height: 48px; margin-bottom: 12px; transition: transform 0.2s; }
@@ -373,3 +431,19 @@ h1 .icon, h2 .icon { width: 32px; height: 32px; color: var(--accent); vertical-a
 .ach-modal-item-emoji { font-size: 28px; }
 .ach-modal-item-title { font-weight: 700; color: var(--text); font-size: 15px; }
 .ach-modal-item-desc { font-size: 13px; color: var(--text-sub); margin-top: 2px; }
+
+/* ═══════════════════════════════════════════════
+   ТЕКСТУРА ШУМА (ДОРОГОВИЗНА)
+   ═══════════════════════════════════════════════ */
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 99999;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    opacity: 0.05; /* 5% прозрачности, чтобы было еле заметно */
+}
